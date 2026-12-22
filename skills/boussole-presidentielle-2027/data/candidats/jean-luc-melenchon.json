@@ -460,12 +460,12 @@
       "relu": false
     },
     "imm_asile_externalise": {
-      "valeur": -1,
-      "resume": "L'Avenir en commun (édition 2027) prévoit de refuser le pacte européen sur la migration et l'asile, de garantir « sans concession » le droit d'asile et d'accueillir les personnes migrantes sur tout le territoire ; il ne mentionne pas explicitement l'examen des demandes hors d'Europe.",
-      "source": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
-      "citation": "Refuser l’application du pacte européen sur la migration et l’asile […] Prendre en charge les personnes migrantes grâce à des structures d’accueil et d’hébergement en nombre suffisant sur tout le territoire",
-      "date_source": "2026-11",
-      "confiance": "programme",
+      "valeur": null,
+      "resume": "L'Avenir en commun (édition 2027) refuse le pacte européen sur la migration et l'asile et veut garantir le droit d'asile, sans se prononcer sur l'examen des demandes hors d'Europe.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
       "relu": false
     },
     "imm_naturalisation": {

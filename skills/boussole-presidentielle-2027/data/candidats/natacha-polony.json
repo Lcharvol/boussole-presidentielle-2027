@@ -119,11 +119,11 @@
     },
     "sec_cannabis": {
       "valeur": 1,
-      "resume": "Dans un éditorial de Marianne de mai 2021, avant son entrée en politique, elle plaidait pour une légalisation du cannabis avec monopole d'État (propos rapportés par Le Monde du Tabac) ; pas de déclaration de campagne trouvée.",
+      "resume": "Position déduite d'un éditorial de Marianne de mai 2021, avant son entrée en politique, où elle plaidait pour une légalisation du cannabis avec monopole d'État (propos rapportés par Le Monde du Tabac) ; pas de déclaration de campagne trouvée.",
       "source": "https://www.lemondedutabac.com/cannabis-recreatif-marianne-fait-le-joint/",
       "citation": "Il est temps d’arrêter l’hypocrisie. Et si Emmanuel Macron osait enfin être disruptif en entérinant la légalisation ?",
       "date_source": "2021-05-25",
-      "confiance": "declaration",
+      "confiance": "deduite",
       "relu": false
     },
     "sec_mineurs": {

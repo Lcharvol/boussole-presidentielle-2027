@@ -406,12 +406,12 @@
       "relu": false
     },
     "ecol_eau_agricole": {
-      "valeur": 0,
-      "resume": "Interrogé sur les bassines, propose des « parlements de l'eau » par bassin versant et renvoie à une décision collective les choix sur les retenues, sans se prononcer pour ou contre.",
-      "source": "https://www.alternatives-economiques.fr/fabien-roussel-il-faut-relancer-l-economie-par-les-salaires_27-06-2026",
-      "citation": "Les choix relatifs aux retenues, à la protection des nappes phréatiques ou à l’entretien des cours d’eau doivent être décidés collectivement.",
-      "date_source": "2026-06-27",
-      "confiance": "declaration",
+      "valeur": null,
+      "resume": "Interrogé sur les bassines en juin 2026, renvoie les choix sur les retenues à une décision collective par bassin versant, sans se prononcer pour ou contre.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
       "relu": false
     },
     "ecol_zfe": {
