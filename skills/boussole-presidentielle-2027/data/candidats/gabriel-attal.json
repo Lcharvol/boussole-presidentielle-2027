@@ -4,19 +4,19 @@
   "nom": "Gabriel Attal",
   "parti": "Renaissance",
   "statut": "déclaré",
-  "programme": "partiel",
+  "programme": "disponible",
   "programme_url": "https://attalpresident.fr/programme",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Toujours candidat au 21 octobre 2026 (candidature officialisée le 22 mai 2026 ; campagne active, interventions des 19 et 20 octobre 2026 sur attalpresident.fr). Pas d'accord de candidature unique avec Édouard Philippe : les deux restent candidats ; Attal se dit persuadé que le rassemblement se fera derrière lui « au début de l'année 2027 » et appelle à une « coalition des démocrates » ; les entourages évoquent un point sur la candidature unique début 2027. Pas de programme complet : six « chantiers » sur attalpresident.fr/programme et le « pacte pour la jeunesse » (meeting de Lyon, 10 octobre 2026), plus une lettre sur les finances publiques (15 octobre 2026).",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature officialisée le 22 mai 2026 ; toujours candidat : dans un entretien au Figaro publié le 14 décembre 2026, il constate l'échec de la primaire qu'il demandait depuis fin octobre (« les ego ont tué la primaire ») et affirme « Je continue ma campagne » (Journal du Net). Selon la même source, il s'estime délié de l'accord de 2026 avec Édouard Philippe, qui prévoyait que le moins bien placé des deux dans les sondages se range derrière l'autre d'ici fin février 2027. Programme publié le 2 décembre 2026 : livret « Prenons un temps d'avance » (74 engagements, PDF de 72 pages, version du 10 décembre 2026) et plus de 220 fiches de mesures sur attalpresident.fr/programme ; le site précise que le programme « n'est pas achevé » et continue d'être complété.",
   "positions": {
     "eco_retraite": {
-      "valeur": 1,
-      "resume": "Propose que l'enjeu ne soit plus l'âge de départ à la retraite mais la durée de cotisation ; ne propose pas de revenir à 62 ans.",
-      "source": "https://attalpresident.fr/programme/travail-salaires",
-      "citation": "Pour augmenter le taux d’emploi des seniors, l’enjeu ne sera plus l’âge de départ à la retraite, mais la durée de cotisation.",
-      "date_source": "2026",
+      "valeur": 0,
+      "resume": "Propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation, avec décote et surcote ; valeur 0 : ni retour à 62 ans, ni maintien d'un âge légal à 64 ans ou plus.",
+      "source": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "citation": "Gabriel Attal propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation.",
+      "date_source": "2026-08-27",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eco_smic": {
       "valeur": -1,
@@ -28,58 +28,58 @@
       "relu": true
     },
     "eco_depenses": {
-      "valeur": -1,
-      "resume": "Vise « zéro déficit en 10 ans maximum », estime qu'« aucune dépense ne doit être un tabou » et veut faire porter l'effort d'abord sur la dépense sociale ; aucune hausse d'impôt n'est proposée.",
-      "source": "https://attalpresident.fr/programme/dette-de-letat",
-      "citation": "Nous devons commencer par enrayer cette spirale de la dette. Pour cela, l’effort devra d’abord porter sur la dépense sociale, qui représente plus de la moitié des dépenses publiques en France.",
-      "date_source": "2026",
+      "valeur": -2,
+      "resume": "Prévoit 150 milliards d'euros d'économies sur le quinquennat, dont les deux tiers sur le modèle social, et s'engage à n'augmenter aucun impôt pendant cinq ans.",
+      "source": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+      "citation": "Aucune hausse d'impôts pendant les cinq ans du mandat : le redressement passe par les économies, pas par les impôts.",
+      "date_source": "2026-07-03",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eco_patrimoine": {
       "valeur": 1,
-      "resume": "A voté contre l'amendement instaurant la taxe Zucman (prélèvement plancher de 2 % sur les patrimoines de plus de 100 millions d'euros) lors du scrutin public n° 3300 du 31 octobre 2025 ; aucune proposition de taxation des hauts patrimoines dans son programme.",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/3300",
-      "citation": "Scrutin public n°3300 sur l'amendement n° 2359 de M. Vallaud et les amendements identiques suivants après l'article 3 (examen prioritaire) du projet de loi de finances pour 2026 (première lecture).",
-      "date_source": "2025-10-31",
+      "resume": "S'oppose à la taxe Zucman (il a voté contre le 31 octobre 2025) et exclut toute hausse d'impôt pendant cinq ans, mais se dit favorable à une taxation minimale des grandes fortunes au niveau international.",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique",
+      "citation": "Mais il s'oppose à une taxe qui traite la valeur d'une entreprise comme un patrimoine personnel.",
+      "date_source": "2026-12-02",
       "confiance": "declaration",
-      "relu": true
+      "relu": false
     },
     "eco_35h": {
       "valeur": 1,
-      "resume": "Propose de supprimer le plafond légal d'heures supplémentaires et de réécrire le Code du travail autour de quelques principes, sans remettre explicitement en cause la durée légale de 35 heures.",
-      "source": "https://attalpresident.fr/programme/travail-salaires",
-      "citation": "Je proposerai de supprimer le plafond d’heures supplémentaires fixé par le Code du travail, aujourd’hui fixé, à défaut d’accord collectif, à deux cent vingt heures par an et par salarié.",
-      "date_source": "2026",
+      "resume": "Propose de supprimer le plafond légal d'heures supplémentaires et de remplacer le Code du travail par une « Constitution du travail » de quelques pages, sans remettre explicitement en cause la durée légale de 35 heures.",
+      "source": "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires",
+      "citation": "Gabriel Attal propose de supprimer le plafond d'heures supplémentaires fixé par le Code du travail.",
+      "date_source": "2026-09-29",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "ecol_nucleaire": {
-      "valeur": -1,
-      "resume": "Premier ministre, s'est présenté comme « pro-énergie nucléaire » et a annoncé la « montée en puissance » du parc nucléaire dans sa déclaration de politique générale, sans y chiffrer de nouveaux réacteurs ; son programme 2027 ne donne pas de chiffre.",
-      "source": "https://www.vie-publique.fr/discours/292847-declaration-de-politique-generale-gabriel-attal-30012024",
-      "citation": "Nous allons continuer la montée en puissance de notre parc nucléaire, investir massivement dans les programmes – et cette année, l'EPR de Flamanville sera opérationnel.",
-      "date_source": "2024-01-30",
-      "confiance": "declaration",
-      "relu": true
+      "valeur": -2,
+      "resume": "Veut confirmer la commande de 14 EPR2 et accélérer leur production, avec l'objectif d'un réacteur construit par an.",
+      "source": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+      "citation": "Gabriel Attal veut confirmer la commande des 14 EPR 2, accélérer leur production et sécuriser le programme",
+      "date_source": "2026-09-23",
+      "confiance": "programme",
+      "relu": false
     },
     "ecol_renouvelables": {
-      "valeur": 1,
-      "resume": "A dénoncé le moratoire sur l'éolien et le photovoltaïque voté à l'Assemblée et plaide pour une programmation énergétique combinant nucléaire et renouvelables.",
-      "source": "https://lcp.fr/actualites/gabriel-attal-denonce-un-axe-anti-ecologie-lr-rn-a-l-assemblee-nationale-384529",
-      "citation": "Et d'appeler à ce que \"la France se dote rapidement d’une Programmation pluriannuelle de l’énergie, conforme au seul mix énergétique responsable : celui qui inclut nucléaire et renouvelables\".",
-      "date_source": "2025-06-23",
-      "confiance": "declaration",
-      "relu": true
+      "valeur": 2,
+      "resume": "Veut accélérer le solaire, l'éolien, l'hydraulique, les gaz renouvelables et la géoénergie, en parallèle du nucléaire, sans objectif chiffré pour l'éolien et le solaire.",
+      "source": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+      "citation": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.",
+      "date_source": "2026-09-23",
+      "confiance": "programme",
+      "relu": false
     },
     "ecol_normes": {
       "valeur": 1,
-      "resume": "Premier ministre pendant la crise agricole, a annoncé des mesures de simplification et d'allègement des contraintes pour les agriculteurs ; son programme 2027 ne traite pas des normes environnementales.",
-      "source": "https://www.vie-publique.fr/discours/293101-gabriel-attal-21022024-crise-agricole-et-souverainete-agricole",
-      "citation": "Cinquième enjeu : faciliter la vie de nos agriculteurs, éviter toute surtransposition, simplifier les procédures et les normes, dès qu'elles peuvent l'être, partout où elles peuvent l'être.",
-      "date_source": "2024-02-21",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Veut mettre fin à la surtransposition des normes européennes et alléger certaines règles agricoles (taille des haies, interdictions sans solution) ; son programme prévoit par ailleurs des mesures contre les polluants éternels et les perturbateurs endocriniens.",
+      "source": "https://doc.attal.app/programme.pdf",
+      "citation": "Pas d'interdiction sans solution. Fini la surtransposition et les normes qui dictent la taille des haies.",
+      "date_source": "2026-12-10",
+      "confiance": "programme",
+      "relu": false
     },
     "ecol_thermique2035": {
       "valeur": null,
@@ -91,22 +91,22 @@
       "relu": false
     },
     "ecol_aerien": {
-      "valeur": null,
-      "resume": "Aucune position trouvée sur la taxation du transport aérien.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 2,
+      "resume": "Veut revenir sur la hausse de la taxe sur les billets d'avion votée depuis la dissolution, dans le cadre d'un engagement à n'augmenter aucun impôt pendant cinq ans.",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-grand-oral-tourisme",
+      "citation": "Il veut baisser en priorité les impôts de production, à commencer par la CVAE, et revenir sur les hausses de fiscalité votées depuis la dissolution, dont celle de la taxe sur les billets d'avion.",
+      "date_source": "2026-12-01",
+      "confiance": "declaration",
       "relu": false
     },
     "sec_peines": {
-      "valeur": -1,
-      "resume": "Dans le JDD, propose la suppression du juge de l'application des peines et la fin des remises automatiques de peine ; aucune proposition de peines planchers trouvée.",
-      "source": "https://attalpresident.fr/actualites/dans-le-jdd-gabriel-attal-veut-proposer-la-plus-grande-reforme-institutionnelle-depuis-1958",
-      "citation": "Il propose des mesures choc pour rétablir l'ordre républicain, passant par la suppression du juge de l'application des peines et la fin des remises automatiques de peine.",
-      "date_source": "2026-08-02",
-      "confiance": "declaration",
-      "relu": true
+      "valeur": -2,
+      "resume": "Propose de réduire à quatre les types de peines avec des seuils minimaux, de supprimer le juge d'application des peines et les aménagements de peine pour les multirécidivistes.",
+      "source": "https://doc.attal.app/programme.pdf",
+      "citation": "Réduire à quatre les types de peines avec des seuils minimaux.",
+      "date_source": "2026-12-10",
+      "confiance": "programme",
+      "relu": false
     },
     "sec_prisons": {
       "valeur": -1,
@@ -128,30 +128,30 @@
     },
     "sec_mineurs": {
       "valeur": 1,
-      "resume": "Auteur de la loi de 2025 sur la justice des mineurs qui instaurait une dérogation à l'excuse de minorité pour les 16-18 ans et étendait la comparution immédiate aux mineurs de 16 ans, dispositions censurées par le Conseil constitutionnel ; il ne propose pas de juger les mineurs de 16 ans comme des majeurs.",
-      "source": "https://www.publicsenat.fr/actualites/politique/justice-des-mineurs-le-conseil-constitutionnel-censure-largement-le-texte-attal-notamment-la-derogation-de-lexcuse-de-minorite",
-      "citation": "L’article 4 qui prévoyait d’étendre la comparution immédiate aux mineurs de 16 ans a été censuré […] Autre mesure emblématique : l’instauration d’une dérogation à l’excuse de minorité",
-      "date_source": "2025-06-19",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Veut que l'excuse de minorité ne soit plus automatique et que la comparution immédiate soit possible pour les mineurs, au besoin en révisant la Constitution, dans le prolongement de la loi de 2025 partiellement censurée ; il ne propose pas d'abaisser la majorité pénale.",
+      "source": "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
+      "citation": "Gabriel Attal veut que l'excuse de minorité ne soit plus automatique.",
+      "date_source": "2026-06-10",
+      "confiance": "programme",
+      "relu": false
     },
     "sec_videosurveillance": {
       "valeur": -1,
-      "resume": "Après les violences d'octobre 2026, il propose d'utiliser la reconnaissance faciale et l'intelligence artificielle pour identifier les auteurs de pillages ; pas de proposition de généralisation trouvée.",
-      "source": "https://attalpresident.fr/actualites/gabriel-attal-rtl-retablir-ordre-jeunesse-avenir-france",
-      "citation": "utiliser la reconnaissance faciale et l'intelligence artificielle pour identifier les pilleurs et permettre des condamnations rapides.",
-      "date_source": "2026-10-19",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Veut pérenniser la vidéoprotection algorithmique testée pendant les Jeux olympiques de 2024, avec des règles pour protéger les libertés ; pas de proposition de généralisation trouvée.",
+      "source": "https://attalpresident.fr/programme/mesures/perenniser-videoprotection-algorithmique",
+      "citation": "Gabriel Attal veut pérenniser cette vidéoprotection algorithmique, avec des règles claires pour protéger les libertés.",
+      "date_source": "2026-12-02",
+      "confiance": "programme",
+      "relu": false
     },
     "imm_baisse": {
       "valeur": -2,
-      "resume": "Son programme veut « accueillir moins pour accueillir mieux » : priorité à l'immigration de travail via un système à points « comme au Canada » et un regroupement familial « mieux encadré » qui « doit donc diminuer », sans objectif chiffré.",
-      "source": "https://attalpresident.fr/programme/frontieres",
-      "citation": "Notre ligne est claire, ce que nous voulons, c’est accueillir moins pour accueillir mieux, privilégier l’immigration de travail au détriment d’autres types d’immigration comme le regroupement familial, qui doit être mieux encadré et qui doit donc diminuer.",
-      "date_source": "2026",
+      "resume": "Veut « accueillir moins pour accueillir mieux » : quotas votés par le Parlement, priorité à l'immigration de travail et regroupement familial durci, sans objectif chiffré.",
+      "source": "https://attalpresident.fr/programme/mesures/preference-travail-constitution",
+      "citation": "Inscrire une « préférence travail » dans la Constitution et réduire l'immigration familiale au profit de l'immigration professionnelle. […] « Accueillir moins pour accueillir mieux. »",
+      "date_source": "2026-08-25",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "imm_ame": {
       "valeur": 0,
@@ -181,12 +181,12 @@
       "relu": true
     },
     "imm_preference": {
-      "valeur": null,
-      "resume": "Aucune position trouvée ; son programme parle de « préférence travail » (immigration choisie par points), sans réserver de prestations aux Français.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Défend une attribution du logement social fondée sur le travail plutôt que sur la nationalité, en opposition aux propositions de Marine Le Pen ; il veut par ailleurs supprimer toute prestation sociale à l'expiration du titre de séjour.",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social",
+      "citation": "Sur le logement social, Gabriel Attal a défendu une attribution davantage fondée sur le travail que sur la nationalité, s'opposant ainsi aux propositions de Marine Le Pen.",
+      "date_source": "2026-11-16",
+      "confiance": "declaration",
       "relu": false
     },
     "eur_integration": {
@@ -209,12 +209,12 @@
     },
     "eur_ukraine": {
       "valeur": -2,
-      "resume": "Son programme affirme : « Nous allons continuer sans relâche à soutenir l'Ukraine » et appelle à « poursuivre et amplifier » le réarmement.",
-      "source": "https://attalpresident.fr/programme/frontieres",
-      "citation": "Nous allons continuer sans relâche à soutenir l’Ukraine.",
-      "date_source": "2026",
+      "resume": "Veut poursuivre le soutien à l'Ukraine, notamment en mobilisant les avoirs russes gelés en Europe.",
+      "source": "https://doc.attal.app/programme.pdf",
+      "citation": "Poursuivre le soutien à l’Ukraine, notamment en mobilisant les plus de 200 Mds€ d’avoirs russes gelés en Europe.",
+      "date_source": "2026-12-10",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eur_otan": {
       "valeur": null,
@@ -226,12 +226,12 @@
       "relu": false
     },
     "eur_defense3": {
-      "valeur": null,
-      "resume": "Son programme veut « poursuivre et amplifier » le réarmement, sans objectif chiffré en pourcentage du PIB.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Propose de porter le budget de la défense à 3 % du PIB d'ici 2032, puis à 3,5 % en 2035.",
+      "source": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+      "citation": "Porter le budget de la défense à 3 % du PIB d'ici 2032 puis à 3,5 % en 2035.",
+      "date_source": "2026-12-02",
+      "confiance": "programme",
       "relu": false
     },
     "soc_medecins": {
@@ -254,12 +254,12 @@
     },
     "soc_rsa": {
       "valeur": -2,
-      "resume": "Premier ministre, a annoncé la généralisation du RSA conditionné à 15 heures d'activité dans sa déclaration de politique générale ; le programme 2027 n'en parle pas.",
-      "source": "https://www.vie-publique.fr/discours/292847-declaration-de-politique-generale-gabriel-attal-30012024",
-      "citation": "Dans 18 départements, nous avons lancé une expérimentation qui conditionne le RSA à 15 heures d'activité pour l'insertion. Je vous annonce que nous généraliserons ce dispositif à tous les départements de France, d'ici le 1er janvier 2025.",
-      "date_source": "2024-01-30",
+      "resume": "A rappelé en novembre 2026 sa volonté de poursuivre les 15 heures d'activité pour les bénéficiaires du RSA, qu'il avait généralisées comme Premier ministre ; propose aussi une allocation sociale unique plafonnée à 75 % du SMIC.",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-petits-patrons-professionnels-liberaux-lci",
+      "citation": "Il a par ailleurs rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA.",
+      "date_source": "2026-11-12",
       "confiance": "declaration",
-      "relu": true
+      "relu": false
     },
     "soc_100secu": {
       "valeur": null,
@@ -271,13 +271,13 @@
       "relu": false
     },
     "soc_chomage": {
-      "valeur": 1,
-      "resume": "Son programme porte « une réforme de l'assurance chômage qui incite au travail », sans préciser de baisse de la durée ou du montant des indemnités ; Premier ministre, il avait engagé une réforme de l'assurance chômage stoppée par la dissolution.",
-      "source": "https://attalpresident.fr/programme/travail-salaires",
-      "citation": "C’est pourquoi je porte une réforme de l’assurance chômage qui incite au travail et qui créerait 100 000 emplois supplémentaires.",
-      "date_source": "2026",
+      "valeur": 2,
+      "resume": "Propose une durée maximale d'indemnisation de 15 mois et une durée minimale de cotisation de 8 mois pour ouvrir des droits, avec 5 milliards d'euros d'économies.",
+      "source": "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards",
+      "citation": "La réforme porte la durée maximale d'indemnisation à 15 mois et la durée de cotisation minimale ouvrant des droits à 8 mois.",
+      "date_source": "2026-12-02",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "edu_prive": {
       "valeur": null,
@@ -290,12 +290,12 @@
     },
     "edu_autorite": {
       "valeur": 0,
-      "resume": "Veut rétablir dès son élection les mesures du « Choc des savoirs » (dont les groupes de niveau) et une école « où l'autorité du professeur est respectée », et viser moins de 20 élèves par classe, notamment en primaire.",
-      "source": "https://attalpresident.fr/programme/education",
-      "citation": "l’une de mes premières décisions sera d’en rétablir les mesures. […] une opportunité pour avoir moins d’élèves par classe notamment en primaire où nous devons viser moins de 20 élèves par classe comme dans les meilleurs systèmes éducatifs européens.",
-      "date_source": "2026",
+      "resume": "Propose un conseil de discipline dès le primaire et une échelle nationale des sanctions, et aussi moins de 20 élèves par classe en primaire, des groupes de niveau et des classes passerelles.",
+      "source": "https://doc.attal.app/programme.pdf",
+      "citation": "Moins de 20 élèves par classe en primaire. […] Un conseil de discipline dès l’école primaire, avec une échelle nationale des sanctions.",
+      "date_source": "2026-12-10",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "edu_signes": {
       "valeur": null,
@@ -352,13 +352,13 @@
       "relu": true
     },
     "ins_parlementaires": {
-      "valeur": -1,
-      "resume": "Dans son discours d'Arras (septembre 2025), a évoqué la réduction du nombre de parlementaires, sans en préciser l'ampleur.",
-      "source": "https://www.franceinfo.fr/politique/gabriel-attal/en-meeting-a-arras-gabriel-attal-appelle-a-une-ve-republique-du-21e-siecle_7505410.html",
-      "citation": "Il a également évoqué la réduction du nombre de parlementaires, la suppression de strates de collectivités territoriales",
-      "date_source": "2025-09-21",
-      "confiance": "declaration",
-      "relu": true
+      "valeur": -2,
+      "resume": "Propose de passer de 577 à 350 députés et de 348 à 200 sénateurs.",
+      "source": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+      "citation": "Réduire le nombre de députés de 577 à 350 et celui des sénateurs de 348 à 200",
+      "date_source": "2026-08-02",
+      "confiance": "programme",
+      "relu": false
     },
     "ins_voteblanc": {
       "valeur": null,
@@ -371,12 +371,12 @@
     },
     "eco_libre_echange": {
       "valeur": 1,
-      "resume": "Propose des barrières commerciales ciblées (taxes à l'importation sur des produits chinois vendus à perte, contrôle des investissements chinois), sans position sur les accords de libre-échange en général.",
-      "source": "https://attalpresident.fr/programme/frontieres",
-      "citation": "c’est accepter de mettre en place des barrières commerciales claires : des taxes à l’importation ciblées sur les produits chinois vendus à perte (acier, voitures électriques, panneaux solaires)",
-      "date_source": "2026",
+      "resume": "S'oppose au traité Mercosur en l'état, demande des clauses miroir dans les accords commerciaux et propose des taxes à l'importation ciblées sur les produits chinois vendus à perte, sans rejeter les accords de libre-échange en général.",
+      "source": "https://attalpresident.fr/programme/mesures/refuser-mercosur",
+      "citation": "Gabriel Attal s'oppose fermement au traité Mercosur. Il exige en contrepartie l'intégration systématique de clauses miroir dans les accords commerciaux que la France signe",
+      "date_source": "2026-06-04",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eco_succession": {
       "valeur": -1,
@@ -406,12 +406,12 @@
       "relu": false
     },
     "ecol_eau_agricole": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Veut planifier et accélérer les petites retenues d'eau multi-usages, tout en visant une économie de 1 000 milliards de litres d'eau par an d'ici 2035, tous usages confondus.",
+      "source": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles",
+      "citation": "Gabriel Attal veut planifier et accélérer les petites retenues d'eau multi-usages, créer des stockages d'eau partagés et sécuriser l'accès à l'eau.",
+      "date_source": "2026-08-10",
+      "confiance": "programme",
       "relu": false
     },
     "ecol_zfe": {
@@ -433,31 +433,31 @@
       "relu": false
     },
     "sec_legitime_defense": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "A voté pour la proposition de loi instaurant une présomption de légitime défense pour les forces de l'ordre (scrutin public n° 7987 du 7 juillet 2026, première lecture) ; aucune déclaration personnelle trouvée ; valeur 1 : vote pour un texte entier (règle de codage).",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+      "citation": "Scrutin public n°7987 sur l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions (première lecture).",
+      "date_source": "2026-07-07",
+      "confiance": "declaration",
       "relu": false
     },
     "sec_police_municipale": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Veut une police municipale armée dans chaque ville de plus de 10 000 habitants et des pouvoirs de police du maire renforcés, tout en prévoyant davantage de policiers et de gendarmes nationaux sur le terrain.",
+      "source": "https://attalpresident.fr/programme/mesures/police-municipale-armee-villes-10-000-habitants",
+      "citation": "Gabriel Attal veut qu'il y ait une police municipale armée et formée dans chaque ville de plus de 10 000 habitants.",
+      "date_source": "2026-12-02",
+      "confiance": "programme",
       "relu": false
     },
     "imm_travail": {
       "valeur": -1,
-      "resume": "Veut privilégier l'immigration de travail par rapport au regroupement familial, avec un système à points fondé sur une offre d'emploi, un logement et la maîtrise du français.",
-      "source": "https://attalpresident.fr/programme/frontieres",
-      "citation": "Notre ligne est claire, ce que nous voulons, c’est accueillir moins pour accueillir mieux, privilégier l’immigration de travail au détriment d’autres types d’immigration comme le regroupement familial, qui doit être mieux encadré et qui doit donc diminuer.",
-      "date_source": "2026",
+      "resume": "Veut inscrire une « préférence travail » dans la Constitution et réduire l'immigration familiale au profit de l'immigration professionnelle, avec des quotas limitatifs par métier et un système à points.",
+      "source": "https://attalpresident.fr/programme/mesures/preference-travail-constitution",
+      "citation": "L'immigration familiale doit être réduite au profit de l'immigration professionnelle, une priorité qui s'imposera durablement, quelle que soit la majorité du moment.",
+      "date_source": "2026-08-25",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "imm_asile_externalise": {
       "valeur": null,
@@ -487,21 +487,21 @@
       "relu": false
     },
     "eur_dissuasion": {
-      "valeur": -1,
-      "resume": "Soutient la doctrine de « dissuasion nucléaire avancée » proposée par Emmanuel Macron et estime que la défense de l'Europe repose en partie sur la France.",
-      "source": "https://attalpresident.fr/programme/frontieres",
-      "citation": "Notre dissuasion nucléaire doit être un outil de puissance, à travers notamment la doctrine de dissuasion nucléaire avancée proposée par le président de la République. Car la France doit être capable de dissuader, de se projeter, elle et ses alliés, de commander.",
-      "date_source": "2026",
+      "valeur": -2,
+      "resume": "Veut étendre le parapluie nucléaire français aux alliés européens, la décision finale restant au président de la République.",
+      "source": "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire",
+      "citation": "Gabriel Attal veut que la France étende son parapluie atomique pour devenir l'assurance-vie du continent",
+      "date_source": "2026-06-16",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eur_elargissement": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Défend une adhésion progressive de l'Ukraine à l'Union européenne et veut préparer le retour du Royaume-Uni ; pas de position trouvée sur les autres pays candidats.",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-bfmtv-kyiv-ukraine-destin-europeen",
+      "citation": "Gabriel Attal propose une adhésion progressive de l'Ukraine, pour protéger nos intérêts, notamment agricoles.",
+      "date_source": "2026-12-19",
+      "confiance": "declaration",
       "relu": false
     },
     "soc_capitalisation": {
@@ -523,30 +523,30 @@
       "relu": false
     },
     "soc_loyers": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "Estime que l'encadrement des loyers ne crée pas de logements et peut bloquer le marché, sans défendre une suppression brutale des protections existantes.",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+      "citation": "Sans défendre une suppression brutale des protections existantes, il estime que ce dispositif ne permet pas de créer de nouveaux logements et peut contribuer à bloquer le marché.",
+      "date_source": "2026-11-11",
+      "confiance": "declaration",
       "relu": false
     },
     "edu_selection_universite": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "S'est dit attaché au principe de sélection dans l'enseignement supérieur ; son programme veut conserver Parcoursup en le réformant et supprimer ou refondre les filières à faible insertion.",
+      "source": "https://attalpresident.fr/actualites/gabriel-attal-rencontres-avenir-saint-raphael-france-premiere-puissance-europe-dix-ans",
+      "citation": "Sur l’éducation, il a réaffirmé son attachement à l’exigence scolaire et au principe de sélection dans l’enseignement supérieur",
+      "date_source": "2026-11-08",
+      "confiance": "declaration",
       "relu": false
     },
     "edu_remuneration": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "Propose 200 euros nets de plus par mois pour tous les professeurs et jusqu'à 500 euros en milieu de carrière, sans part liée au mérite.",
+      "source": "https://doc.attal.app/programme.pdf",
+      "citation": "La plus forte revalorisation jamais réalisée : 200 € nets de plus par mois pour tous les professeurs et jusqu’à 500 € en milieu de carrière.",
+      "date_source": "2026-12-10",
+      "confiance": "programme",
       "relu": false
     },
     "ins_cumul": {

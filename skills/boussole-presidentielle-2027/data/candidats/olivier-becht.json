@@ -1,0 +1,571 @@
+{
+  "slug": "olivier-becht",
+  "format": 2,
+  "nom": "Olivier Becht",
+  "parti": "Divers centre (député apparenté au groupe Ensemble pour la République)",
+  "statut": "déclaré",
+  "programme": "disponible",
+  "programme_url": "https://becht2027.fr/projet-france/",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature annoncée le 24 septembre 2026 (date confirmée par CNews, https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa) et réaffirmée sur Sud Radio en octobre (https://www.sudradio.fr/politique/olivier-becht-je-suis-candidat-a-lelection-presidentielle-et-jirai-jusquau-bout) ; tour de France engagé le 12 novembre 2026, toujours en campagne d'après son site au 27 novembre. Se définit comme d'« extrême centre » ; député du Haut-Rhin, ministre délégué au Commerce extérieur de 2022 à 2024. Programme « Le Projet France » : cinq pages thématiques et un livre en 11 parties lisible en entier sur becht2027.fr. Ces pages ne sont pas datées : date_source « 2026-11 » estimée d'après l'article du site qui cite la partie 4 (23 novembre 2026). Votes à l'Assemblée relevés sur assemblee-nationale.fr ; il n'a pas pris part aux scrutins sur la taxe Zucman (n° 881 et 3300), le soutien à l'Ukraine (n° 988), les déserts médicaux (n° 1607), le droit du sol à Mayotte (n° 697 et 1308), la légitime défense des policiers (n° 7987) ni l'article sur les ZFE (n° 2190).",
+  "positions": {
+    "eco_retraite": {
+      "valeur": 0,
+      "resume": "Propose un système à points où chacun choisit son âge de départ après un certain nombre de trimestres cotisés, sans âge légal affiché, tout en jugeant l'allongement de la vie active « inévitable » ; a voté le 12 novembre 2025 pour l'article suspendant la réforme de 2023 (scrutin n° 3684).",
+      "source": "https://becht2027.fr/chapitre/partie-5/",
+      "citation": "Chacun choisit l’âge de son départ après un certain nombre de trimestres cotisés.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eco_smic": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eco_depenses": {
+      "valeur": -2,
+      "resume": "Exclut toute hausse du taux des impôts et propose un abattement de 3 % sur toutes les dépenses publiques, soit environ 50 milliards d'euros d'économies.",
+      "source": "https://becht2027.fr/chapitre/partie-10/",
+      "citation": "Ne pas augmenter les impôts oblige donc à baisser les dépenses. La seule solution plausible à court terme est le rabot, celui que j’ai employé dans ma ville dès le lendemain des élections : un abattement égalitaire sur toutes les dépenses.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eco_patrimoine": {
+      "valeur": 2,
+      "resume": "S'engage à ne modifier aucun taux d'imposition, à la hausse comme à la baisse, et rejette l'idée de financer le redressement en taxant davantage les plus riches.",
+      "source": "https://becht2027.fr/chapitre/partie-10/",
+      "citation": "Nous aurons donc le courage de dire ce que personne n’a osé : le taux des impôts n’augmentera pas, mais ne baissera pas non plus. Ni hausse ni baisse.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eco_35h": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_nucleaire": {
+      "valeur": -2,
+      "resume": "Son plan de carburants de synthèse repose sur un développement « massif » de la production d'électricité nucléaire et renouvelable, sans nombre de réacteurs précisé.",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "C’est un effort colossal, qui mobilisera la Nation pendant 20 ans, près de 150 milliards d’investissement et un développement massif de notre production électrique, nucléaire et renouvelable.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "ecol_renouvelables": {
+      "valeur": 1,
+      "resume": "Prévoit un développement « massif » de la production d'électricité renouvelable, aux côtés du nucléaire, sans citer précisément l'éolien ou le solaire.",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "C’est un effort colossal, qui mobilisera la Nation pendant 20 ans, près de 150 milliards d’investissement et un développement massif de notre production électrique, nucléaire et renouvelable.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "ecol_normes": {
+      "valeur": 1,
+      "resume": "Veut supprimer en deux ans la moitié des normes, tous domaines confondus, en disant ne pas renoncer aux exigences environnementales et passer à des obligations de résultat.",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "La moitié de ces normes et des procédures sera supprimée en 2 ans.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "ecol_thermique2035": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_aerien": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "sec_peines": {
+      "valeur": null,
+      "resume": "Veut réformer les remises de peine pour les détenus dangereux et créer des peines de prison courtes, sans se prononcer sur des peines minimales.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "sec_prisons": {
+      "valeur": 0,
+      "resume": "Propose à la fois davantage de travaux d'intérêt général pour les petits délits et la construction de places de prison (petites prisons modulaires, haute sécurité).",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "Nous développerons la justice résolutive, les travaux d’intérêt général pour les petits délits, afin que les auteurs réparent les dégâts, et davantage d’amendes forfaitaires délictuelles pour frapper aussitôt au portefeuille.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "sec_cannabis": {
+      "valeur": -1,
+      "resume": "Annonce une « guerre contre la drogue », avec un accompagnement des consommateurs pour faire baisser la demande ; le cannabis n'est pas cité.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "Nous mènerons une guerre contre la drogue, et nous la gagnerons.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "sec_mineurs": {
+      "valeur": 1,
+      "resume": "A voté le 13 mai 2025 pour la proposition de loi renforçant l'autorité de la justice à l'égard des mineurs délinquants, qui restreint notamment l'atténuation de peine pour certains mineurs de plus de 16 ans.",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/1624",
+      "citation": "Scrutin public n°1624 sur l'ensemble de la proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire).",
+      "date_source": "2025-05-13",
+      "confiance": "declaration",
+      "relu": false
+    },
+    "sec_videosurveillance": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_baisse": {
+      "valeur": -2,
+      "resume": "Veut mettre fin à « l'immigration subie » : contingents d'étudiants et de réfugiés votés par le Parlement, regroupement familial limité, nombre de titres de séjour réduit à cinq, avec un accueil maintenu des travailleurs selon les besoins.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "Pour attirer les talents dont la France a besoin et mettre fin à l’immigration subie, nous lancerons le plus grand plan de contrôle de l’immigration jamais entrepris, guidé par trois principes : humanité, fermeté, efficacité.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "imm_ame": {
+      "valeur": null,
+      "resume": "Le programme supprime le titre de séjour « étranger malade » et vise le « tourisme sanitaire », sans mentionner l'aide médicale de l'État.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_regularisation": {
+      "valeur": -2,
+      "resume": "Pose que toute personne en situation irrégulière doit être reconduite, sans peine pénale pour le séjour illégal, et supprime les titres de séjour hors des cinq catégories prévues.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "Il n’y aura pas de peine pénale pour le séjour illégal : une personne en situation irrégulière doit être reconduite, non remplir des prisons réservées à ceux qui menacent la société.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "imm_droitdusol": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_preference": {
+      "valeur": -1,
+      "resume": "Ouvre la protection sociale à toute personne résidant régulièrement en France, à la condition, identique pour tous, de contribuer par l'impôt, les cotisations ou le bénévolat.",
+      "source": "https://becht2027.fr/chapitre/partie-5/",
+      "citation": "Le principe est simple : toute personne résidant régulièrement en France a droit à une protection qui la couvre, de la naissance à la mort, contre tous les risques de la vie",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eur_integration": {
+      "valeur": -2,
+      "resume": "Propose une Confédération de 6 à 10 États volontaires, dotée d'un Parlement, d'un budget et de cinq compétences (défense, innovation, énergie, financement, diplomatie), l'Union à 27 restant centrée sur le marché.",
+      "source": "https://becht2027.fr/chapitre/partie-9/",
+      "citation": "Elle exercerait les cinq compétences qui fondent la puissance moderne : la défense, l’innovation et un marché unifié de l’intelligence artificielle, l’énergie et ses réserves stratégiques, le financement de l’économie, la diplomatie des valeurs et des matières premières.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eur_primaute": {
+      "valeur": null,
+      "resume": "Veut réformer la Constitution et engager la révision du droit européen pour appliquer sa politique migratoire ; ne se prononce pas sur la primauté en cas de conflit.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_ukraine": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_otan": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_defense3": {
+      "valeur": null,
+      "resume": "Annonce un effort de défense « sans équivalent depuis 80 ans » et a voté l'actualisation de la programmation militaire (1er juillet 2026), sans objectif en pourcentage du PIB.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_medecins": {
+      "valeur": null,
+      "resume": "Veut former davantage de soignants et ouvrir une faculté de médecine dans presque chaque département ; ne se prononce pas sur la régulation de l'installation.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_findevie": {
+      "valeur": 1,
+      "resume": "A voté pour la proposition de loi créant un droit à l'aide à mourir à chaque lecture de 2026, dont la lecture définitive du 15 juillet 2026.",
+      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+      "citation": "Scrutin public n°8280 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).",
+      "date_source": "2026-07-15",
+      "confiance": "declaration",
+      "relu": false
+    },
+    "soc_rsa": {
+      "valeur": -2,
+      "resume": "Remplace le RSA par un « CDI universel » au salaire minimum : sans emploi, la personne doit se former ou consacrer 25 heures par semaine à une collectivité ou une association.",
+      "source": "https://becht2027.fr/chapitre/partie-5/",
+      "citation": "Sans poste, le salaire de base est maintenu, mais la personne doit alors se former, ou, si l’emploi tarde malgré tout, consacrer vingt-cinq heures par semaine au service d’une collectivité ou d’une association.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "soc_100secu": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_chomage": {
+      "valeur": 1,
+      "resume": "Remplace l'assurance chômage par un « CDI universel » garantissant le salaire minimum sous condition de formation ou d'activité, avec plus de 20 milliards d'euros d'économies attendues sur le chômage et l'inactivité.",
+      "source": "https://becht2027.fr/chapitre/partie-5/",
+      "citation": "Rompre ce contrat, ou le perdre pour faute grave, n’ouvre droit à aucune autre prestation, car le CDI universel remplace justement l’assurance chômage, le revenu de solidarité et les aides au logement.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "edu_prive": {
+      "valeur": null,
+      "resume": "Demande que l'école publique comme privée veille à la mixité, sans se prononcer sur le financement du privé.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "edu_autorite": {
+      "valeur": -1,
+      "resume": "Met l'accent sur le respect et le calme en classe et des poursuites systématiques en cas d'agression d'enseignant, à côté de mesures de mentorat et de soutien.",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "On y réapprendra aussi les savoir-être, le respect et la canalisation de la violence, car aucun savoir ne se transmet dans le chahut",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "edu_signes": {
+      "valeur": 1,
+      "resume": "Veut imposer que les tenues religieuses dans l'espace public soient « compatibles avec les valeurs et coutumes de la République » ; les parents accompagnateurs ne sont pas cités.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "Nous imposerons que les tenues portées au nom de la religion dans l’espace public soient compatibles avec les valeurs et coutumes de la République.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "edu_etudiants": {
+      "valeur": null,
+      "resume": "Propose un prêt garanti par l'État ouvert à tous les étudiants (environ 850 euros par mois pendant cinq ans), ni allocation ni bourse : hors des deux pôles.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "edu_apprentissage": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_proportionnelle": {
+      "valeur": null,
+      "resume": "Ne défend la proportionnelle que pour le Parlement de la Confédération européenne qu'il propose ; rien trouvé sur les législatives.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_ric": {
+      "valeur": -2,
+      "resume": "Propose un référendum d'initiative citoyenne ouvert à 2 % du corps électoral, sur tout sujet de l'article 34 de la Constitution.",
+      "source": "https://becht2027.fr/chapitre/partie-8/",
+      "citation": "Mais la plus grande réforme sera l’instauration d’un référendum d’initiative citoyenne.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "ins_6e": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_parlementaires": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_voteblanc": {
+      "valeur": -2,
+      "resume": "Propose de reconnaître le vote blanc : s'il atteint la moitié des votants, l'élection est annulée et rejouée dans les trois mois.",
+      "source": "https://becht2027.fr/chapitre/partie-8/",
+      "citation": "Pour les autres scrutins, le vote blanc sera enfin reconnu : lorsqu’il atteint la moitié des votants, l’élection sera annulée et rejouée dans les trois mois",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eco_libre_echange": {
+      "valeur": 1,
+      "resume": "Veut rester ouvert au commerce tout en imposant des mesures miroirs aux produits importés ; a approuvé par son vote, le 26 novembre 2024, la déclaration du Gouvernement sur l'accord avec le Mercosur (scrutin n° 456).",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "La première chose à faire est de protéger nos marchés de la concurrence déloyale. Chaque loi devra comporter des mesures miroirs : tout produit qui entre sur notre territoire doit respecter les normes que nous imposons à nos propres producteurs.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eco_succession": {
+      "valeur": -1,
+      "resume": "Veut faciliter la transmission d'un « petit patrimoine » et exonérer de droits de succession les sommes laissées sept ans dans un fonds souverain, sans baisse générale des taux.",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "Permettre à chacun de se constituer un petit patrimoine et de le transmettre à ses enfants sans être écrasé par les droits de succession.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eco_nationalisation": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_zan": {
+      "valeur": 2,
+      "resume": "Prévoit des dérogations au « zéro artificialisation nette » pour installer de nouvelles activités, tout en disant protéger la terre agricole.",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "Et là où il faudra installer de nouvelles activités, nous saurons déroger à la règle du zéro artificialisation nette, qui ne doit pas devenir le prétexte à tout interdire",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "ecol_eau_agricole": {
+      "valeur": null,
+      "resume": "Dit qu'il faut « régler la question de l'eau » pour l'agriculture, sans préciser la solution retenue.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_zfe": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "sec_controle_identite": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "sec_legitime_defense": {
+      "valeur": 1,
+      "resume": "Prévoit une protection légale des policiers en légitime défense, sans préciser s'il s'agit d'une présomption ; n'a pas pris part au vote du 7 juillet 2026 sur ce texte.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "la loi protégera les policiers en légitime défense et les enseignants face aux élèves violents, pour qu’ils ne soient pas condamnés plus durement que leurs agresseurs",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "sec_police_municipale": {
+      "valeur": -2,
+      "resume": "Veut des polices municipales « aux pouvoirs renforcés » et une dotation pour recruter 10 000 policiers municipaux ou intercommunaux.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "la coordination avec des polices municipales aux pouvoirs renforcés fera renaître, au niveau local, le retour de l’autorité",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "imm_travail": {
+      "valeur": -1,
+      "resume": "Prévoit des titres de séjour pour les travailleurs selon les besoins du marché et une agence chargée de recruter des talents à l'étranger, ainsi qu'un plan de formation par l'apprentissage en France.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "Enfin, une agence recherchera les talents dont la France a besoin, accueillis après vérification de la langue et des valeurs, avec accès à la nationalité au bout de 5 ans sans condamnation.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "imm_asile_externalise": {
+      "valeur": 1,
+      "resume": "Veut que les demandes d'asile soient d'abord déposées dans un centre à l'étranger ; celles des personnes déjà présentes seraient instruites en France, en centre fermé.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "Toute demande devra d’abord être déposée dans un centre à l’étranger, recours compris",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "imm_naturalisation": {
+      "valeur": -1,
+      "resume": "Conditionne la nationalité à une intégration durable, au bout de 10 ans pour les travailleurs et de 7 ans pour les réfugiés, avec une voie à 5 ans pour les talents recrutés.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "Les travailleurs, selon les besoins du marché, relèveront de cinq variantes, du stagiaire à l’investisseur, l’intégration durable pouvant ouvrir la nationalité au bout de 10 ans.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eur_service_militaire": {
+      "valeur": 0,
+      "resume": "Maintient un service militaire volontaire et y ajoute un engagement citoyen de 10 mois pour chaque Français, à effectuer dans les armées ou auprès de la police, des pompiers ou de la sécurité civile.",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "citation": "chaque Français consacrera, au cours de sa vie active, 10 mois à la protection de la Nation, d’un bloc au sein des armées ou par séquences aux côtés de la gendarmerie, de la police, des pompiers ou de la sécurité civile",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eur_dissuasion": {
+      "valeur": -2,
+      "resume": "Propose que l'arme nucléaire française assure aussi la défense de la Confédération européenne, sur décision conjointe des deux présidents, la France restant seule maîtresse de son emploi pour son territoire.",
+      "source": "https://becht2027.fr/chapitre/partie-9/",
+      "citation": "si ses intérêts vitaux sont menacés, la France assure la sécurité par l’arme nucléaire selon le principe des deux clés, la décision exigeant l’accord conjoint du Président français et du Président de la Confédération",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "eur_elargissement": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_capitalisation": {
+      "valeur": -1,
+      "resume": "Permet à chacun de compléter sa pension par points avec une épargne de capitalisation facultative, abondée par les parents et grands-parents en franchise d'impôt.",
+      "source": "https://becht2027.fr/chapitre/partie-5/",
+      "citation": "Chacun pourra compléter sa pension par une épargne de capitalisation, que parents et grands-parents pourront abonder en franchise d’impôt.",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "soc_allocations_familiales": {
+      "valeur": null,
+      "resume": "Propose des allocations familiales dès le premier enfant et plafonnées au-delà du cinquième, sans dire si elles dépendraient des revenus.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_loyers": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "edu_selection_universite": {
+      "valeur": -2,
+      "resume": "Remplace Parcoursup par une épreuve complémentaire au baccalauréat conditionnant l'entrée dans l'enseignement supérieur, avec des places ajustées aux besoins de l'emploi.",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "Parcoursup sera supprimé et remplacé par une épreuve complémentaire au baccalauréat, propre à chaque spécialité, conditionnant l’entrée à l’université, en grande école, en IUT ou en BTS",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "edu_remuneration": {
+      "valeur": 1,
+      "resume": "Propose une revalorisation définie par grade (1,8 SMIC pour un professeur des écoles, 2,3 pour un agrégé en début de carrière), sans part liée au mérite.",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "citation": "Pour revaloriser la profession, leurs salaires retrouveront l’écart au salaire minimum d’il y a 30 ans, 1,8 SMIC pour un professeur des écoles et 2,3 pour un agrégé en début de carrière",
+      "date_source": "2026-11",
+      "confiance": "programme",
+      "relu": false
+    },
+    "ins_cumul": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_mandat_unique": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    }
+  }
+}

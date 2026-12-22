@@ -4,28 +4,28 @@
   "nom": "Fabien Roussel",
   "parti": "Parti communiste français",
   "statut": "désigné par son parti",
-  "programme": "non publié",
-  "programme_url": null,
-  "mis_a_jour": "2026-10-21",
-  "notes": "Candidature approuvée par 72 % des adhérents du PCF lors de la consultation du 3 au 6 septembre 2026 et officialisée le 6 septembre 2026 (https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389) ; toujours candidat au 21 octobre 2026. Le site de campagne fabienroussel2027.fr n'a pas pu être consulté (accès bloqué) et aucun programme 2027 complet n'a été trouvé ailleurs que sur des agrégateurs. Plusieurs positions s'appuient désormais sur ses discours de 2025-2026 publiés sur pcf.fr (Fête de l'Humanité 2025, universités d'été 2025 et 2026) ; d'autres sur des textes du PCF de 2025 (confiance « deduite ») ; les autres restent déduites du programme 2022 « La France des Jours heureux ». Roussel n'est plus député depuis 2024. À revoir à la publication du programme 2027.",
+  "programme": "partiel",
+  "programme_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature approuvée par 72 % des adhérents du PCF (vote du 3 au 6 septembre 2026) et officialisée le 6 septembre 2026 (https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389) ; candidature confirmée au meeting d'Avion le 6 décembre 2026 (https://www.franceinfo.fr/elections/j-y-serai-fabien-roussel-confirme-qu-il-maintient-sa-candidature_8317389.html). Pas de programme complet au 22 décembre 2026 : le site de campagne fabienroussel2027.fr, désormais consultable, présente 20 mesures, un Plan Jeunesse 2027-2032 (6 octobre 2026) et renvoie au plan climat Empreinte 2050 du PCF (décembre 2026). Les autres positions viennent de ses discours et entretiens de 2025-2026, de textes du PCF (dont le programme des européennes de 2024) et du programme de 2022 « La France des Jours heureux » (confiance « deduite »). Roussel n'est plus député depuis 2024.",
   "positions": {
     "eco_retraite": {
       "valeur": -2,
-      "resume": "Au meeting de Vénissieux (8 avril 2025), a reproché au gouvernement de ne pas trouver les fonds « pour nous mettre la retraite à 62 ans, et abroger sa réforme ».",
-      "source": "https://www.pcf.fr/discours_fr_meeting_venissieux",
-      "citation": "où trouve-t-il ces 2 milliards, quand il est incapable d'en trouver 3 pour nous mettre la retraite à 62 ans, et abroger sa réforme ?",
-      "date_source": "2025-04-08",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Le site de campagne (« Vivre mieux ! En 20 mesures ») prévoit l'abrogation de la réforme de 2023 et le retour de la retraite à 60 ans à taux plein.",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "citation": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": false
     },
     "eco_smic": {
       "valeur": 2,
-      "resume": "Demande de porter le SMIC à 2 000 euros brut et d'indexer tous les salaires sur le SMIC (échelle mobile des salaires).",
-      "source": "https://www.pcf.fr/huma_25_discours_fr",
-      "citation": "Eh bien oui, il faut augmenter les salaires et nous demandons l'augmentation du SMIC à 2 000 € brut et une hausse de 10 % du point d'indice des fonctionnaires.",
-      "date_source": "2025-09-17",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Le site de campagne (« Vivre mieux ! En 20 mesures ») prévoit un SMIC à 2 200 euros brut par mois et l'indexation des salaires sur les prix.",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "citation": "Porter le SMIC à 2 200€ brut, […] représenterait une hausse d'environ 333€ par mois.",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": false
     },
     "eco_depenses": {
       "valeur": 2,
@@ -47,30 +47,30 @@
     },
     "eco_35h": {
       "valeur": -2,
-      "resume": "Déduit du programme du PCF : passer à la semaine de 32 heures sans diminution de salaire.",
-      "source": "https://www.pcf.fr/objectif_1",
-      "citation": "La semaine de travail passera à 32 heures, sans diminution de salaires",
-      "date_source": "2022",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "Dit vouloir aller vers la semaine de 32 heures, « un horizon », après avoir garanti les salaires et la production ; s'est opposé en décembre 2026 à David Lisnard, qui veut supprimer les 35 heures.",
+      "source": "https://www.tf1info.fr/politique/direct-video-fabien-rousselinvite-de-lci-suivre-la-grande-confrontation-ce-mercredi-9-septembre-2026-2463278.html",
+      "citation": "la réduction du temps de travail est un horizon. Les progrès de la société, comme la robotisation ou l'intelligence artificielle, doivent nous conduire vers les 32 heures.",
+      "date_source": "2026-09-09",
+      "confiance": "declaration",
+      "relu": false
     },
     "ecol_nucleaire": {
       "valeur": -2,
-      "resume": "Dans son discours à l'université d'été du PCF (août 2025), a cité parmi les priorités climatiques « la production de 20 nouvelles centrales nucléaires ».",
-      "source": "https://www.pcf.fr/ue_25_discours_fr",
-      "citation": "Nos priorités pour le climat c’est la construction de 200 000 logements par an, c’est la sortie du marché européen de l’électricité et la production de 20 nouvelles centrales nucléaires […]",
-      "date_source": "2025-08-26",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Le site de campagne (« Vivre mieux ! En 20 mesures ») prévoit la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "citation": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": false
     },
     "ecol_renouvelables": {
       "valeur": 1,
-      "resume": "Prévoit de doubler la production d'électricité décarbonée, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire.",
-      "source": "https://www.pcf.fr/ue_26_discours_fr",
-      "citation": "nous sommes la seule force politique à gauche à prévoir le doublement de la production d'électricité stable et décarbonée provenant autant des énergies renouvelables que du nucléaire.",
-      "date_source": "2026-08-26",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Le site de campagne (« Vivre mieux ! En 20 mesures ») prévoit de doubler la production d'électricité décarbonée d'ici 2050, en s'appuyant autant sur les renouvelables que sur le nucléaire.",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "citation": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire.",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": false
     },
     "ecol_normes": {
       "valeur": -1,
@@ -91,21 +91,21 @@
       "relu": true
     },
     "ecol_aerien": {
-      "valeur": null,
-      "resume": "Aucune position publique vérifiable trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Député, a cosigné en octobre 2021 un amendement (rejeté) relevant la taxe sur les billets d'avion à 30 ou 60 euros par passager, davantage en classe affaires et en jet privé ; pas de déclaration plus récente trouvée.",
+      "source": "https://www.assemblee-nationale.fr/dyn/15/amendements/4482A/AN/907.pdf",
+      "citation": "Cet amendement vise à modifier les niveaux de taxe sur les billets d’avion afin de les rendre plus cohérents avec les engagements de la France en termes d’émissions de gaz à effet de serre dans le cadre de l’Accord de Paris.",
+      "date_source": "2021-10-06",
+      "confiance": "declaration",
       "relu": false
     },
     "sec_peines": {
-      "valeur": null,
-      "resume": "Aucune position publique vérifiable trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 2,
+      "resume": "Interrogé sur les peines planchers en juin 2025, s'est dit défavorable à une automaticité des peines.",
+      "source": "https://www.bfmtv.com/replay-emissions/bfm-politique/peines-planchers-qu-il-y-ait-une-automaticite-des-peines-je-n-y-suis-pas-favorable-declare-fabien-roussel-pcf_VN-202506080181.html",
+      "citation": "Peines planchers: \"Qu'il y ait une automaticité des peines, je n'y suis pas favorable\", déclare Fabien Roussel (PCF)",
+      "date_source": "2025-06-08",
+      "confiance": "declaration",
       "relu": false
     },
     "sec_prisons": {
@@ -154,22 +154,22 @@
       "relu": true
     },
     "imm_ame": {
-      "valeur": null,
-      "resume": "Aucune position publique vérifiable trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Position déduite du programme du PCF pour les européennes de 2024 : accès inconditionnel à tous les soins pour les personnes exilées, sans mention de l'AME.",
+      "source": "https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf",
+      "citation": "Les personnes exilées arrivant dans un pays de l’UE doivent pouvoir accéder à tous les soins de façon inconditionnelle, et ce conformément au droit international",
+      "date_source": "2024-04",
+      "confiance": "deduite",
       "relu": false
     },
     "imm_regularisation": {
       "valeur": 2,
-      "resume": "Position déduite d'une déclaration du PCF (mars 2025) : exige la régularisation de tous les travailleurs sans papiers.",
-      "source": "https://www.pcf.fr/contre_xenophobie_racisme_antisemitisme_gagnons_egalite_des_droits",
-      "citation": "nous exigeons : La régularisation de tous les travailleuses et travailleurs sans-papiers",
-      "date_source": "2025-03-03",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "Fait de la régularisation des travailleurs sans papiers déjà présents en France sa « priorité » en matière d'immigration de travail.",
+      "source": "https://www.alternatives-economiques.fr/fabien-roussel-il-faut-relancer-l-economie-par-les-salaires_27-06-2026",
+      "citation": "Notre priorité doit être la régularisation des travailleurs sans papiers qui vivent et travaillent déjà en France.",
+      "date_source": "2026-06-27",
+      "confiance": "declaration",
+      "relu": false
     },
     "imm_droitdusol": {
       "valeur": -2,
@@ -199,40 +199,40 @@
       "relu": true
     },
     "eur_primaute": {
-      "valeur": null,
-      "resume": "Aucune position publique vérifiable trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 2,
+      "resume": "Position déduite du programme du PCF pour les européennes de 2024 : garantir la primauté de la Constitution française sur le droit européen et remettre en cause la primauté du droit de l'UE en matière sociale, économique, démocratique et environnementale.",
+      "source": "https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf",
+      "citation": "Nous appelons à garantir la primauté de la Constitution française, et celles des autres États membres, sur le droit européen.",
+      "date_source": "2024-04",
+      "confiance": "deduite",
       "relu": false
     },
     "eur_ukraine": {
-      "valeur": 0,
-      "resume": "Dit soutenir l'Ukraine y compris par des armes défensives, mais refuse les armes permettant de frapper la Russie et l'accord bilatéral de sécurité de 2024, en privilégiant un cessez-le-feu (Sud Radio, mars 2024).",
-      "source": "https://www.sudradio.fr/linvite-politique/ukraine-je-ne-veux-pas-que-la-france-entre-en-guerre-contre-la-russie-declare-fabien-roussel",
-      "citation": "\"Oui, il faut soutenir l’Ukraine avec des armes de défense, mais la France ne doit pas entrer en guerre et devenir co-belligérant !\"",
-      "date_source": "2024-03-07",
+      "valeur": 1,
+      "resume": "Demande de dire « stop » au « financement des guerres » et d'opposer des solutions diplomatiques aux armes en Ukraine ; en novembre 2026, plaide pour un accord rapide et refuse l'envoi de militaires français. En mars 2024, il acceptait encore la livraison d'armes défensives.",
+      "source": "https://www.pcf.fr/ue_26_discours_fr",
+      "citation": "dire stop à cette économie de guerre et à ce financement des guerres qui fait tant de mal à notre peuple. […] nous devons opposer les nôtres, les solutions politiques et diplomatiques plutôt que les armes et l'escalade militaire.",
+      "date_source": "2026-08-26",
       "confiance": "declaration",
-      "relu": true
+      "relu": false
     },
     "eur_otan": {
       "valeur": 2,
-      "resume": "Demande que la France sorte du commandement intégré de l'OTAN.",
-      "source": "https://www.pcf.fr/ue_25_discours_fr",
-      "citation": "La France doit sortir du commandement intégré de l’OTAN. C’est la condition de notre souveraineté stratégique.",
-      "date_source": "2025-08-26",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Le site de campagne (« Vivre mieux ! En 20 mesures ») prévoit la sortie de la France de l'OTAN, commandement militaire compris.",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "citation": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009.",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": false
     },
     "eur_defense3": {
       "valeur": 2,
-      "resume": "Refuse la hausse prévue du budget de la défense (36 milliards d'euros supplémentaires d'ici 2030), au profit des services publics.",
-      "source": "https://www.pcf.fr/ue_26_discours_fr",
-      "citation": "Ce sont 36 milliards d'euros pour le budget de la défense en plus, qui sonts prévu d'ici 2030. Et forcément moins d'argent pour nos services publics et pour nos concitoyens. Nous ne voulons pas de ces choix.",
-      "date_source": "2026-08-26",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Le site de campagne (« Vivre mieux ! En 20 mesures ») prévoit le gel des budgets militaires.",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "citation": "l'OTAN a fixé à ses membres un objectif de 5% du PIB, Fabien Roussel propose de geler les budgets militaires.",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": false
     },
     "soc_medecins": {
       "valeur": -2,
@@ -262,13 +262,13 @@
       "relu": true
     },
     "soc_100secu": {
-      "valeur": -1,
-      "resume": "Position déduite du programme de 2022 « La France des Jours heureux » : mettre fin au reste à charge et aller vers une prise en charge des soins à 100 % par la Sécurité sociale, sans préciser le sort des complémentaires santé.",
-      "source": "https://www.pcf.fr/objectif_2",
-      "citation": "La démocratie sociale et une réforme de progrès du financement permettront de mettre fin au reste à charge des dépenses de soins, d’aller vers une véritable prise en charge à 100 % […]",
-      "date_source": "2022",
-      "confiance": "deduite",
-      "relu": true
+      "valeur": -2,
+      "resume": "Le site de campagne (« Vivre mieux ! En 20 mesures ») prévoit une prise en charge à 100 % des soins prescrits par la Sécurité sociale, sans préciser le sort des complémentaires santé.",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "citation": "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits.",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": false
     },
     "soc_chomage": {
       "valeur": -2,
@@ -308,12 +308,12 @@
     },
     "edu_etudiants": {
       "valeur": -2,
-      "resume": "Position déduite du programme de 2022 « La France des Jours heureux » : un revenu de 850 euros par mois pour tous les étudiants, financé par une cotisation sociale et par l'État.",
-      "source": "https://www.pcf.fr/objectif_3",
-      "citation": "Un revenu, fixé à 850 euros par mois, pour tous les étudiants et toutes les étudiantes, sera mis en place",
-      "date_source": "2022",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "En réunion publique le 15 décembre 2026, a promis une allocation d'autonomie pour les étudiants ; le programme du PCF de 2022 la fixait à 850 euros par mois pour tous.",
+      "source": "https://www.fabienroussel2027.fr/posts",
+      "citation": "Aux lycéens mobilisés, il a promis une loi d'amnistie pour les jeunes poursuivis pour avoir manifesté, la rénovation immédiate des établissements et une allocation d'autonomie pour les étudiants.",
+      "date_source": "2026-12-15",
+      "confiance": "declaration",
+      "relu": false
     },
     "edu_apprentissage": {
       "valeur": null,
@@ -370,31 +370,31 @@
       "relu": false
     },
     "eco_libre_echange": {
-      "valeur": 2,
-      "resume": "Au meeting de Marseille (novembre 2025), annonce que les traités de libre-échange comme le CETA et le Mercosur ne seront pas appliqués, pour protéger les agriculteurs.",
-      "source": "https://www.pcf.fr/meeting_marseille_231125_discours_fr",
-      "citation": "Ensemble, avec le peuple souverain, nous déciderons de ne pas appliquer les traités de libre-échange mortifères tel que le CETA, le Mercosur. Nous protégerons nos agriculteurs, nos viticulteurs, notre gastronomie.",
-      "date_source": "2025-11-23",
+      "valeur": 1,
+      "resume": "Veut sortir de la logique des traités de libre-échange (il annonçait fin 2025 ne pas appliquer le CETA et le Mercosur), mais refuse un protectionnisme fondé uniquement sur les droits de douane et préfère le levier de l'investissement.",
+      "source": "https://www.alternatives-economiques.fr/fabien-roussel-il-faut-relancer-l-economie-par-les-salaires_27-06-2026",
+      "citation": "D’abord, il faut sortir de la logique des traités de libre-échange […] Pour autant, nous ne voulons pas remplacer le libre-échange par un protectionnisme nationaliste fondé uniquement sur les droits de douane.",
+      "date_source": "2026-06-27",
       "confiance": "declaration",
-      "relu": true
+      "relu": false
     },
     "eco_succession": {
       "valeur": 2,
-      "resume": "Déduit du programme du PCF (2022) : accentuer fortement la progressivité des droits de succession, avec une franchise de 170 000 euros.",
-      "source": "https://www.pcf.fr/moyen_1",
-      "citation": "La fiscalité des donations et des successions sera profondément réformée […] Sa progressivité sera fortement accentuée, en doublant le nombre de tranches en fonction de deux critères : la valeur des biens transmis et la capacité contributive (les ressources) des donataires",
-      "date_source": "2022",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "À la Fête de l'Humanité 2026, annonce taxer les héritages les plus élevés et exonérer ceux de moins de 200 000 euros.",
+      "source": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+      "citation": "Oui, nous taxerons les héritages les plus riches et nous exonérerons les héritages des classes populaires, nous exonérerons les héritages en dessous de 200 000 €",
+      "date_source": "2026-09-12",
+      "confiance": "declaration",
+      "relu": false
     },
     "eco_nationalisation": {
       "valeur": -2,
-      "resume": "À la Fête de l'Humanité 2025, défend un État « qui nationalise quand c'est nécessaire », par exemple ArcelorMittal, Vencorex et Sanofi ; le programme du PCF de 2022 prévoyait aussi de nationaliser les autoroutes.",
-      "source": "https://www.pcf.fr/huma_25_discours_fr",
-      "citation": "Nous avons besoin d'un Etat plus fort, d'un Etat stratège qui organise la relocalisation de la production, qui organise les filières, qui nationalise quand c'est nécessaire, comme à Arcelor, comme dans la chimie avec Vencorex et avec Sanofi.",
-      "date_source": "2025-09",
-      "confiance": "declaration",
-      "relu": true
+      "resume": "Le site de campagne (« Vivre mieux ! En 20 mesures ») prévoit la nationalisation de TotalEnergies et d'Engie, réunies avec EDF dans un pôle public de l'énergie, et celle de banques et d'industries stratégiques.",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "citation": "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": false
     },
     "ecol_zan": {
       "valeur": null,
@@ -406,21 +406,21 @@
       "relu": false
     },
     "ecol_eau_agricole": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 0,
+      "resume": "Interrogé sur les bassines, propose des « parlements de l'eau » par bassin versant et renvoie à une décision collective les choix sur les retenues, sans se prononcer pour ou contre.",
+      "source": "https://www.alternatives-economiques.fr/fabien-roussel-il-faut-relancer-l-economie-par-les-salaires_27-06-2026",
+      "citation": "Les choix relatifs aux retenues, à la protection des nappes phréatiques ou à l’entretien des cours d’eau doivent être décidés collectivement.",
+      "date_source": "2026-06-27",
+      "confiance": "declaration",
       "relu": false
     },
     "ecol_zfe": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "En février 2023, a qualifié les ZFE de « bombe sociale » et demandé un moratoire et un report dans le temps ; pas de déclaration plus récente trouvée.",
+      "source": "https://www.caradisiac.com/fabien-roussel-fermement-oppose-aux-zfe-201116.htm",
+      "citation": "Il faut un moratoire, il faut déplacer ces ZFE, il faut les décaler dans le temps.",
+      "date_source": "2023-02-28",
+      "confiance": "declaration",
       "relu": false
     },
     "sec_controle_identite": {
@@ -433,12 +433,12 @@
       "relu": true
     },
     "sec_legitime_defense": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Position déduite d'un communiqué du PCF (juillet 2026) contre la présomption de légitime défense pour les forces de l'ordre.",
+      "source": "https://www.pcf.fr/presomption_de_legitime_defense_une_remise_en_cause_dangereuse_de_letat_de_droit",
+      "citation": "L'adoption par l'Assemblée nationale de la proposition de loi instaurant une présomption de légitime défense pour les forces de l'ordre constitue une grave remise en cause des principes fondamentaux de notre État de droit.",
+      "date_source": "2026-07-08",
+      "confiance": "deduite",
       "relu": false
     },
     "sec_police_municipale": {
@@ -451,21 +451,21 @@
       "relu": true
     },
     "imm_travail": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 2,
+      "resume": "Sur les besoins de main-d'œuvre, met en avant la formation et les salaires avant l'immigration et critique l'idée de faire venir davantage de travailleurs étrangers, tout en demandant la régularisation de ceux déjà présents.",
+      "source": "https://www.alternatives-economiques.fr/fabien-roussel-il-faut-relancer-l-economie-par-les-salaires_27-06-2026",
+      "citation": "Concernant le besoin de main-d’œuvre, avant de parler d’immigration, parlons de formation, de salaires.",
+      "date_source": "2026-06-27",
+      "confiance": "declaration",
       "relu": false
     },
     "imm_asile_externalise": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Position déduite du programme du PCF pour les européennes de 2024, qui demande d'abolir l'externalisation des frontières de l'UE et de rejeter le pacte asile-migration.",
+      "source": "https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf",
+      "citation": "L’externalisation des frontières de l’Union européenne doit être abolie, car il en va de la dignité des personnes fuyant leurs pays d’origine",
+      "date_source": "2024-04",
+      "confiance": "deduite",
       "relu": false
     },
     "imm_naturalisation": {
@@ -496,21 +496,21 @@
       "relu": true
     },
     "eur_elargissement": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 2,
+      "resume": "Position déduite du programme du PCF pour les européennes de 2024, qui refuse l'élargissement de l'UE ; Fabien Roussel s'est lui-même dit hostile à l'adhésion de l'Ukraine en février 2025 (Public Sénat).",
+      "source": "https://rhone.pcf.fr/wp-content/uploads/sites/25/2024/04/Programme_europeennes_2024_maquette.pdf",
+      "citation": "Pour refuser l’élargissement de l’Union Européenne Un nouvel élargissement de l’Union européenne à huit pays et à 60 millions d’habitant·es supplémentaires ne ferait qu’aggraver le dumping social.",
+      "date_source": "2024-04",
+      "confiance": "deduite",
       "relu": false
     },
     "soc_capitalisation": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "Refuse une capitalisation obligatoire et veut une retraite garantie qui ne dépende pas de la Bourse, tout en admettant une épargne facultative en complément.",
+      "source": "https://www.tf1info.fr/politique/elections/presidentielle/video-retraite-par-capitalisation-elle-doit-etre-un-complement-jamais-la-source-de-revenus-garantis-juge-fabien-roussel-sur-lci-2476365.html",
+      "citation": "\"La capitalisation ne doit pas être obligatoire, surtout pas.\" […] la capitalisation, si elle peut être un complément, ne doit jamais être la source de revenus garantis pour des retraités.",
+      "date_source": "2026-11-17",
+      "confiance": "declaration",
       "relu": false
     },
     "soc_allocations_familiales": {
@@ -524,29 +524,29 @@
     },
     "soc_loyers": {
       "valeur": -2,
-      "resume": "Déduit du programme du PCF (2022) : encadrer les loyers et limiter la quittance à 20 % des revenus du foyer.",
-      "source": "https://www.pcf.fr/objectif_6",
-      "citation": "Les loyers seront encadrés et la quittance ne devra pas dépasser 20 % des revenus du foyer.",
-      "date_source": "2022",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "Au grand oral de la FNAIM (décembre 2026), souhaite encadrer les loyers dans les zones tendues.",
+      "source": "https://www.fabienroussel2027.fr/posts",
+      "citation": "Pour les locataires, Fabien Roussel souhaite encadrer les loyers dans les zones tendues.",
+      "date_source": "2026-12-08",
+      "confiance": "declaration",
+      "relu": false
     },
     "edu_selection_universite": {
       "valeur": 2,
-      "resume": "Déduit du programme du PCF (2022) : supprimer la sélection à l'entrée de l'université et Parcoursup, le bac garantissant une place dans une formation choisie.",
-      "source": "https://www.pcf.fr/objectif_3",
-      "citation": "La sélection à l’entrée de l’université sera supprimée Les réformes du lycée et du baccalauréat seront abrogées, et « Parcoursup » sera supprimé.",
-      "date_source": "2022",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "Le Plan Jeunesse 2027-2032 du candidat prévoit de supprimer Parcoursup et MonMaster et de mettre fin à la sélection à l'entrée de l'université.",
+      "source": "https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf?1791282014",
+      "citation": "Parcoursup et MonMaster seront supprimés et la sélection à l'entrée de l'université prendra fin.",
+      "date_source": "2026-10-06",
+      "confiance": "programme",
+      "relu": false
     },
     "edu_remuneration": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "Le Plan Jeunesse 2027-2032 du candidat prévoit le dégel du point d'indice et la revalorisation des grilles des enseignants tout au long de la carrière, sans évoquer de part liée au mérite.",
+      "source": "https://assets.nationbuilder.com/pcf/pages/44609/attachments/original/1791282014/Plan_Jeunesse_2027-2032.pdf?1791282014",
+      "citation": "dégel du point d’indice, rattrapage salariale et revalorisation des grilles tout au long de leur carrière.",
+      "date_source": "2026-10-06",
+      "confiance": "programme",
       "relu": false
     },
     "ins_cumul": {

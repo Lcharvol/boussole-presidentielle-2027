@@ -3,11 +3,11 @@
   "format": 2,
   "nom": "Karim Bouamrane",
   "parti": "Parti socialiste (mouvement La France humaine et forte)",
-  "statut": "déclaré",
+  "statut": "retiré",
   "programme": "partiel",
   "programme_url": "https://lafrancehumaineetforte.fr/manifeste.html",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Maire PS de Saint-Ouen-sur-Seine ; candidature annoncée le 9 juin 2026 sur France Inter. N'a pas participé à la primaire PS–Place publique (BFMTV, 26/08/2026 ; il se disait alors « plus que jamais candidat », Europe 1), remportée par Raphaël Glucksmann le 11 octobre 2026 avec 66 %. Au 21/10/2026, aucune déclaration de retrait ni de ralliement à Glucksmann n'a été trouvée ; son site de campagne (karimbouamrane2027.org) indique toujours qu'il « sera candidat » ; il avait annoncé « faire le point fin octobre » : statut à revérifier début novembre 2026. Son manifeste énonce des orientations générales sans mesures précises, d'où de nombreuses positions nulles.",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature retirée le 3 décembre 2026 ; soutient Raphaël Glucksmann (https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann). Maire PS de Saint-Ouen-sur-Seine, il s'était déclaré le 9 juin 2026 sur France Inter. Positions conservées pour l'historique, tirées de son manifeste.",
   "positions": {
     "eco_retraite": {
       "valeur": -1,

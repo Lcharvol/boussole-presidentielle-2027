@@ -6,53 +6,53 @@
   "statut": "déclaré",
   "programme": "partiel",
   "programme_url": "https://www.debout-la-france.fr/notre-projet/",
-  "mis_a_jour": "2026-10-21",
-  "notes": "A officialisé sa quatrième candidature présidentielle le 19 septembre 2026 à Yerres ; il se présente comme le seul candidat proposant la sortie de l'Union européenne (par référendum). Il évoque des difficultés de financement et devra réunir ses 500 parrainages. Toujours candidat au 21 octobre 2026 (soutien de Philippe Murer annoncé ce jour-là sur son site de campagne dupontaignan.fr). Pas de programme 2027 complet publié : le site de campagne renvoie au projet de Debout la France, en cours d'actualisation (certaines pages thématiques datent de 2022-2024, d'autres ont été modifiées en 2025-2026) ; le communiqué « 20 mesures chocs pour rétablir l'ordre et défendre la justice sociale » du 20 octobre 2026 (Limoges) est le document de campagne le plus récent. Source statut : https://www.cnews.fr/france/2026-09-19/presidentielle-2027-depuis-son-fief-de-yerres-nicolas-dupont-aignan-se-lance-dans",
+  "mis_a_jour": "2026-12-22",
+  "notes": "A officialisé sa quatrième candidature présidentielle le 19 septembre 2026 à Yerres (https://www.cnews.fr/france/2026-09-19/presidentielle-2027-depuis-son-fief-de-yerres-nicolas-dupont-aignan-se-lance-dans) ; il propose la sortie de l'Union européenne par référendum. Toujours en campagne au 22 décembre 2026 (Sud Radio le 21/12, meeting annoncé pour le 6 février 2027 : https://www.dupontaignan.fr/) ; il doit réunir ses 500 parrainages. Pas de document unique de programme : le site de campagne renvoie au projet thématique de Debout la France, dont la plupart des pages ont été mises à jour en décembre 2026 (d'autres, comme Retraites ou Enseignement supérieur, datent de 2024). Projet économique et cahier de financement présentés le 12 novembre 2026 (https://www.dupontaignan.fr/actualite/presentation-du-projet-economique-2027/) : 100 milliards d'euros d'économies, 40 milliards de recettes, SMIC à 1 600 euros net ; l'impôt sur les très grandes fortunes présent en octobre n'y figure plus. Autres documents : 20 mesures du 20 octobre 2026 et 25 mesures pour les communes (novembre 2026).",
   "positions": {
     "eco_retraite": {
-      "valeur": -2,
-      "resume": "Le projet DLF prévoit de maintenir l'âge minimum de départ et la durée de cotisation issus de la réforme de 2010 (soit 62 ans) ; DLF s'est opposé au passage à 64 ans en 2023.",
-      "source": "https://www.debout-la-france.fr/projet/retraites/",
-      "citation": "Nous maintiendrons l’âge minimum de départ à la retraite et la durée de cotisations actuelle (issue de la réforme de 2010).",
-      "date_source": "2023",
+      "valeur": -1,
+      "resume": "Le projet économique, mis à jour en décembre 2026, fige l'âge de départ au niveau actuel de 62 ans et 9 mois, sans aller jusqu'à 64 ans ni revenir à 62 ans ; la page « Retraites » du projet, plus ancienne, prévoit de maintenir l'âge issu de la réforme de 2010.",
+      "source": "https://www.debout-la-france.fr/projet/economie-travail/",
+      "citation": "L’âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.",
+      "date_source": "2026-12",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eco_smic": {
-      "valeur": -1,
-      "resume": "Propose d'augmenter de 8 % les salaires jusqu'à 3 SMIC par une baisse des cotisations salariales, sans hausse du SMIC décidée par l'État.",
+      "valeur": 1,
+      "resume": "Propose de porter le SMIC à 1 600 euros net (98 euros de plus par mois) par une baisse des cotisations salariales, sans hausse du coût pour les entreprises.",
       "source": "https://www.debout-la-france.fr/projet/economie-travail/",
-      "citation": "Augmenter les salaires de 8% (équivalent d’un 13ème mois) pour tous les salariés jusqu’à 3 SMIC sans peser sur le coût du travail pour les entreprises, par une réduction des cotisations salariales",
-      "date_source": "2026",
+      "citation": "Augmenter le SMIC à 1600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises.",
+      "date_source": "2026-12",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eco_depenses": {
       "valeur": -1,
-      "resume": "Annonce 130 milliards d'euros d'économies en cinq ans pour ramener le déficit sous 3 %, « sans faire souffrir les Français », tout en créant un impôt sur les très grandes fortunes et une taxe numérique.",
+      "resume": "Annonce 100 milliards d'euros d'économies et 40 milliards de recettes nouvelles (fraude fiscale, multinationales, données personnelles, taxe antidumping), pour financer 90 milliards de baisses d'impôt et de dépenses nouvelles et réduire le déficit.",
       "source": "https://www.debout-la-france.fr/projet/economie-travail/",
-      "citation": "En revanche, elles représenteront au terme de cinq ans des économies de 130 milliards d’euros permettant de réduire le déficit budgétaire à moins de 3 % et d’investir massivement dans les priorités nationales (voir cahier financement).",
-      "date_source": "2026",
+      "citation": "Ces 100 milliards d’euros d’économies et ces 40 milliards d’euros de recettes nouvelles, soit 140 milliards de ressources supplémentaires, nous permettent de financer 90 milliards d’euros de baisse d’impôt et de dépenses nouvelles",
+      "date_source": "2026-12",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eco_patrimoine": {
-      "valeur": -1,
-      "resume": "Propose de rétablir un impôt sur les très grandes fortunes, en excluant la résidence principale et en permettant de déduire les investissements dans des entreprises produisant en France.",
-      "source": "https://www.debout-la-france.fr/projet/economie-travail/",
-      "citation": "Rétablir un impôt sur les très grandes fortunes en excluant la résidence principale et en permettant de déduire tous les investissements dans des entreprises / organismes localisant leur production en France",
-      "date_source": "2026",
+      "valeur": 1,
+      "resume": "Propose d'exclure la résidence principale de l'IFI ; l'impôt sur les très grandes fortunes qui figurait dans le projet en octobre 2026 n'apparaît plus dans le projet économique et son financement (novembre-décembre 2026).",
+      "source": "https://www.debout-la-france.fr/projet/logement/",
+      "citation": "Exclure la résidence principale de l’Impôt sur la Fortune Immobilière (IFI).",
+      "date_source": "2026-12",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "eco_35h": {
       "valeur": 0,
-      "resume": "Propose de défiscaliser les heures supplémentaires au-delà de 1 607 heures par an (dans la limite de 100 heures), sans modifier la durée légale du travail.",
+      "resume": "Propose de défiscaliser les heures supplémentaires au-delà de 1 607 heures par an (dans la limite de 300 heures), sans modifier la durée légale du travail.",
       "source": "https://www.debout-la-france.fr/projet/economie-travail/",
-      "citation": "Défiscaliser les heures supplémentaires : au-delà de 1 607 h/an pour un temps plein, chaque heure effectuée sera défiscalisée dans la limite de 100 heures/an.",
-      "date_source": "2026",
+      "citation": "Défiscaliser les heures supplémentaires : au-delà de 1 607 h/an pour un temps plein, chaque heure effectuée sera défiscalisée dans la limite de 300 heures/an.",
+      "date_source": "2026-12",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "ecol_nucleaire": {
       "valeur": -2,
@@ -236,12 +236,12 @@
     },
     "soc_medecins": {
       "valeur": 1,
-      "resume": "Le projet DLF lutte contre les déserts médicaux par incitation (bourse aux étudiants en échange de 5 ans d'installation en zone sous-dotée, revenus majorés), sans régulation de la liberté d'installation.",
+      "resume": "Le projet lutte contre les déserts médicaux par des incitations (bourses contre cinq ans d'installation en zone sous-dotée, exonérations) et une participation « concertée » des nouveaux médecins à l'effort national, sans régulation de l'installation.",
       "source": "https://www.debout-la-france.fr/projet/sante/",
-      "citation": "Créer, afin de mettre fin aux déserts médicaux, une bourse pour les étudiants en médecine en échange de laquelle ils s’engageront à s’installer dans une zone sous-dotée pendant leurs 5 premières années.",
-      "date_source": "2026",
+      "citation": "Créer des bourses d’études pour les étudiants en médecine, en contrepartie d’un engagement d’installation de cinq ans dans une zone sous-dotée.",
+      "date_source": "2026-12",
       "confiance": "programme",
-      "relu": true
+      "relu": false
     },
     "soc_findevie": {
       "valeur": -1,

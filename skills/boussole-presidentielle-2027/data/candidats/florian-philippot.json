@@ -6,8 +6,8 @@
   "statut": "déclaré",
   "programme": "disponible",
   "programme_url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Candidature annoncée le 9 mai 2026 sur France 2 (Sud Radio), assortie d'un engagement à se retirer devant une candidature souverainiste jugée plus rassembleuse (Philippe de Villiers). Au 21/10/2026, aucun retrait trouvé : le site des Patriotes appelle toujours aux dons pour 2027 (recherche des parrainages, « primaire souverainiste » provisionnée) et annonce un déjeuner à Colombey le 9 novembre 2026 ; le fil d'actualités du parti (dernier billet le 12/10/2026) ne mentionne ni retrait ni ralliement. Vérification limitée : la décision de Philippe de Villiers n'a pas pu être contrôlée (budget de recherche web épuisé). Programme : livret « Projet pour la France » 2026-2027 (septembre 2026), centré sur le Frexit, muet sur la plupart des enjeux restants. Ajouts tirés de la charte du parti (en ligne, publiée en 2021, mise à jour le 07/09/2023), en « deduite » : ISF, AME, 3-4 % du PIB pour la défense, proportionnelle. La charte prévoit aussi « réduction du nombre d'élus rémunérés, suppression du Sénat » et une citoyenneté acquise « par filiation ou par naturalisation au mérite », ce qui conforte les positions déduites ins_parlementaires et imm_droitdusol, mais la source n'est pas de 2025-2026 : elles ne sont pas remplacées. Le livret dit « Refuser toute politique d'incitation à l'euthanasie […] des personnes en situation de handicap » : jugé insuffisant pour soc_findevie (laissé à null). Restent à null : eco_smic, eco_35h, ecol_aerien, sec_cannabis, sec_videosurveillance, imm_preference, soc_medecins, soc_findevie, soc_rsa, soc_100secu, edu_prive, edu_signes, edu_etudiants, ins_6e, ins_voteblanc.",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature annoncée le 9 mai 2026 sur France 2 (Sud Radio), assortie d'un engagement à se retirer devant une candidature souverainiste jugée plus rassembleuse (Philippe de Villiers). Aucun retrait ni ralliement trouvé au 22 décembre 2026 : le site des Patriotes recueille toujours des promesses de parrainage (https://les-patriotes.fr/presidentielle-2027/). Le 15 décembre 2026, il a appelé à une primaire souverainiste début janvier 2027 pour désigner une candidature unique du camp favorable au Frexit (https://les-patriotes.fr/appel-primaire-souverainiste/) : son maintien peut en dépendre. Aucune déclaration de candidature de Philippe de Villiers trouvée. Programme : livret « Projet pour la France » 2026-2027 (septembre 2026, version inchangée), centré sur le Frexit et muet sur la plupart des enjeux restants ; compléments tirés de la charte du parti (en ligne, mise à jour le 07/09/2023) et de ses pétitions, en confiance « deduite ».",
   "positions": {
     "eco_retraite": {
       "valeur": -1,
@@ -136,12 +136,12 @@
       "relu": true
     },
     "sec_videosurveillance": {
-      "valeur": null,
-      "resume": "Le livret refuse l'identité numérique européenne et l'euro numérique au nom des libertés, sans position explicite sur la vidéosurveillance algorithmique.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "Position déduite d'une pétition de son parti, Les Patriotes (mai 2025), qui refuse la reconnaissance faciale dans l'espace public et la « surveillance de masse » ; pas de position trouvée sur les autres formes d'analyse automatique des images.",
+      "source": "https://les-patriotes.fr/non-a-la-reconnaissance-faciale-et-au-credit-social-en-france/",
+      "citation": "Refusons totalement la reconnaissance faciale et le crédit social en France : cette affaire n’a rien à voir avec la sécurité.",
+      "date_source": "2025-05-06",
+      "confiance": "deduite",
       "relu": false
     },
     "imm_baisse": {
@@ -244,12 +244,12 @@
       "relu": false
     },
     "soc_findevie": {
-      "valeur": null,
-      "resume": "Le livret refuse « toute politique d'incitation à l'euthanasie » des personnes handicapées, sans position explicite sur la légalisation générale de l'aide à mourir ; aucune déclaration récente trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Position déduite d'une pétition de son parti, Les Patriotes (juin 2025), qui demande l'abandon de la loi « aide à mourir » au profit des soins palliatifs.",
+      "source": "https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/",
+      "citation": "Nous demandons l’abandon de la loi « aide à mourir » et l’élaboration d’une loi « aide à vivre » centrée sur la dignité humaine, la solidarité et le soin.",
+      "date_source": "2025-06-03",
+      "confiance": "deduite",
       "relu": false
     },
     "soc_rsa": {
@@ -505,12 +505,12 @@
       "relu": false
     },
     "soc_capitalisation": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "Position déduite de la charte de son parti (Les Patriotes, version en ligne mise à jour en 2023), qui veut pérenniser la retraite par répartition, sans mention de la capitalisation.",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "citation": "mettra fin au mal-logement et permettra de pérenniser la retraite par répartition.",
+      "date_source": "2023-09",
+      "confiance": "deduite",
       "relu": false
     },
     "soc_allocations_familiales": {

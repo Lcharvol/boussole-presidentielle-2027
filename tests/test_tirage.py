@@ -131,7 +131,7 @@ class Adaptatif(unittest.TestCase):
     def test_departage_le_peloton(self):
         # Un profil qui reprend les positions d'un candidat : les enjeux ajoutés après le socle sont ceux
         # où les candidats en tête divergent, et le questionnaire s'arrête avant le maximum.
-        cand = next(c for c in CANDIDATS if c["slug"] == "marine-tondelier")
+        cand = next(c for c in CANDIDATS if c["slug"] == "jean-luc-melenchon")
         rng = random.Random(0)
 
         def repondre(q):

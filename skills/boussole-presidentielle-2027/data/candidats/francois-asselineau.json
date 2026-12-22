@@ -6,8 +6,8 @@
   "statut": "déclaré",
   "programme": "non publié",
   "programme_url": null,
-  "mis_a_jour": "2026-10-21",
-  "notes": "Candidature lancée le 21 mars 2026 (19 ans de l'UPR) et campagne officiellement ouverte par son discours de rentrée du 30 septembre 2026 ; en recherche des 500 parrainages (il ne les avait pas obtenus en 2022). Au 21 octobre 2026, le site de l'UPR indique toujours que le programme présidentiel 2027 « sera publié prochainement » (« En cours d'élaboration »). Positions tirées des mesures annoncées en septembre 2026 et, à défaut, du programme 2022 de l'UPR (confiance « deduite »).",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature lancée le 21 mars 2026 (19 ans de l'UPR) et campagne ouverte par son discours de rentrée du 30 septembre 2026. Toujours candidat et en recherche des 500 parrainages au 19 décembre 2026 (https://upr.fr/actualites/presidentielle-2027-parrainez-francois-asselineau-en-ligne-directe) ; il ne les avait pas obtenus en 2022. Au 22 décembre 2026, le site de l'UPR indique toujours que le programme présidentiel 2027 « sera publié prochainement » (« En cours d'élaboration » : https://www.upr.fr/notre-programme). Positions tirées du discours de rentrée, des comptes rendus d'entretiens publiés par l'UPR (octobre-décembre 2026) et, à défaut, du programme 2022 de l'UPR (confiance « deduite »).",
   "positions": {
     "eco_retraite": {
       "valeur": -1,
@@ -29,12 +29,12 @@
     },
     "eco_depenses": {
       "valeur": -1,
-      "resume": "Position déduite du programme 2022 : plan de 27 milliards d'euros d'économies par an (contribution à l'UE, régions, CICE des grandes entreprises…) avant d'« envisager une baisse de la fiscalité », combiné à de nouvelles tranches d'impôt pour les très hauts revenus ; en 2026 il propose aussi la suppression des régions.",
-      "source": "https://www.upr.fr/notre-programme/programme-2022",
-      "citation": "Nous réaliserons le plus grand plan d’économies budgétaires des 50 dernières années, sans dégrader la qualité des services publics. […] Et, dans un second temps, d’envisager une baisse de la fiscalité.",
-      "date_source": "2022-02",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "Selon les comptes rendus publiés par l'UPR en décembre 2026, il propose de réduire les dépenses jugées improductives (contribution à l'UE, régions, agences, cabinets de conseil), refuse des coupes massives dans les effectifs de fonctionnaires et se dit favorable au rétablissement d'une taxe d'habitation.",
+      "source": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+      "citation": "Assainissement budgétaire ciblé : réduction des dépenses jugées improductives, à commencer par la contribution nette de la France au budget de l’Union européenne, le coût des agences et structures administratives redondantes",
+      "date_source": "2026-12-12",
+      "confiance": "declaration",
+      "relu": false
     },
     "eco_patrimoine": {
       "valeur": -1,
@@ -244,12 +244,12 @@
       "relu": true
     },
     "soc_findevie": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée sur ce point.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Un article du site de l'UPR (juin 2026) dénonce le projet de loi sur l'euthanasie ; François Asselineau s'était exprimé contre ce texte en mai 2025 et demandait un référendum.",
+      "source": "https://upr.fr/analyses/le-monstrueux-projet-de-loi-sur-leuthanasie",
+      "citation": "Une procédure diabolique qui vise à détruire le respect de toute vie humaine et 1500 ans de civilisation chrétienne.",
+      "date_source": "2026-06-29",
+      "confiance": "deduite",
       "relu": false
     },
     "soc_rsa": {
@@ -344,12 +344,12 @@
     },
     "ins_6e": {
       "valeur": -1,
-      "resume": "Position déduite du programme 2022 : réformer la Constitution de la Ve République (RIC, révision uniquement par référendum, Cour constitutionnelle) tout en rétablissant le septennat présidentiel, sans proposer de VIe République.",
-      "source": "https://www.upr.fr/notre-programme/programme-2022",
-      "citation": "Remplacer le Conseil constitutionnel par une véritable Cour constitutionnelle composée de professionnels jugeant en droit, élus par les parlementaires pour un mandat non renouvelable de 12 ans […] Rétablir le septennat pour le mandat du Président de la République",
-      "date_source": "2022-02",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "Selon le compte rendu publié par l'UPR, il défend un retour à l'esprit originel de la Ve République, avec un président responsable devant le peuple par référendum ; le programme 2022 prévoyait de réviser la Constitution sans changer de République.",
+      "source": "https://upr.fr/medias/francois-asselineau-invite-de-francois-boulo-sur-praxis-12-12-2026",
+      "citation": "Restauration de la légitimité démocratique : retour à l’esprit originel de la Ve République gaullienne, où le chef de l’État engage sa responsabilité devant le peuple par référendum et démissionne en cas de désaveu populaire.",
+      "date_source": "2026-12-12",
+      "confiance": "declaration",
+      "relu": false
     },
     "ins_parlementaires": {
       "valeur": -2,
@@ -370,13 +370,13 @@
       "relu": true
     },
     "eco_libre_echange": {
-      "valeur": 1,
-      "resume": "Annonce en septembre 2026 le rétablissement des contrôles aux frontières sur les marchandises et les capitaux pour lutter contre les délocalisations (dans le cadre d'une sortie de l'UE) ; le programme 2022 prévoyait de dénoncer les traités de type CETA. Pas de mention de droits de douane européens.",
-      "source": "https://upr.fr/universites/discours-de-rentree-2026-de-francois-asselineau-la-liberation-nationale",
-      "citation": "Contrôle aux frontières et des mouvements de capitaux : rétablissement des contrôles frontaliers pour les flux humains, de marchandises et de capitaux afin de lutter contre les délocalisations et l’évasion fiscale des grands groupes.",
-      "date_source": "2026-09-30",
+      "valeur": 2,
+      "resume": "Selon le compte rendu publié par l'UPR, il met en cause la politique commerciale européenne et un tarif extérieur commun jugé trop faible pour protéger la production nationale ; il propose par ailleurs la fin du libre-échange intégral (Praxis, 12/12/2026).",
+      "source": "https://upr.fr/actualites/francois-asselineau-face-a-f-o-giesbert-sur-qg-tv-17-12-2026",
+      "citation": "la France ne fixe plus elle-même ses droits de douane ni ses barrières non tarifaires, ces compétences relevant de Bruxelles et d’un tarif extérieur commun jugé trop faible pour protéger la production nationale.",
+      "date_source": "2026-12-17",
       "confiance": "declaration",
-      "relu": true
+      "relu": false
     },
     "eco_succession": {
       "valeur": -1,
@@ -506,12 +506,12 @@
     },
     "soc_capitalisation": {
       "valeur": 2,
-      "resume": "Position déduite du programme 2022 de l'UPR : inscription dans la Constitution du principe d'un régime général de retraites par répartition, la capitalisation restant un choix personnel et facultatif.",
-      "source": "https://www.upr.fr/notre-programme/programme-2022",
-      "citation": "Nous proposerons ainsi aux Français d’inscrire dans la Constitution le principe selon lequel le régime général de retraites se fait par répartition.",
-      "date_source": "2022-02",
-      "confiance": "deduite",
-      "relu": true
+      "resume": "Selon le compte rendu publié par l'UPR, il défend l'inscription de la retraite par répartition dans la Constitution, comme dans son programme 2022.",
+      "source": "https://upr.fr/actualites/francois-asselineau-invite-de-lucas-del-castillo-sur-radio-vl-18-12-2026",
+      "citation": "il défend l’inscription constitutionnelle de la retraite par répartition",
+      "date_source": "2026-12-18",
+      "confiance": "declaration",
+      "relu": false
     },
     "soc_allocations_familiales": {
       "valeur": null,

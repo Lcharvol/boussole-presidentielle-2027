@@ -6,8 +6,8 @@
   "statut": "déclaré",
   "programme": "partiel",
   "programme_url": "https://www.unenouvelleenergie.fr/notre-programme/",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Maire de Cannes, président de l'AMF ; candidature déclarée le 31 mars 2026 en même temps que son départ des Républicains (franceinfo, 31 mars 2026, cité par la page Wikipédia des candidatures). Favorable à une primaire ouverte de la droite et du centre, qui n'a pas eu lieu ; toujours candidat au 21 octobre 2026 (meetings de Benfeld le 25 septembre 2026 et de Saint-Raphaël, site de campagne actif). Programme publié par thèmes sur le site de Nouvelle Énergie, non daté mesure par mesure (date 2026 = consultation du site). Plusieurs sources sont des pages FAQ du mouvement lui-même (mises à jour le 16 octobre 2026), qui citent des discours, interviews et textes datés : la date retenue est celle de la déclaration citée.",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Maire de Cannes, président de l'AMF (reconduit fin novembre 2026) ; candidature déclarée le 31 mars 2026 en même temps que son départ des Républicains. Toujours candidat au 22/12/2026 : émission « L'Heure de vérité » (France 2, 10 décembre) et meeting de Lyon (13 décembre). Favorable à une primaire de la droite et du centre, il a refusé des débats préalables sans vote de départage lors du dîner du 30 novembre ; Gabriel Attal a acté l'absence de primaire mi-décembre. Soutiens reçus depuis novembre : Guillaume Kasbarian, Christophe Naegelen (à titre personnel), huit députés LR et le Nouveau Centre d'Hervé Morin (date de la décision du parti non vérifiée). Programme publié par thèmes sur le site de Nouvelle Énergie, non daté mesure par mesure (date 2026 = consultation du site) ; la page lisnard2027.fr ne contient pas encore de programme. À Lyon, il a annoncé dix ans de résidence régulière pour les prestations non contributives, alors que la page immigration du programme indique toujours cinq ans au 22/12/2026. Plusieurs sources sont des pages FAQ du mouvement lui-même, qui citent des discours, interviews et textes datés : la date retenue est celle de la déclaration citée. Sources : https://www.dhnet.be/dernieres-depeches/2026/12/13/presidentielle-apres-lheure-de-verite-lisnard-compte-ses-troupes-a-lyon-Y5EA5Y5CGNF6JK2Y6PAHTPIBC4/ ; https://www.ilfoglio.it/en/world/2026/12/15/news/a-lione-il-sindaco-di-cannes-lancia-la-sua-candidatura-alleliseo-sotto-un-vento-di-liberta--416618 ; https://www.parlons-politique.fr/elections/pourquoi-le-soutien-prudent-dherve-marseille-a-david-lisnard-peut-peser-sur-les-alliances-du-centre-en-2027_33478/ ; https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la ; https://www.lagazettefrance.fr/article/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature",
   "positions": {
     "eco_retraite": {
       "valeur": 2,
@@ -217,12 +217,12 @@
       "relu": true
     },
     "eur_otan": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Favorable au maintien de l'OTAN, il juge la sécurité européenne indissociable, à court terme, du cadre atlantique, tout en voulant réduire la dépendance aux États-Unis ; il ne parle pas explicitement du commandement intégré.",
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+      "citation": "\"La sécurité européenne demeure, à court terme, indissociable du cadre atlantique\", estime ainsi le candidat dans son entretien au Diplomate. Favorable au maintien de l'Otan, il souhaite néanmoins réduire les dépendances stratégiques des Européens à l'égard des États-Unis.",
+      "date_source": "2026-06-29",
+      "confiance": "declaration",
       "relu": false
     },
     "eur_defense3": {
@@ -245,12 +245,12 @@
     },
     "soc_findevie": {
       "valeur": -1,
-      "resume": "S'est opposé à une loi sur l'euthanasie, qu'il qualifie de « basculement anthropologique majeur », et défend la loi Claeys-Leonetti et les soins palliatifs ; aucune déclaration trouvée sur une abrogation de la loi adoptée en 2026.",
-      "source": "https://fr.aleteia.org/2025/01/18/david-lisnard-se-confie-sans-detour-sur-sa-foi/",
-      "citation": "l’homme politique confie encore pourquoi il est opposé à une loi sur euthanasie qui serait \"un basculement anthropologique majeur\".",
-      "date_source": "2025-01-18",
+      "resume": "Dit vouloir revenir sur la loi sur la fin de vie adoptée en juillet 2026 par la voie d'un référendum (France 2, 10 décembre 2026) ; il s'était opposé en 2025 à une loi sur l'euthanasie.",
+      "source": "https://www.thestar.com.my/news/world/2026/12/11/takeaways-from-french-presidential-candidate-david-lisnard039s-first-prime-time-tv-interview",
+      "citation": "He would also revisit end-of-life legislation that was passed in July by holding a referendum.",
+      "date_source": "2026-12-10",
       "confiance": "declaration",
-      "relu": true
+      "relu": false
     },
     "soc_rsa": {
       "valeur": null,

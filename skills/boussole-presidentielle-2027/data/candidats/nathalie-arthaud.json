@@ -6,8 +6,8 @@
   "statut": "désigné par son parti",
   "programme": "partiel",
   "programme_url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Désignée candidate par Lutte ouvrière (vote interne au congrès de décembre 2025 selon la presse), candidature présentée publiquement à la fête de LO en mai 2026 ; quatrième candidature (elle avait obtenu les 500 parrainages en 2012, 2017 et 2022). Toujours en campagne au 21 octobre 2026 (meeting à Paris le 26 septembre 2026) ; la collecte officielle des parrainages n'est pas close. LO ne publie pas de programme de mesures détaillé : la brochure « Présidentielle 2027 » (mai-juin 2026) et les discours de meeting en tiennent lieu. De nombreuses positions sont déduites d'articles non signés du journal Lutte ouvrière (ligne du parti).",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Désignée candidate par Lutte ouvrière (vote interne au congrès de décembre 2025 selon la presse), candidature présentée publiquement à la fête de LO en mai 2026 ; quatrième candidature (elle avait obtenu les 500 parrainages en 2012, 2017 et 2022). Toujours en campagne au 22 décembre 2026 (réunions à Bordeaux, Périgueux et Angoulême début décembre ; meetings annoncés à Paris le 24 janvier, Lyon le 30 janvier et Nantes le 6 février 2027, https://www.nathalie-arthaud.info/) ; la collecte officielle des parrainages n'est pas close. LO ne publie pas de programme de mesures détaillé : la brochure « Présidentielle 2027 » (mai-juin 2026), le dépliant de campagne du 3 novembre 2026 (https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf) et les discours de meeting en tiennent lieu. De nombreuses positions sont déduites d'articles non signés du journal Lutte ouvrière (ligne du parti).",
   "positions": {
     "eco_retraite": {
       "valeur": -2,
@@ -496,12 +496,12 @@
       "relu": false
     },
     "eur_elargissement": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Position déduite d'une page de présentation des positions de Lutte ouvrière (mars 2024, pas une déclaration de la candidate) : elle s'oppose aux arguments contre l'adhésion de l'Ukraine à l'UE et juge « tant mieux » que ses travailleurs puissent y gagner en liberté de circulation, tout en estimant que l'adhésion ne changerait rien pour les travailleurs.",
+      "source": "https://www.lutte-ouvriere.org/portail/qui-sommes-nous/adhesion-lukraine-lunion-europeenne-sopposer-demagogie-nationaliste-164192",
+      "citation": "Si les travailleurs d’Ukraine veulent rejoindre l’Union européenne, et s’ils peuvent y gagner de pouvoir se déplacer plus facilement, tant mieux !",
+      "date_source": "2024-03-22",
+      "confiance": "deduite",
       "relu": false
     },
     "soc_capitalisation": {

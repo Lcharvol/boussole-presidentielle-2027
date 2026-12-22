@@ -4,10 +4,10 @@
   "nom": "Natacha Polony",
   "parti": "Nous sommes la France",
   "statut": "déclaré",
-  "programme": "non publié",
-  "programme_url": null,
-  "mis_a_jour": "2026-10-21",
-  "notes": "Candidature annoncée le 14/10/2026 sur France Inter, au nom du mouvement « Nous sommes la France » ; doit réunir les 500 parrainages. Au 21/10/2026, pas de programme publié : le site de campagne (natachapolony2027.fr / npolony.fr) ne propose que « Ma vision », « Mes principes », un cahier de doléances et aucune page de mesures (« Aucun communiqué publié pour l'instant »). Mesures annoncées hors grille : priorité à la production française dans la commande publique, suppression des aides aux entreprises non conditionnées à la production en France, hausse de 20 à 30 % des salaires des enseignants (Sud Radio, 06/10/2026 : il s'agit des professeurs, pas d'une hausse générale ni du SMIC), loi de programmation de dix ans pour l'école, centres éducatifs fermés. Le site évoque un peuple « consulté régulièrement par voie référendaire », sans parler de RIC (non retenu). Une fiche d'agrégateur (quizz-du-berger.com) lui prête une sortie du commandement intégré de l'OTAN : non retenu faute de source primaire. À recompléter dès la publication d'un programme. Revérifié le 21/10/2026 : toujours aucun communiqué ni programme sur npolony.fr ; ajout de edu_autorite d'après l'entretien Sud Radio du 06/10/2026 (article mis à jour le 14/10/2026).",
+  "programme": "partiel",
+  "programme_url": "https://www.npolony.fr/projet",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature annoncée le 14/10/2026 sur France Inter, au nom du mouvement « Nous sommes la France ». Soutien de Jean-Pierre Chevènement annoncé le 31/10/2026 (https://www.npolony.fr/communiques). Premier meeting à Paris le 12/12/2026 ; elle revendiquait 324 promesses de parrainage sur 500 le 20/12/2026 (https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html). Programme partiel au 22/12/2026 : « 15 mesures pour changer la France » (décembre 2026), livres École, Handicap et Outre-mer ; onze autres livres (économie, santé, sécurité, justice, énergie, institutions, Europe…) sont « en rédaction » et le programme complet et chiffré est annoncé pour janvier 2027. À recompléter à cette date. Non retenu faute de texte consultable : ses propos au Grand Jury RTL du 01/11/2026 (retraite à points, refus de la préférence nationale), disponibles seulement en vidéo. Une fiche d'agrégateur lui prête une sortie du commandement intégré de l'OTAN : non retenu faute de source primaire.",
   "positions": {
     "eco_retraite": {
       "valeur": null,
@@ -19,30 +19,30 @@
       "relu": false
     },
     "eco_smic": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Ne propose pas de relèvement du SMIC lui-même : elle prévoit 250 euros de salaire net de plus par mois jusqu'à 4 500 euros brut, par un basculement d'une partie des cotisations vers la CSG.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut, grâce à une refonte du financement de notre protection sociale, par un basculement d’une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "eco_depenses": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "Refuse de faire de la réduction du périmètre de l'État le levier du redressement et propose de nouvelles tranches d'impôt sur le revenu et une réforme de la fiscalité des hauts patrimoines, avec aussi 30 milliards d'économies sur les niches fiscales et la désindexation des pensions supérieures à 2 500 euros.",
+      "source": "https://www.npolony.fr/discours/premier-meeting",
+      "citation": "Je propose d’amplifier la progressivité de l’impôt sur le revenu en ajoutant de nouvelles tranches.",
+      "date_source": "2026-12-12",
+      "confiance": "declaration",
       "relu": false
     },
     "eco_patrimoine": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Prévoit 5 milliards d'euros de recettes supplémentaires par une réforme de la fiscalité des très hauts patrimoines et des gros héritages, hors actifs industriels et productifs.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs.",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "eco_35h": {
@@ -55,13 +55,13 @@
       "relu": false
     },
     "ecol_nucleaire": {
-      "valeur": -1,
-      "resume": "Sur Sud Radio, elle propose de renationaliser EDF et une « véritable politique urgente de défense du nucléaire », sans évoquer de nombre de nouveaux réacteurs.",
-      "source": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
-      "citation": "Et on renationalise EDF et on protège et on met en place une véritable politique urgente de défense du nucléaire.",
-      "date_source": "2026-09-15",
+      "valeur": -2,
+      "resume": "Annonce la relance du programme nucléaire, notamment la recherche sur les réacteurs de quatrième génération, et un EDF public en monopole ; elle ne donne pas de nombre de réacteurs.",
+      "source": "https://www.npolony.fr/discours/premier-meeting",
+      "citation": "je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion.",
+      "date_source": "2026-12-12",
       "confiance": "declaration",
-      "relu": true
+      "relu": false
     },
     "ecol_renouvelables": {
       "valeur": null,
@@ -100,12 +100,12 @@
       "relu": false
     },
     "sec_peines": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Propose des peines planchers de prison ferme, courtes et incompressibles, dès la première condamnation pour violence physique volontaire, infraction avec arme ou narcotrafic.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive.",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "sec_prisons": {
@@ -118,12 +118,12 @@
       "relu": false
     },
     "sec_cannabis": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 1,
+      "resume": "Dans un éditorial de Marianne de mai 2021, avant son entrée en politique, elle plaidait pour une légalisation du cannabis avec monopole d'État (propos rapportés par Le Monde du Tabac) ; pas de déclaration de campagne trouvée.",
+      "source": "https://www.lemondedutabac.com/cannabis-recreatif-marianne-fait-le-joint/",
+      "citation": "Il est temps d’arrêter l’hypocrisie. Et si Emmanuel Macron osait enfin être disruptif en entérinant la légalisation ?",
+      "date_source": "2021-05-25",
+      "confiance": "declaration",
       "relu": false
     },
     "sec_mineurs": {
@@ -145,12 +145,12 @@
       "relu": false
     },
     "imm_baisse": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Veut maîtriser les flux migratoires : regroupement familial conditionné à cinq ans de résidence et à des revenus de 2 SMIC bruts, immigration étudiante adaptée aux besoins de la Nation ; aucun objectif chiffré de baisse.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "Inspiré de la méthode danoise, ce grand plan reposera sur le conditionnement du regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "imm_ame": {
@@ -163,12 +163,12 @@
       "relu": false
     },
     "imm_regularisation": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Demande la fin des régularisations massives, dans le chapitre de son livre Outre-mer consacré à l'océan Indien ; ses 15 mesures prévoient aussi de rétablir le délit de séjour irrégulier.",
+      "source": "https://www.npolony.fr/projet/outre-mer",
+      "citation": "une application stricte du droit d’asile et des reconduites, la fin des régularisations massives et la protection des services publics locaux.",
+      "date_source": "2026-11",
+      "confiance": "programme",
       "relu": false
     },
     "imm_droitdusol": {
@@ -235,12 +235,12 @@
       "relu": false
     },
     "soc_medecins": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Propose un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension dans les territoires sous-dotés.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettra de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés.",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "soc_findevie": {
@@ -316,12 +316,12 @@
       "relu": false
     },
     "edu_apprentissage": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -1,
+      "resume": "Veut développer l'apprentissage sous statut scolaire dans les lycées professionnels, au niveau du CAP et du baccalauréat, sans proposer d'apprentissage dès 14 ans.",
+      "source": "https://www.npolony.fr/projet/ecole",
+      "citation": "Au niveau du CAP et du baccalauréat, de ne conserver dans les lycées professionnels que les formations qui insèrent vraiment les élèves, et de développer l’apprentissage sous statut scolaire dans les lycées professionnels",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "ins_proportionnelle": {
@@ -334,12 +334,12 @@
       "relu": false
     },
     "ins_ric": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Propose un référendum d'initiative citoyenne inspiré du modèle suisse, pour réviser la Constitution, proposer une loi ou en abroger une, hors lois budgétaires.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "Inspiré du modèle suisse, le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "ins_6e": {
@@ -370,21 +370,21 @@
       "relu": false
     },
     "eco_libre_echange": {
-      "valeur": 1,
-      "resume": "Elle veut cesser de mettre les agriculteurs français en concurrence avec le reste du monde, notamment par la priorité à la production française dans la commande publique, sans évoquer de hausse des droits de douane ni les accords de libre-échange.",
-      "source": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
-      "citation": "Donc, on sauve nos agriculteurs, on arrête de les laisser en concurrence avec le reste du monde, et donc, par exemple, dans la commande publique, on commande à nos agriculteurs.",
-      "date_source": "2026-09-15",
+      "valeur": 2,
+      "resume": "Annonce la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis.",
+      "source": "https://www.npolony.fr/discours/premier-meeting",
+      "citation": "Nous instaurerons la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis.",
+      "date_source": "2026-12-12",
       "confiance": "declaration",
-      "relu": true
+      "relu": false
     },
     "eco_succession": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 2,
+      "resume": "Veut réformer la fiscalité des héritages de plusieurs millions d'euros pour en tirer des recettes supplémentaires, en préservant les actifs industriels et productifs.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs.",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "eco_nationalisation": {
@@ -460,12 +460,12 @@
       "relu": false
     },
     "imm_asile_externalise": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": 2,
+      "resume": "Prévoit l'externalisation des demandes d'asile dans son « Grand Plan immigration », inspiré de la méthode danoise.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "l’externalisation des demandes d’asile ainsi que sur l’adaptation de l’immigration étudiante aux besoins économiques et stratégiques de la Nation.",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "imm_naturalisation": {
@@ -523,21 +523,21 @@
       "relu": false
     },
     "soc_loyers": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Propose un encadrement national des loyers par un système de points inspiré du modèle néerlandais, avec gel pendant cinq ans des loyers nouvellement plafonnés.",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "citation": "un système national de points permettra de déterminer le loyer maximal des logements soumis à la réglementation en fonction de leurs caractéristiques et de leur qualité réelle. Les loyers nouvellement plafonnés seront gelés pendant cinq ans, sauf amélioration du logement.",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "edu_selection_universite": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
+      "valeur": -2,
+      "resume": "Veut remplacer le baccalauréat par des certifications nationales dont les niveaux pourront être exigés par les formations du supérieur pour inscrire un élève.",
+      "source": "https://www.npolony.fr/projet/ecole",
+      "citation": "À la fin du lycée, les niveaux atteints servent de repères pour l’accès aux formations du supérieur : celles-ci peuvent exiger l’atteinte d’un niveau spécifique dans une compétence ou une autre pour inscrire un élève.",
+      "date_source": "2026-12",
+      "confiance": "programme",
       "relu": false
     },
     "edu_remuneration": {
