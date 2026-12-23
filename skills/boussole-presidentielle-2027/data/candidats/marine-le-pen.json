@@ -34,7 +34,7 @@
       "citation": "Public spending would be brought “below 50 per cent of GDP”, from more than 57 per cent now.",
       "date_source": "2026-10-06",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": 0,
@@ -178,7 +178,7 @@
       "citation": "un projet de loi inscrivant notamment dans la Constitution la \"priorité nationale\" et la fin du droit du sol",
       "date_source": "2026-12-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "imm_preference": {
       "valeur": 2,
@@ -214,7 +214,7 @@
       "citation": "Je n'ai pas dit que nous allions arrêter l'intégralité de l'aide à l'Ukraine : nous continuerons à livrer des armes, de l'aide humanitaire et à former leurs soldats.",
       "date_source": "2026-12-21",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_otan": {
       "valeur": 2,
@@ -325,13 +325,13 @@
       "relu": false
     },
     "ins_proportionnelle": {
-      "valeur": -2,
+      "valeur": -1,
       "resume": "Propose une élection des députés à la proportionnelle avec un seuil de 5 % et une prime de 25 % pour la liste arrivée en tête ; elle défendait auparavant la proportionnelle intégrale.",
       "source": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
       "citation": "Deuxièmement, il faut faire naître une majorité. C’est la difficulté du scrutin proportionnel. Il peut ne dégager aucune majorité. C’est pourquoi nous proposons une prime à la liste arrivée en tête.",
       "date_source": "2026-12-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ins_ric": {
       "valeur": -2,
@@ -340,7 +340,7 @@
       "citation": "Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum. C’est environ 5 % du corps électoral.",
       "date_source": "2026-12-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ins_6e": {
       "valeur": -1,
@@ -349,7 +349,7 @@
       "citation": "Je crois que la Ve République mérite d’être restaurée, car elle a été en partie dénaturée, notamment par le refus total du référendum.",
       "date_source": "2026-12-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ins_parlementaires": {
       "valeur": -2,
@@ -502,7 +502,7 @@
       "citation": "Elle privilégie des coopérations librement consenties entre États, notamment dans les domaines industriel et militaire, et refuse tout nouvel élargissement de l'UE.",
       "date_source": "2026-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_capitalisation": {
       "valeur": -2,
@@ -511,7 +511,7 @@
       "citation": "Marine Le Pen entend créer un second pilier fondé sur la capitalisation. Travaillé notamment avec les alliés de l’UDR d’Éric Ciotti, ce dispositif serait obligatoire et universel.",
       "date_source": "2026-11-17",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": 2,
@@ -565,7 +565,7 @@
       "citation": "Le débat qui demeure au sein de notre mouvement porte sur le caractère unique ou non du septennat.",
       "date_source": "2026-12-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     }
   }
 }

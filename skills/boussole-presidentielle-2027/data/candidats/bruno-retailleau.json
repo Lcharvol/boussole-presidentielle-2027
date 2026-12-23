@@ -133,7 +133,7 @@
       "citation": "C'est cette inscription qui rendra possibles des réformes aujourd'hui hors d'atteinte : les peines minimales que les juges devront obligatoirement prononcer pour les infractions les plus graves, l'abaissement de la majorité pénale à quinze ans",
       "date_source": "2026-09-24",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_videosurveillance": {
       "valeur": -1,
@@ -160,7 +160,7 @@
       "citation": "fermer les droits au départ durable, supprimer l'AME",
       "date_source": "2026-11-30",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_regularisation": {
       "valeur": -2,
@@ -169,7 +169,7 @@
       "citation": "Supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension, et faire de la régularisation une décision du seul ministre de l'Intérieur, qui devra la signer et en répondre",
       "date_source": "2026-11-30",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_droitdusol": {
       "valeur": 2,
@@ -214,7 +214,7 @@
       "citation": "Lors d'une intervention sur BFMTV le 3 novembre 2026, il a défendu la poursuite du soutien financier et militaire au pays, au même niveau",
       "date_source": "2026-11-03",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_otan": {
       "valeur": -1,
@@ -241,7 +241,7 @@
       "citation": "Le projet mise sur la régulation de l'installation là où l'offre manque, la revalorisation des carrières hospitalières et le soutien aux maisons de santé pluriprofessionnelles.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_findevie": {
       "valeur": -1,
@@ -304,7 +304,7 @@
       "citation": "Étendre la neutralité de la loi de 2004 aux accompagnateurs des sorties scolaires.",
       "date_source": "2026-09-24",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_etudiants": {
       "valeur": 1,
@@ -313,7 +313,7 @@
       "citation": "Augmenter les bourses aux trois niveaux de revenus, porter les plus modestes au niveau du RSA, indexer sur l'inflation, exiger assiduité en retour",
       "date_source": "2026-12-15",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_apprentissage": {
       "valeur": 2,
@@ -370,13 +370,13 @@
       "relu": false
     },
     "eco_libre_echange": {
-      "valeur": 2,
+      "valeur": 1,
       "resume": "Le projet demande des clauses de réciprocité dans tous les accords commerciaux, le renforcement et l'extension de l'ajustement carbone aux frontières et davantage de contrôles sur les produits importés ; il s'oppose par ailleurs à l'accord UE-Mercosur.",
       "source": "https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la",
       "citation": "Renforcer le mécanisme d'ajustement carbone aux frontières et l'étendre aux produits transformés.",
       "date_source": "2026-09-24",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": -2,
@@ -412,7 +412,7 @@
       "citation": "Reconnaître les projets de stockage d'eau à usage agricole comme relevant de l'intérêt général majeur.",
       "date_source": "2026-09-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_zfe": {
       "valeur": 2,
@@ -439,7 +439,7 @@
       "citation": "Scrutin n°145 - séance du 20 novembre 2026 sur l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions",
       "date_source": "2026-11-20",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_police_municipale": {
       "valeur": -1,
@@ -457,7 +457,7 @@
       "citation": "Aucun visa de travail, saisonnier ou durable, ne sera délivré sans que le poste ait d'abord été proposé aux jeunes de ces parcours.",
       "date_source": "2026-09-24",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_asile_externalise": {
       "valeur": 2,
@@ -475,7 +475,7 @@
       "citation": "Une procédure unique d'acquisition par décret, dix ans de vie en France contre cinq aujourd'hui, casier judiciaire vierge, autonomie financière",
       "date_source": "2026-11-30",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_service_militaire": {
       "valeur": null,
@@ -493,7 +493,7 @@
       "citation": "la dissuasion nucléaire française ne se partage pas, ne se concerte pas, ne s’élargit pas",
       "date_source": "2026-03-01",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_elargissement": {
       "valeur": null,
@@ -520,7 +520,7 @@
       "citation": "C'est ce qui rend soutenable et légitime une aide versée à tous sans condition de ressources : une politique universelle ne tient que si chacun comprend à qui elle s'adresse.",
       "date_source": "2026-09-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_loyers": {
       "valeur": 2,
@@ -538,7 +538,7 @@
       "citation": "Les universités, enfin, seront autorisées à choisir leurs étudiants sur des critères transparents, par un Parcoursup refondé en outil d'information et de sélection",
       "date_source": "2026-09-24",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 0,
@@ -565,7 +565,7 @@
       "citation": "Certes, le quinquennat a beaucoup affecté cet équilibre. J’avais voté contre à l’époque. Il me paraît aujourd’hui difficile de revenir en arrière, à une époque où le temps s’accélère énormément",
       "date_source": "2026-12-14",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     }
   }
 }
