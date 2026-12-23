@@ -331,7 +331,7 @@
       "citation": "Instaurer un scrutin proportionnel pour les élections législatives.",
       "date_source": "2022-03",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ins_ric": {
       "valeur": -2,
@@ -340,7 +340,7 @@
       "citation": "Instaurer le Référendum d’initiative citoyenne – législatif et abrogatoire – (RIC) en toutes matières et notamment pour les questions relatives à la condition animale, avec un seuil d’un million de signatures.",
       "date_source": "2022-03",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ins_6e": {
       "valeur": null,
@@ -367,7 +367,7 @@
       "citation": "Reconnaître le vote blanc comme suffrage exprimé.",
       "date_source": "2022-03",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "eco_libre_echange": {
       "valeur": 1,

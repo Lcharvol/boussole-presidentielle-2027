@@ -439,7 +439,7 @@
       "citation": "Place Publique appelle les députés à rejeter ce texte dangereux, qui fragilise la confiance entre citoyens, police et justice.",
       "date_source": "2026-07-07",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "sec_police_municipale": {
       "valeur": 1,

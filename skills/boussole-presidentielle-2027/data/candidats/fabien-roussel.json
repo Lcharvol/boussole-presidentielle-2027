@@ -160,7 +160,7 @@
       "citation": "Les personnes exilées arrivant dans un pays de l’UE doivent pouvoir accéder à tous les soins de façon inconditionnelle, et ce conformément au droit international",
       "date_source": "2024-04",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "imm_regularisation": {
       "valeur": 2,
@@ -205,7 +205,7 @@
       "citation": "Nous appelons à garantir la primauté de la Constitution française, et celles des autres États membres, sur le droit européen.",
       "date_source": "2024-04",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "eur_ukraine": {
       "valeur": 1,
@@ -439,7 +439,7 @@
       "citation": "L'adoption par l'Assemblée nationale de la proposition de loi instaurant une présomption de légitime défense pour les forces de l'ordre constitue une grave remise en cause des principes fondamentaux de notre État de droit.",
       "date_source": "2026-07-08",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "sec_police_municipale": {
       "valeur": 1,
@@ -502,7 +502,7 @@
       "citation": "Pour refuser l’élargissement de l’Union Européenne Un nouvel élargissement de l’Union européenne à huit pays et à 60 millions d’habitant·es supplémentaires ne ferait qu’aggraver le dumping social.",
       "date_source": "2024-04",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "soc_capitalisation": {
       "valeur": 1,
