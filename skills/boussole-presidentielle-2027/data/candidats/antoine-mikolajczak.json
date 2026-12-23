@@ -16,7 +16,7 @@
       "citation": "Âge de référence : 64 ans, puis 65 ans en 2050 et 66 ans vers 2070.",
       "date_source": "2026-12-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_smic": {
       "valeur": null,
@@ -34,7 +34,7 @@
       "citation": "Nous proposons de ramener ces recettes à 53%, ce qui représente 59 milliards de recettes supplémentaires.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": -2,
@@ -43,7 +43,7 @@
       "citation": "Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_35h": {
       "valeur": null,
@@ -61,16 +61,16 @@
       "citation": "En parallèle, nous prêtons deux milliards d’euros à EDF pour les EPR2 et apportons 0,3 milliard aux petits réacteurs modulaires et 0,5 milliard à l’éolien et au solaire.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_renouvelables": {
-      "valeur": 2,
-      "resume": "Prévoit pour 2027 0,8 milliard d'euros de soutien et 0,5 milliard de prêts et d'apports à l'éolien et au solaire.",
+      "valeur": 1,
+      "resume": "Prévoit pour 2027 0,8 milliard d'euros de soutien et 0,5 milliard de prêts et d'apports à l'éolien et au solaire, aux côtés du nucléaire et sans objectif d'accélération chiffré.",
       "source": "https://parti-equinoxe.fr/contre-budget-2027/",
       "citation": "Nous investissons dans le nucléaire (0,6 milliard d’euros), nous finançons le réseau électrique (0,6) et nous soutenons le solaire et l’éolien (0,8).",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": -1,
@@ -79,7 +79,7 @@
       "citation": "La France ne doit pas s’aligner sur le moins-disant, en ré-autorisant des insecticides, mais sur le mieux-disant, quitte à introduire des clauses miroirs pour protéger son agriculture durable.",
       "date_source": "2025-07-11",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": null,
@@ -97,7 +97,7 @@
       "citation": "Nous appliquons le barème recommandé par la Convention citoyenne pour le climat : une taxe sur les billets d’avion selon la classe et la distance, avec une exception pour l’outre-mer.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_peines": {
       "valeur": null,
@@ -115,7 +115,7 @@
       "citation": "Investir dans les prisons (actuelles et nouvelles) afin d’avoir une politique pénale plus efficace (des courtes peines fermes doivent pouvoir être prononcées si nécessaire)",
       "date_source": "2024-12-15",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": 0,
@@ -124,7 +124,7 @@
       "citation": "Réorienter les effectifs de police qui traquent les consommateurs de cannabis vers des missions plus utiles pour la collectivité",
       "date_source": "2024-12-15",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "sec_mineurs": {
       "valeur": null,
@@ -160,7 +160,7 @@
       "citation": "0,4 milliard d’euros d’économies du PLF n’ont pas été repris dans notre contre-budget : 0,2 portant sur l’écologie et 0,2 sur l’aide médicale de l’État.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_regularisation": {
       "valeur": null,
@@ -196,7 +196,7 @@
       "citation": "Équinoxe est en faveur d’une coordination européenne renforcée via la création d’un « conseil de sécurité européen » pour éviter les blocages",
       "date_source": "2026-03-31",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "eur_primaute": {
       "valeur": null,
@@ -241,7 +241,7 @@
       "citation": "Dans chaque territoire, les installations de médecins libéraux sont conditionnées aux besoins prioritaires, établis à partir de la consultation des parties prenantes (citoyens, professionnels, élus, etc.).",
       "date_source": "2026-11-05",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_findevie": {
       "valeur": null,
@@ -277,7 +277,7 @@
       "citation": "Nous plafonnons le salaire de référence à environ 2,5 plafonds de la Sécurité sociale : l’allocation maximale passe de 8 000€ à 5 600€ par mois.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_prive": {
       "valeur": 1,
@@ -286,7 +286,7 @@
       "citation": "Nous proposons des efforts supplémentaires en réduisant les dotations aux établissements privés sous contrat ne respectant pas la mixité obligatoire (0,6 Md).",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_autorite": {
       "valeur": null,
@@ -331,7 +331,7 @@
       "citation": "Une partie des sièges est ainsi attribuée à la proportionnelle à l’échelle nationale, l’autre partie selon les résultats en circonscription (redécoupée en pays).",
       "date_source": "2026-11-05",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_ric": {
       "valeur": -1,
@@ -340,7 +340,7 @@
       "citation": "Ils peuvent prendre différentes formes : référendums d’initiative citoyenne, conventions citoyennes délibératives ou renforcement du référendum d’initiative partagée, entre autres.",
       "date_source": "2026-11-05",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_6e": {
       "valeur": null,
@@ -367,7 +367,7 @@
       "citation": "Le vote blanc est reconnu et pris en compte dans la composition de l’Assemblée nationale : une part des sièges, correspondant à la proportion de votes blancs, est attribuée à des citoyennes et citoyens tirés au sort.",
       "date_source": "2026-11-05",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_libre_echange": {
       "valeur": 2,
@@ -376,7 +376,7 @@
       "citation": "Au cas par cas, les traités de libre-échange sont donc suspendus, ou renégociés pour assurer le respect de ces clauses.",
       "date_source": "2026-11-05",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": 2,
@@ -385,7 +385,7 @@
       "citation": "Quatre réformes concernent les transmissions les plus élevées.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_nationalisation": {
       "valeur": null,
@@ -439,7 +439,7 @@
       "citation": "Nous aurions voté contre la loi présentée au Sénat aujourd’hui.",
       "date_source": "2026-11-20",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "sec_police_municipale": {
       "valeur": null,
@@ -466,7 +466,7 @@
       "citation": "Défendre la prise en charge des demandeurs d’asile en amont, dans les ambassades, les réseaux consulaires ou aux frontières extérieures de l’UE",
       "date_source": "2024-06-24",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "imm_naturalisation": {
       "valeur": null,
@@ -511,7 +511,7 @@
       "citation": "Pour respecter ce plafond tout en versant les pensions dues, un fonds de réserve capitalisé, détenu collectivement, verse la différence.",
       "date_source": "2026-12-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,
@@ -538,7 +538,7 @@
       "citation": "Garantir une place dans l’enseignement supérieur à tous les bacheliers.",
       "date_source": "2026-10-20",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 1,
@@ -547,7 +547,7 @@
       "citation": "Nous augmentons de 200€ net par mois (environ 250€ brut) les 366 000 enseignants du premier degré, public et privé sous contrat.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_cumul": {
       "valeur": null,
@@ -565,7 +565,7 @@
       "citation": "La présidence de la République fera l’objet d’un mandat unique de sept ans.",
       "date_source": "2026-11-05",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     }
   }
 }

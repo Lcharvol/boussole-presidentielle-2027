@@ -16,7 +16,7 @@
       "citation": "Chacun part à l’âge qu’il souhaite en fonction d’une formule de calcul universelle intégrant le nombre de points acquis, la valeur du point au moment du départ et l’espérance de vie à l’âge donné en fonction du métier exercé.",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_smic": {
       "valeur": -1,
@@ -25,7 +25,7 @@
       "citation": "Les augmentations mécaniques ou volontaires du SMIC, aussi souhaitables qu’elles puissent être, font courir des risques d’effets indésirables.",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_depenses": {
       "valeur": 0,
@@ -115,7 +115,7 @@
       "citation": "en systématisant les incarcérations courtes, dans le cadre de centres d’accueil pénitentiaires sous condition de sécurité réduite, en ouvrant des places en centres de semi-liberté et en développant le bracelet électronique comme complément à l’incarcération de courte durée",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": null,
@@ -214,7 +214,7 @@
       "citation": "Prendre l’initiative, dans le cadre du Conseil de sécurité européen, d’une pérennisation de l’effort de soutien financier et de défense à l’Ukraine",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_otan": {
       "valeur": 0,
@@ -232,7 +232,7 @@
       "citation": "Pérenniser l’effort de la Loi de Programmation Militaire en dépit du contexte budgétaire difficile et préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_medecins": {
       "valeur": -1,
@@ -340,7 +340,7 @@
       "citation": "Créer le dispositif du référendum citoyen en permettant sur pétition d’une proportion significative d’électeurs validés par le Conseil Constitutionnel la tenue d’un référendum sur le périmètre de l’article 11 de la Constitution, hors révision de la Constitution.",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_6e": {
       "valeur": -2,
@@ -349,7 +349,7 @@
       "citation": "Je propose de faire avec ce que nous avons, pas d’inventer des ordonnances imaginaires, des VIe République qui ne peuvent pas advenir dans le cadre actuel de nos institutions, sans un coup de force",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_parlementaires": {
       "valeur": null,
@@ -367,7 +367,7 @@
       "citation": "Formuler le principe de l’obligation de vote, sans sanctions, assorti d’une reconnaissance et d’une comptabilisation du vote blanc qui à hauteur de 50 % oblige à organiser une nouvelle élection.",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_libre_echange": {
       "valeur": 1,
@@ -394,7 +394,7 @@
       "citation": "Nationaliser les autoroutes. Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_zan": {
       "valeur": -2,
@@ -448,7 +448,7 @@
       "citation": "de nouvelles compétences pour les polices municipales, notamment en matière de police judiciaire, lorsque les maires en expriment le besoin",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_travail": {
       "valeur": -1,
@@ -484,7 +484,7 @@
       "citation": "Le nombre de places en service militaire volontaire (SMV) sera augmenté de 1 600 à 5 000 places.",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_dissuasion": {
       "valeur": -1,
@@ -532,12 +532,12 @@
       "relu": false
     },
     "edu_selection_universite": {
-      "valeur": 0,
-      "resume": "Veut ouvrir la question de l'équilibre entre sélection des étudiants et accueil de tous les bacheliers, sans trancher ; ferait de Parcoursup un outil d'aide à la décision.",
-      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-21.html",
-      "citation": "Toutes les questions devront être ouvertes : les sources de financement propre, la gouvernance autonome, l’équilibre entre la nécessité de la sélection des étudiants et l’acceptation universelle des bacheliers, les carrières universitaires.",
-      "date_source": "2026-11-20",
-      "confiance": "programme",
+      "valeur": null,
+      "resume": "Aucune position tranchée : son programme range l'équilibre entre sélection des étudiants et accueil de tous les bacheliers parmi les questions à ouvrir dans une concertation.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
       "relu": false
     },
     "edu_remuneration": {
@@ -547,7 +547,7 @@
       "citation": "Revaloriser les métiers pédagogiques d’au moins 10 % et organiser une conférence sociale des métiers pédagogiques pour engager la transformation des cadres du métier",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_cumul": {
       "valeur": null,
