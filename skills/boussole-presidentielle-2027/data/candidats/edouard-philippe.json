@@ -16,7 +16,7 @@
       "citation": "Il propose de porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_smic": {
       "valeur": -1,
@@ -34,7 +34,7 @@
       "citation": "Dans la stratégie budgétaire d’Édouard Philippe, l’effort portera pour moitié sur les dépenses sociales, pour un quart sur l’État et les collectivités, et pour un quart sur la croissance.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": 2,
@@ -43,7 +43,7 @@
       "citation": "Édouard Philippe s’engage à ne créer aucun nouvel impôt pendant tout le quinquennat, et aucune nouvelle norme.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_35h": {
       "valeur": 2,
@@ -52,7 +52,7 @@
       "citation": "Édouard Philippe veut permettre aux entreprises de fixer librement leur temps de travail, par accord d’entreprise, de la manière la plus adaptée à leur activité, pour sortir des 35 heures.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_nucleaire": {
       "valeur": -2,
@@ -61,7 +61,7 @@
       "citation": "Édouard Philippe propose de lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_renouvelables": {
       "valeur": 1,
@@ -70,7 +70,7 @@
       "citation": "Relancer le nucléaire et développer les renouvelables là où elles sont efficaces.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": 2,
@@ -79,7 +79,7 @@
       "citation": "Édouard Philippe veut zéro surtransposition agricole : aucune règle française ne viendra plus s’ajouter à celles de l’Union européenne.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": null,
@@ -106,7 +106,7 @@
       "citation": "Édouard Philippe veut des peines minimales et certaines pour les infractions les plus graves, en particulier les atteintes aux personnes dépositaires de l’autorité publique, comme les pompiers, les policiers et les gendarmes, et les professeurs.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_prisons": {
       "valeur": -2,
@@ -115,7 +115,7 @@
       "citation": "Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": -2,
@@ -124,7 +124,7 @@
       "citation": "Non, ni dépénalisation ni légalisation. Édouard Philippe propose une politique de prévention inspirée du modèle islandais.",
       "date_source": "2026-11-30",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_mineurs": {
       "valeur": 1,
@@ -133,7 +133,7 @@
       "citation": "Édouard Philippe veut lever l’excuse de minorité pour les faits liés au narcotrafic et créer la comparution immédiate des mineurs pour ces infractions.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_videosurveillance": {
       "valeur": -1,
@@ -142,7 +142,7 @@
       "citation": "Il veut aussi utiliser la vidéoprotection avec intelligence artificielle pour identifier les casseurs et les criminels.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_baisse": {
       "valeur": -2,
@@ -151,7 +151,7 @@
       "citation": "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_ame": {
       "valeur": 2,
@@ -169,7 +169,7 @@
       "citation": "Pas de régularisation massive. Édouard Philippe propose un « verrou Schengen » : aucun État européen ne pourrait engager seul une régularisation massive au-delà d’un seuil défini ensemble, sans l’accord préalable de ses partenaires.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_droitdusol": {
       "valeur": 1,
@@ -178,7 +178,7 @@
       "citation": "La suspension totale du droit du sol à Mayotte pendant plusieurs années.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_preference": {
       "valeur": 1,
@@ -187,7 +187,7 @@
       "citation": "Édouard Philippe veut aligner les aides sociales versées aux étrangers sur la moyenne européenne.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_integration": {
       "valeur": -1,
@@ -196,7 +196,7 @@
       "citation": "Édouard Philippe veut achever en priorité l’Union des marchés de capitaux pour permettre aux entreprises françaises et européennes de trouver des sources de financement plus facilement et permettre à l’épargne européenne de financer l’innovation européenne.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_primaute": {
       "valeur": -2,
@@ -205,7 +205,7 @@
       "citation": "Pour Édouard Philippe, refuser d’appliquer la partie du droit communautaire qui gêne, c’est « casser le contrat qui nous lie à nos partenaires européens ».",
       "date_source": "2026-11-02",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_ukraine": {
       "valeur": -2,
@@ -214,7 +214,7 @@
       "citation": "La France prendra toute sa part dans le soutien financier et opérationnel à l’Ukraine, dont la résistance est un intérêt de sécurité majeur pour notre pays.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_otan": {
       "valeur": null,
@@ -241,7 +241,7 @@
       "citation": "En cas d’échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d’un confrère, comme dans d’autres professions de santé.",
       "date_source": "2026-11-30",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_findevie": {
       "valeur": 0,
@@ -277,7 +277,7 @@
       "citation": "Édouard Philippe propose de limiter l’indemnisation chômage à 12 mois au maximum, contre 18 mois aujourd’hui, comme en Allemagne.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_prive": {
       "valeur": null,
@@ -295,7 +295,7 @@
       "citation": "Édouard Philippe veut réduire les effectifs d’élèves par classe en maternelle et en primaire. […] Édouard Philippe veut créer une « amende de responsabilisation scolaire »",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_signes": {
       "valeur": 0,
@@ -376,7 +376,7 @@
       "citation": "Édouard Philippe veut protéger le marché européen face à la concurrence déloyale chinoise. Dans les secteurs stratégiques, il propose d’imposer des transferts de technologie, des quotas de production et des coentreprises.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": -1,
@@ -385,7 +385,7 @@
       "citation": "Édouard Philippe veut doubler les plafonds de donation du vivant aux enfants et aux petits-enfants pendant les trois premières années du quinquennat.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_nationalisation": {
       "valeur": 1,
@@ -403,7 +403,7 @@
       "citation": "Édouard Philippe propose aussi de sortir l’industrie du zéro artificialisation nette.",
       "date_source": "2026-12-02",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_eau_agricole": {
       "valeur": -1,
@@ -412,7 +412,7 @@
       "citation": "Édouard Philippe veut accélérer le stockage de l’eau par les agriculteurs, en plaçant « la protection avant la procédure ».",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_zfe": {
       "valeur": null,
@@ -448,7 +448,7 @@
       "citation": "Édouard Philippe veut étendre les pouvoirs des policiers municipaux, une réserve de 30 000 agents dans le pays",
       "date_source": "2026-10-21",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "imm_travail": {
       "valeur": -1,
@@ -457,7 +457,7 @@
       "citation": "Pour l’immigration de travail, il propose des quotas qui permettront de choisir les travailleurs dont notre pays a besoin.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_asile_externalise": {
       "valeur": null,
@@ -475,7 +475,7 @@
       "citation": "Sans revenir sur le droit du sol, Édouard Philippe veut que l’acquisition de la nationalité française ne soit plus jamais automatique.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_service_militaire": {
       "valeur": 0,
@@ -484,7 +484,7 @@
       "citation": "Le service national obligatoire et universel que veut rétablir Édouard Philippe permettra aux jeunes Français de choisir entre une option militaire et plusieurs options civiles.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_dissuasion": {
       "valeur": null,
@@ -511,7 +511,7 @@
       "citation": "Édouard Philippe veut généraliser à tous les salariés la retraite par capitalisation collective",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": -2,
@@ -520,7 +520,7 @@
       "citation": "Elle atteindra 350 € pour les plus modestes et sera dégressive avec le revenu.",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_loyers": {
       "valeur": 1,
@@ -529,7 +529,7 @@
       "citation": "Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l’encadrement des loyers, d’attribuer les logements sociaux, de distribuer les aides à la rénovation énergétique et les aides à la pierre.",
       "date_source": "2026-11-20",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_selection_universite": {
       "valeur": -2,
@@ -538,7 +538,7 @@
       "citation": "Il assume la sélection à l’université : chaque université décidera de son mode de sélection",
       "date_source": "2026-11-18",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": -1,
@@ -547,7 +547,7 @@
       "citation": "Leur rémunération pourra faire une place au mérite collectif et individuel.",
       "date_source": "2026-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_cumul": {
       "valeur": null,
