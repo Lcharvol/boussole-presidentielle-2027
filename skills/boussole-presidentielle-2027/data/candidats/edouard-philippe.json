@@ -406,7 +406,7 @@
       "relu": false
     },
     "ecol_eau_agricole": {
-      "valeur": -2,
+      "valeur": -1,
       "resume": "Se dit favorable aux réserves d'eau agricoles et veut accélérer le stockage de l'eau par les agriculteurs ; propose aussi de réutiliser 10 % des eaux usées traitées.",
       "source": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
       "citation": "Édouard Philippe veut accélérer le stockage de l’eau par les agriculteurs, en plaçant « la protection avant la procédure ».",
