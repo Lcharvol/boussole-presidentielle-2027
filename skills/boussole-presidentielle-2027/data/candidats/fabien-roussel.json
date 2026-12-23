@@ -16,7 +16,7 @@
       "citation": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_smic": {
       "valeur": 2,
@@ -25,7 +25,7 @@
       "citation": "Porter le SMIC à 2 200€ brut, […] représenterait une hausse d'environ 333€ par mois.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_depenses": {
       "valeur": 2,
@@ -52,7 +52,7 @@
       "citation": "la réduction du temps de travail est un horizon. Les progrès de la société, comme la robotisation ou l'intelligence artificielle, doivent nous conduire vers les 32 heures.",
       "date_source": "2026-09-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_nucleaire": {
       "valeur": -2,
@@ -61,7 +61,7 @@
       "citation": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_renouvelables": {
       "valeur": 1,
@@ -70,7 +70,7 @@
       "citation": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": -1,
@@ -97,7 +97,7 @@
       "citation": "Cet amendement vise à modifier les niveaux de taxe sur les billets d’avion afin de les rendre plus cohérents avec les engagements de la France en termes d’émissions de gaz à effet de serre dans le cadre de l’Accord de Paris.",
       "date_source": "2021-10-06",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_peines": {
       "valeur": 2,
@@ -106,7 +106,7 @@
       "citation": "Peines planchers: \"Qu'il y ait une automaticité des peines, je n'y suis pas favorable\", déclare Fabien Roussel (PCF)",
       "date_source": "2025-06-08",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_prisons": {
       "valeur": 2,
@@ -169,7 +169,7 @@
       "citation": "Notre priorité doit être la régularisation des travailleurs sans papiers qui vivent et travaillent déjà en France.",
       "date_source": "2026-06-27",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "imm_droitdusol": {
       "valeur": -2,
@@ -214,7 +214,7 @@
       "citation": "dire stop à cette économie de guerre et à ce financement des guerres qui fait tant de mal à notre peuple. […] nous devons opposer les nôtres, les solutions politiques et diplomatiques plutôt que les armes et l'escalade militaire.",
       "date_source": "2026-08-26",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_otan": {
       "valeur": 2,
@@ -223,7 +223,7 @@
       "citation": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_defense3": {
       "valeur": 2,
@@ -232,7 +232,7 @@
       "citation": "l'OTAN a fixé à ses membres un objectif de 5% du PIB, Fabien Roussel propose de geler les budgets militaires.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_medecins": {
       "valeur": -2,
@@ -268,7 +268,7 @@
       "citation": "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_chomage": {
       "valeur": -2,
@@ -308,12 +308,12 @@
     },
     "edu_etudiants": {
       "valeur": -2,
-      "resume": "En réunion publique le 15 décembre 2026, a promis une allocation d'autonomie pour les étudiants ; le programme du PCF de 2022 la fixait à 850 euros par mois pour tous.",
+      "resume": "Position déduite : en réunion publique le 15 décembre 2026, a promis une allocation d'autonomie pour les étudiants, sans dire si elle serait versée à tous ; le programme du PCF de 2022 la fixait à 850 euros par mois pour tous.",
       "source": "https://www.fabienroussel2027.fr/posts",
       "citation": "Aux lycéens mobilisés, il a promis une loi d'amnistie pour les jeunes poursuivis pour avoir manifesté, la rénovation immédiate des établissements et une allocation d'autonomie pour les étudiants.",
       "date_source": "2026-12-15",
-      "confiance": "declaration",
-      "relu": false
+      "confiance": "deduite",
+      "relu": true
     },
     "edu_apprentissage": {
       "valeur": null,
@@ -376,7 +376,7 @@
       "citation": "D’abord, il faut sortir de la logique des traités de libre-échange […] Pour autant, nous ne voulons pas remplacer le libre-échange par un protectionnisme nationaliste fondé uniquement sur les droits de douane.",
       "date_source": "2026-06-27",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": 2,
@@ -385,7 +385,7 @@
       "citation": "Oui, nous taxerons les héritages les plus riches et nous exonérerons les héritages des classes populaires, nous exonérerons les héritages en dessous de 200 000 €",
       "date_source": "2026-09-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_nationalisation": {
       "valeur": -2,
@@ -394,7 +394,7 @@
       "citation": "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_zan": {
       "valeur": null,
@@ -421,7 +421,7 @@
       "citation": "Il faut un moratoire, il faut déplacer ces ZFE, il faut les décaler dans le temps.",
       "date_source": "2023-02-28",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_controle_identite": {
       "valeur": -2,
@@ -457,7 +457,7 @@
       "citation": "Concernant le besoin de main-d’œuvre, avant de parler d’immigration, parlons de formation, de salaires.",
       "date_source": "2026-06-27",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "imm_asile_externalise": {
       "valeur": -1,
@@ -466,7 +466,7 @@
       "citation": "L’externalisation des frontières de l’Union européenne doit être abolie, car il en va de la dignité des personnes fuyant leurs pays d’origine",
       "date_source": "2024-04",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "imm_naturalisation": {
       "valeur": null,
@@ -511,7 +511,7 @@
       "citation": "\"La capitalisation ne doit pas être obligatoire, surtout pas.\" […] la capitalisation, si elle peut être un complément, ne doit jamais être la source de revenus garantis pour des retraités.",
       "date_source": "2026-11-17",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,
@@ -529,7 +529,7 @@
       "citation": "Pour les locataires, Fabien Roussel souhaite encadrer les loyers dans les zones tendues.",
       "date_source": "2026-12-08",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "edu_selection_universite": {
       "valeur": 2,
@@ -538,7 +538,7 @@
       "citation": "Parcoursup et MonMaster seront supprimés et la sélection à l'entrée de l'université prendra fin.",
       "date_source": "2026-10-06",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 1,
@@ -547,7 +547,7 @@
       "citation": "dégel du point d’indice, rattrapage salariale et revalorisation des grilles tout au long de leur carrière.",
       "date_source": "2026-10-06",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_cumul": {
       "valeur": null,

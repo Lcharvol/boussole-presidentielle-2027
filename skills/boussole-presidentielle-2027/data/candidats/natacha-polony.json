@@ -25,7 +25,7 @@
       "citation": "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut, grâce à une refonte du financement de notre protection sociale, par un basculement d’une partie des cotisations sociales salariales et patronales vers une CSG à assiette élargie",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_depenses": {
       "valeur": 1,
@@ -34,7 +34,7 @@
       "citation": "Je propose d’amplifier la progressivité de l’impôt sur le revenu en ajoutant de nouvelles tranches.",
       "date_source": "2026-12-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": -2,
@@ -43,7 +43,7 @@
       "citation": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_35h": {
       "valeur": null,
@@ -55,13 +55,13 @@
       "relu": false
     },
     "ecol_nucleaire": {
-      "valeur": -2,
+      "valeur": -1,
       "resume": "Annonce la relance du programme nucléaire, notamment la recherche sur les réacteurs de quatrième génération, et un EDF public en monopole ; elle ne donne pas de nombre de réacteurs.",
       "source": "https://www.npolony.fr/discours/premier-meeting",
       "citation": "je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion.",
       "date_source": "2026-12-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_renouvelables": {
       "valeur": null,
@@ -106,7 +106,7 @@
       "citation": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_prisons": {
       "valeur": null,
@@ -124,7 +124,7 @@
       "citation": "Il est temps d’arrêter l’hypocrisie. Et si Emmanuel Macron osait enfin être disruptif en entérinant la légalisation ?",
       "date_source": "2021-05-25",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "sec_mineurs": {
       "valeur": null,
@@ -151,7 +151,7 @@
       "citation": "Inspiré de la méthode danoise, ce grand plan reposera sur le conditionnement du regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_ame": {
       "valeur": null,
@@ -169,7 +169,7 @@
       "citation": "une application stricte du droit d’asile et des reconduites, la fin des régularisations massives et la protection des services publics locaux.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_droitdusol": {
       "valeur": null,
@@ -235,13 +235,13 @@
       "relu": false
     },
     "soc_medecins": {
-      "valeur": -2,
-      "resume": "Propose un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension dans les territoires sous-dotés.",
+      "valeur": -1,
+      "resume": "Propose un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension dans les territoires sous-dotés, sans mesure annoncée sur l'installation dans les zones bien dotées.",
       "source": "https://www.npolony.fr/projet/mesures",
       "citation": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettra de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_findevie": {
       "valeur": null,
@@ -322,7 +322,7 @@
       "citation": "Au niveau du CAP et du baccalauréat, de ne conserver dans les lycées professionnels que les formations qui insèrent vraiment les élèves, et de développer l’apprentissage sous statut scolaire dans les lycées professionnels",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_proportionnelle": {
       "valeur": null,
@@ -340,7 +340,7 @@
       "citation": "Inspiré du modèle suisse, le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_6e": {
       "valeur": null,
@@ -370,13 +370,13 @@
       "relu": false
     },
     "eco_libre_echange": {
-      "valeur": 2,
+      "valeur": 1,
       "resume": "Annonce la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis.",
       "source": "https://www.npolony.fr/discours/premier-meeting",
       "citation": "Nous instaurerons la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis.",
       "date_source": "2026-12-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": 2,
@@ -385,7 +385,7 @@
       "citation": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_nationalisation": {
       "valeur": -2,
@@ -466,7 +466,7 @@
       "citation": "l’externalisation des demandes d’asile ainsi que sur l’adaptation de l’immigration étudiante aux besoins économiques et stratégiques de la Nation.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_naturalisation": {
       "valeur": null,
@@ -529,7 +529,7 @@
       "citation": "un système national de points permettra de déterminer le loyer maximal des logements soumis à la réglementation en fonction de leurs caractéristiques et de leur qualité réelle. Les loyers nouvellement plafonnés seront gelés pendant cinq ans, sauf amélioration du logement.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_selection_universite": {
       "valeur": -2,
@@ -538,7 +538,7 @@
       "citation": "À la fin du lycée, les niveaux atteints servent de repères pour l’accès aux formations du supérieur : celles-ci peuvent exiger l’atteinte d’un niveau spécifique dans une compétence ou une autre pour inscrire un élève.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 1,
