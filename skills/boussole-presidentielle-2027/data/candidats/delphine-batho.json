@@ -4,10 +4,10 @@
   "nom": "Delphine Batho",
   "parti": "Génération Écologie",
   "statut": "désigné par son parti",
-  "programme": "non publié",
-  "programme_url": null,
-  "mis_a_jour": "2026-10-21",
-  "notes": "Candidature déclarée fin novembre 2025, investie par la convention nationale de Génération Écologie le 6 juin 2026 ; refuse toute primaire et tout ralliement (« Vous irez donc jusqu'au bout ? Totalement », Reporterre, entretien du 9/10/2026 publié le 16/10/2026) ; « plusieurs dizaines » de parrainages à cette date. Pas de programme publié au 21/10/2026 (delphinebatho.fr ne contient pas de page programme). Priorités annoncées hors grille : passage de toute l'agriculture au bio/agroécologie en cinq ans, aides PAC conditionnées, « règle d'or de stabilité » des normes pendant cinq ans. Sur la défense, dit « assumer l'effort de défense » et avoir voté la révision de la LPM (vote pour, 19/05 et 01/07/2026), sans objectif chiffré en % du PIB : eur_defense3 laissé à null. Aucun vote 2025-2026 trouvé sur les autres enjeux à null (relevé Datan des scrutins).",
+  "programme": "partiel",
+  "programme_url": "https://www.delphinebatho.fr/priorites/",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature déclarée fin novembre 2025, investie par la convention nationale de Génération Écologie le 6 juin 2026 ; refuse toute primaire et tout ralliement. Toujours candidate en décembre 2026 : après l'accord entre Marine Tondelier et Jean-Luc Mélenchon, elle se présente comme la seule candidate écologiste (BFMTV, 14/12/2026, https://www.delphinebatho.fr/un-accord-revoltant/) ; collecte des parrainages en cours. Pas de programme complet au 22/12/2026 : son nouveau site, en ligne depuis le 3 novembre 2026, présente quatre priorités et des « premières propositions » (pages non datées ; date indiquée 2026-11). Propositions hors grille : ministère de la sécurité civile, sécurité sociale climatique, pluriannualité budgétaire, inscription de la « pleine santé » et de l'habitabilité dans la Constitution, séparation des lobbies et de l'État. Sur la défense, dit « assumer l'effort de défense » et avoir voté la révision de la LPM (vote pour, 19/05 et 01/07/2026), sans objectif chiffré en % du PIB : eur_defense3 laissé à null. Aucun vote 2025-2026 trouvé sur les autres enjeux à null (relevé Datan des scrutins, octobre 2026).",
   "positions": {
     "eco_retraite": {
       "valeur": -1,
@@ -64,21 +64,21 @@
       "relu": true
     },
     "ecol_renouvelables": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "En décembre 2026, dénonce la résiliation de contrats photovoltaïques et l'affaiblissement des énergies renouvelables ; soutient l'énergie citoyenne et l'autoconsommation collective, mais critique les éoliennes installées « en paquet sans écriture paysagère » (page « La beauté pour vivre mieux »).",
+      "source": "https://www.delphinebatho.fr/energies-renouvelables-letat-doit-respecter-ses-engagements/",
+      "citation": "Elle affaiblit le développement des énergies renouvelables. […] On peut débattre des mécanismes de soutien aux énergies renouvelables et de leurs évolutions, mais pas les remettre en cause de façon unilatérale.",
+      "date_source": "2026-12-21",
+      "confiance": "declaration",
+      "relu": true
     },
     "ecol_normes": {
-      "valeur": -1,
-      "resume": "A voté contre le texte de commission mixte paritaire de la loi Duplomb « visant à lever les contraintes à l'exercice du métier d'agriculteur », qui réautorisait sous conditions un néonicotinoïde (scrutin n°2957) ; valeur +1 : un vote contre un texte d'allègement des normes ne dit pas à lui seul qu'elle veut les renforcer « même si cela pèse ».",
-      "source": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2957",
-      "citation": "Scrutin public n°2957 sur l'ensemble de la proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur (texte de la commission mixte paritaire).",
-      "date_source": "2025-07-08",
-      "confiance": "declaration",
+      "valeur": -2,
+      "resume": "Ses premières propositions prévoient le retrait immédiat des autorisations des pesticides cancérigènes, mutagènes, reprotoxiques et perturbateurs endocriniens, une sortie des pesticides en cinq ans et des aides agricoles conditionnées au bio et à l'agroécologie ; elles prévoient aussi des règles « simples et constantes » (stabilité des normes).",
+      "source": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+      "citation": "Les autorisations des pesticides cancérigènes, mutagènes, reprotoxiques et perturbateurs endocriniens seront retirées immédiatement.",
+      "date_source": "2026-11",
+      "confiance": "programme",
       "relu": true
     },
     "ecol_thermique2035": {

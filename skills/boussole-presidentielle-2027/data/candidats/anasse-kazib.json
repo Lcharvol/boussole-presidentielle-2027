@@ -6,8 +6,8 @@
   "statut": "déclaré",
   "programme": "partiel",
   "programme_url": "https://anasse2027.fr/programme",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Candidature annoncée le 1er-2 juin 2026 (Franceinfo, Libération) pour Révolution permanente. En 2022, il n'avait pas obtenu les 500 parrainages ; au 21 octobre 2026, la collecte est toujours en cours (appel aux parrainages sur anasse2027.fr), ce qui rend sa présence au premier tour incertaine. Le programme 2027 est « en cours d'élaboration » : seul un 4 pages de premières mesures (6 axes) est publié sur anasse2027.fr (non daté ; date indiquée 2026-06 = mois du lancement de campagne, approximative) ; certaines positions sont déduites du programme de pré-campagne 2022 republié sur le même site ou d'articles du journal Révolution permanente.",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature annoncée le 1er-2 juin 2026 (Franceinfo, Libération) pour Révolution permanente ; campagne lancée au meeting du 21 novembre 2026 à Paris (https://anasse2027.fr/meeting). En 2022, il n'avait pas obtenu les 500 parrainages ; au 22 décembre 2026, la collecte est toujours en cours (anasse2027.fr), ce qui rend sa présence au premier tour incertaine. Le programme 2027 est toujours « en cours d'élaboration » au 22 décembre 2026 : seul un 4 pages de premières mesures (6 axes) est publié sur anasse2027.fr (non daté ; date indiquée 2026-06 = mois du lancement de campagne, approximative) ; certaines positions sont déduites du programme de pré-campagne 2022 republié sur le même site ou d'articles du journal Révolution permanente.",
   "positions": {
     "eco_retraite": {
       "valeur": -2,
@@ -109,13 +109,13 @@
       "relu": true
     },
     "sec_prisons": {
-      "valeur": null,
-      "resume": "Aucune position publique vérifiable trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Position déduite d'un article de Révolution permanente (juin 2025), journal de son organisation, qui critique l'ouverture de nouvelles prisons dans d'anciens Ehpad et l'extension de la politique carcérale ; aucune proposition de peines alternatives relevée.",
+      "source": "https://www.revolutionpermanente.fr/Darmanin-veut-reconvertir-des-anciens-Ehpad-en-prisons-pour-servir-son-agenda-securitaire",
+      "citation": "Plutôt que de réparer les dégâts de cette politique et d’investir dans des alternatives comme des logements adaptés ou de véritables politiques du soin, le gouvernement voit dans ces abandons une opportunité pour se donner les moyens matériels d’étendre sa politique carcérale.",
+      "date_source": "2025-06-30",
+      "confiance": "deduite",
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": 2,
@@ -127,13 +127,13 @@
       "relu": true
     },
     "sec_mineurs": {
-      "valeur": null,
-      "resume": "Aucune position publique vérifiable trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -1,
+      "resume": "Position déduite d'un article de Révolution permanente (février 2025), journal de son organisation, qui s'oppose à la loi Attal sur la justice des mineurs et à la levée de l'atténuation de peine liée à la minorité.",
+      "source": "https://www.revolutionpermanente.fr/Loi-Attal-sur-la-justice-des-mineurs-une-offensive-autoritaire-et-repressive-contre-les-jeunes-et",
+      "citation": "la levée de « l’exception de minorité » participe de la même logique : incarcérer plus et plus longtemps les mineurs. Une offensive qui, cette fois encore, s’inscrit dans une dynamique de plus long terme.",
+      "date_source": "2025-02-14",
+      "confiance": "deduite",
+      "relu": true
     },
     "sec_videosurveillance": {
       "valeur": 2,
@@ -172,13 +172,13 @@
       "relu": true
     },
     "imm_droitdusol": {
-      "valeur": null,
-      "resume": "Aucune position publique vérifiable trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -2,
+      "resume": "Position déduite d'un article de Révolution permanente (mai 2025), journal de son organisation, qui s'oppose au durcissement du droit du sol à Mayotte et à son extension en métropole ; valeur -2 : refus d'une restriction limitée (règle de codage).",
+      "source": "https://www.revolutionpermanente.fr/Racisme-d-Etat-le-Conseil-constitutionnel-de-Ferrand-valide-le-durcissement-du-droit-du-sol-a",
+      "citation": "En validant un durcissement du droit du sol, Ferrand confirme une fois de plus l’orientation de la macronie quant aux politiques les plus réactionnaires. […] paver la voie à l’extension de ces mesures racistes dans l’hexagone",
+      "date_source": "2025-05-09",
+      "confiance": "deduite",
+      "relu": true
     },
     "imm_preference": {
       "valeur": -2,
@@ -370,13 +370,13 @@
       "relu": false
     },
     "eco_libre_echange": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -1,
+      "resume": "Position déduite d'un article de Révolution permanente sur l'accord UE-Mercosur (janvier 2026), journal de son organisation, qui qualifie d'impasse la défense protectionniste des intérêts nationaux ; il ne défend pas pour autant de nouveaux accords (rejet du pôle B sans défense du pôle A).",
+      "source": "https://www.revolutionpermanente.fr/Mercosur-le-non-de-Macron-pour-eviter-une-crise-politique-ne-calme-pas-la-colere-des-agriculteurs",
+      "citation": "le protectionnisme revient à affirmer qu’agriculteurs petits ou grands, ouvriers agricoles et grandes centrales ou patrons de l’agrobusiness partageraient un intérêt commun sous prétexte qu’ils partagent les mêmes frontières françaises.",
+      "date_source": "2026-01-09",
+      "confiance": "deduite",
+      "relu": true
     },
     "eco_succession": {
       "valeur": null,
@@ -478,13 +478,13 @@
       "relu": false
     },
     "eur_service_militaire": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Position déduite d'un article de Révolution permanente présentant sa campagne (novembre 2026), selon lequel sa candidature se positionne contre le rétablissement d'un service militaire en Europe ; le premier 4 pages dit aussi « Non au SNU ». Aucune formule volontaire n'est défendue (rejet du pôle A).",
+      "source": "https://www.revolutionpermanente.fr/Anasse-Kazib-a-Toulouse-ce-vendredi-une-candidature-pour-la-jeunesse-revolutionnaire",
+      "citation": "En se positionnant contre le rétablissement d’un service militaire partout en Europe, mais aussi en luttant pour l’arrêt de tout partenariat entre des lieux d’étude et des entreprises d’armement, la candidature d’Anasse Kazib porte la construction d’un mouvement révolutionnaire",
+      "date_source": "2026-11",
+      "confiance": "deduite",
+      "relu": true
     },
     "eur_dissuasion": {
       "valeur": null,

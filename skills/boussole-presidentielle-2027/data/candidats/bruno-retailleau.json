@@ -5,9 +5,9 @@
   "parti": "Les Républicains",
   "statut": "désigné par son parti",
   "programme": "partiel",
-  "programme_url": "https://republicains.fr/nos-propositions/",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Toujours candidat LR au 21/10/2026 : candidature annoncée le 12 février 2026, désigné par les adhérents LR (73,8 %) le 19 avril 2026 sans primaire ; a rejeté en septembre 2026 la proposition de rassemblement d'Édouard Philippe (« Il y aura un bulletin Bruno Retailleau au premier tour », selon son porte-parole) tout en n'excluant pas par principe une primaire ; présenté comme « candidat des Républicains » lors de son plan de finances publiques du 12/10/2026 et comme candidat au sommet Politico du 13/10/2026. Pas de programme complet unique : projet publié par thèmes sous forme de livrets LR (travail, produire plus, agriculture, électricité, famille, logement, IA, école) sur republicains.fr/nos-propositions, plus plan de finances publiques (12/10/2026) et réforme constitutionnelle (03/09/2026). Position SMIC toujours sourcée par une déclaration de 2018 : aucune source 2025-2026 trouvée.",
+  "programme_url": "https://www.avecretailleau.fr/projet",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature annoncée le 12 février 2026, désigné par les adhérents LR (73,8 %) le 19 avril 2026 sans primaire. À l'automne 2026, il a plaidé pour une primaire de la droite et du centre (dates proposées : 31 janvier et 7 février 2027) ; le dîner du 30 novembre autour de Gérard Larcher n'a pas abouti, Édouard Philippe refusant ce scrutin, et Gabriel Attal a acté l'absence de primaire mi-décembre. Toujours candidat au 22/12/2026 d'après son site de campagne ; aucun retrait trouvé. Programme : avecretailleau.fr/projet publie 14 thèmes et 150 mesures datés de septembre à décembre 2026 (institutions, éducation, travail, entreprises, agriculture, logement, famille, électricité, comptes publics, IA, immigration, retraites, protection des enfants, enseignement supérieur) ; justice, sécurité, culture, santé, tourisme et écologie sont annoncés « à venir ». Les livrets LR restent en ligne sur republicains.fr/nos-propositions. Position SMIC toujours sourcée par une déclaration de 2018 : aucune source 2025-2026 trouvée. Sources : https://www.avecretailleau.fr/projet ; https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics ; https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la ; https://www.lagazettefrance.fr/article/presidentielle-attal-prend-acte-de-l-absence-de-primaire-et-entend-maintenir-sa-candidature",
   "positions": {
     "eco_retraite": {
       "valeur": 2,
@@ -74,7 +74,7 @@
     },
     "ecol_normes": {
       "valeur": 2,
-      "resume": "Lors de son premier meeting, veut prendre la « tronçonneuse » pour couper dans les normes et critique le principe de précaution ; défend une « écologie de droite » sans mesure précise ; valeur −2 : opposition nette à de nouvelles normes (« tronçonneuse » pour « couper dans les normes »).",
+      "resume": "Lors de son premier meeting, veut prendre la « tronçonneuse » pour couper dans les normes et critique le principe de précaution ; défend une « écologie de droite » sans mesure précise.",
       "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-jirai-jusquau-bout-de-lelection-pour-remettre-la-france-a-lendroit-clame-bruno-retailleau-a-son-premier-grand-meeting",
       "citation": "Bruno Retailleau réclame un « vent de liberté » pour le monde des entrepreneurs et une « tronçonneuse » pour « couper dans les normes ». Le principe de précaution est vilipendé.",
       "date_source": "2026-06-20",
@@ -128,11 +128,11 @@
     },
     "sec_mineurs": {
       "valeur": 2,
-      "resume": "Comme ministre de l'Intérieur, a déclaré que l'excuse de minorité, « aujourd'hui la règle », devait « devenir l'exception » et appelé à réformer profondément la justice des mineurs.",
-      "source": "https://www.europe1.fr/politique/aujourdhui-lexcuse-de-minorite-est-la-regle-demain-elle-doit-devenir-lexception-affirme-bruno-retailleau-669464",
-      "citation": "\"Aujourd'hui, l'excuse de minorité est la règle, demain elle doit devenir l'exception\", a affirmé Bruno Retailleau, ministre de l'Intérieur",
-      "date_source": "2025-03-25",
-      "confiance": "declaration",
+      "resume": "Le projet veut abaisser la majorité pénale à quinze ans, après inscription du droit à la sécurité dans la Constitution.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution",
+      "citation": "C'est cette inscription qui rendra possibles des réformes aujourd'hui hors d'atteinte : les peines minimales que les juges devront obligatoirement prononcer pour les infractions les plus graves, l'abaissement de la majorité pénale à quinze ans",
+      "date_source": "2026-09-24",
+      "confiance": "programme",
       "relu": true
     },
     "sec_videosurveillance": {
@@ -155,20 +155,20 @@
     },
     "imm_ame": {
       "valeur": 2,
-      "resume": "A porté au Sénat (2023) le remplacement de l'AME par une aide médicale d'urgence et a voulu, comme ministre, réviser l'AME pour que la France ne soit pas « le pays le plus attractif » en matière de soins.",
-      "source": "https://www.france24.com/fr/france/20240924-bruno-retailleau-rouvre-le-dossier-explosif-de-la-r%C3%A9forme-de-l-aide-m%C3%A9dicale-d-%C3%A9tat",
-      "citation": "Lors de l’examen de la dernière loi Immigration, la droite sénatoriale emmenée par Bruno Retailleau avait tenté de la supprimer pour la remplacer par une aide médicale d'urgence",
-      "date_source": "2024-09-24",
-      "confiance": "declaration",
+      "resume": "Le projet prévoit la suppression de l'AME.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+      "citation": "fermer les droits au départ durable, supprimer l'AME",
+      "date_source": "2026-11-30",
+      "confiance": "programme",
       "relu": true
     },
     "imm_regularisation": {
       "valeur": -2,
-      "resume": "Sa circulaire de janvier 2025, comme ministre de l'Intérieur, a durci l'admission exceptionnelle au séjour (sept ans de présence exigés, critères de langue et d'ordre public), les métiers en tension restant la voie principale.",
-      "source": "https://www.brut.media/fr/articles/immigration-ce-que-contient-la-nouvelle-circulaire-de-bruno-retailleau",
-      "citation": "Mais dans la nouvelle circulaire qui sera prochainement publiée, M. Retailleau écrit qu'\"une durée de présence d'au moins 7 ans constitue l'un des indices d'intégration pertinent\".",
-      "date_source": "2025-01",
-      "confiance": "declaration",
+      "resume": "Le projet supprime l'admission exceptionnelle au séjour et la voie des métiers en tension, et réserve toute régularisation à une décision signée du ministre de l'Intérieur.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques",
+      "citation": "Supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension, et faire de la régularisation une décision du seul ministre de l'Intérieur, qui devra la signer et en répondre",
+      "date_source": "2026-11-30",
+      "confiance": "programme",
       "relu": true
     },
     "imm_droitdusol": {
@@ -208,11 +208,11 @@
       "relu": true
     },
     "eur_ukraine": {
-      "valeur": -1,
-      "resume": "A consacré son premier déplacement international de campagne à Kiev et réaffirmé son soutien à l'Ukraine face à l'agression russe, sans détailler d'aide militaire précise.",
-      "source": "https://thepublic.info/en/news/bruno-retailleau-arrived-in-kyiv-ahead-of-the-french-elections",
-      "citation": "“In Kyiv. I have decided to dedicate my first international campaign tour to Ukraine, which has been facing Russian aggression for over four years,” Retailleau said.",
-      "date_source": "2026-05-20",
+      "valeur": -2,
+      "resume": "A défendu sur BFMTV le 3 novembre 2026 la poursuite du soutien financier et militaire à l'Ukraine, au même niveau.",
+      "source": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+      "citation": "Lors d'une intervention sur BFMTV le 3 novembre 2026, il a défendu la poursuite du soutien financier et militaire au pays, au même niveau",
+      "date_source": "2026-11-03",
       "confiance": "declaration",
       "relu": true
     },
@@ -235,13 +235,13 @@
       "relu": true
     },
     "soc_medecins": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -1,
+      "resume": "La foire aux questions de son projet mise sur la régulation de l'installation là où l'offre manque, avec le soutien aux maisons de santé ; le volet santé du programme n'est pas encore publié.",
+      "source": "https://www.avecretailleau.fr/projet/faq",
+      "citation": "Le projet mise sur la régulation de l'installation là où l'offre manque, la revalorisation des carrières hospitalières et le soutien aux maisons de santé pluriprofessionnelles.",
+      "date_source": "2026-12",
+      "confiance": "programme",
+      "relu": true
     },
     "soc_findevie": {
       "valeur": -1,
@@ -299,19 +299,19 @@
     },
     "edu_signes": {
       "valeur": 2,
-      "resume": "Comme ministre de l'Intérieur (janvier 2025), a prôné l'interdiction du port du voile pour les accompagnatrices de sorties scolaires, estimant qu'elles devraient être soumises aux principes de neutralité et de laïcité.",
-      "source": "https://www.leclubdesjuristes.com/en-bref/bruno-retailleau-souhaite-interdire-le-port-du-voile-pour-les-accompagnatrices-scolaires-8664/",
-      "citation": "En ce sens, Bruno Retailleau prône également l’interdiction du port du voile pour les accompagnantes de sorties scolaires, estimant qu’elles devraient être soumises aux principes de neutralité et de laïcité.",
-      "date_source": "2025-01-07",
-      "confiance": "declaration",
+      "resume": "Le projet étend la neutralité prévue par la loi de 2004 aux accompagnateurs des sorties scolaires.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/refonder-l-education-prioritaire-et-passer-de-l-inclusion",
+      "citation": "Étendre la neutralité de la loi de 2004 aux accompagnateurs des sorties scolaires.",
+      "date_source": "2026-09-24",
+      "confiance": "programme",
       "relu": true
     },
     "edu_etudiants": {
       "valeur": 1,
-      "resume": "Le projet logement des Républicains (mai 2026) veut exclure de l'APL les étudiants des familles les plus aisées, au nom de la cohérence avec les bourses sur critères sociaux ; il ne se prononce pas directement sur une allocation universelle.",
-      "source": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
-      "citation": "Nous exclurons également de l’APL les étudiants issus des familles les plus aisées. […] Ce système est incohérent avec les bourses sur critères sociaux.",
-      "date_source": "2026-05",
+      "resume": "Le projet prévoit d'augmenter les bourses sur critères de revenus, de porter les plus modestes au niveau du RSA et d'exiger l'assiduité ; il ne mentionne pas d'allocation universelle.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/recompenser-l-etudiant-qui-s-investit-et-lui-donner-les",
+      "citation": "Augmenter les bourses aux trois niveaux de revenus, porter les plus modestes au niveau du RSA, indexer sur l'inflation, exiger assiduité en retour",
+      "date_source": "2026-12-15",
       "confiance": "programme",
       "relu": true
     },
@@ -371,11 +371,11 @@
     },
     "eco_libre_echange": {
       "valeur": 1,
-      "resume": "S'oppose à l'accord de libre-échange UE-Mercosur, au point de menacer le gouvernement de censure si la France le votait ; aucune position trouvée sur les protections commerciales européennes en général.",
-      "source": "https://www.brut.media/fr/articles/retailleau-previent-si-macron-vote-pour-le-mercosur-il-prend-le-risque-dune-censure-du-gouvernement",
-      "citation": "\"Ce que je dis solennellement, c'est que si le président de la République vote pour le Mercosur, après toutes ses déclarations, il prend le risque d'une censure\", a affirmé l'ancien ministre de l’Intérieur Bruno Retailleau",
-      "date_source": "2026-09-14",
-      "confiance": "declaration",
+      "resume": "Le projet demande des clauses de réciprocité dans tous les accords commerciaux, le renforcement et l'extension de l'ajustement carbone aux frontières et davantage de contrôles sur les produits importés ; il s'oppose par ailleurs à l'accord UE-Mercosur.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/controler-davantage-les-importations-et-exiger-la",
+      "citation": "Renforcer le mécanisme d'ajustement carbone aux frontières et l'étendre aux produits transformés.",
+      "date_source": "2026-09-24",
+      "confiance": "programme",
       "relu": true
     },
     "eco_succession": {
@@ -406,13 +406,13 @@
       "relu": true
     },
     "ecol_eau_agricole": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -1,
+      "resume": "Le projet veut reconnaître le stockage d'eau agricole comme relevant de l'intérêt général majeur et encadrer les délais d'instruction ; il ne se prononce pas sur une baisse des prélèvements agricoles.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/permettre-aux-agriculteurs-de-stocker-l-eau",
+      "citation": "Reconnaître les projets de stockage d'eau à usage agricole comme relevant de l'intérêt général majeur.",
+      "date_source": "2026-09-11",
+      "confiance": "programme",
+      "relu": true
     },
     "ecol_zfe": {
       "valeur": 2,
@@ -433,13 +433,13 @@
       "relu": false
     },
     "sec_legitime_defense": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "A voté pour l'ensemble de la proposition de loi sur la présomption de légitime défense des forces de l'ordre (Sénat, scrutin n° 145 du 20 novembre 2026), texte qui instaure en pratique une présomption d'usage légal des armes ; vote sur un texte entier (règle : ±1).",
+      "source": "https://www.senat.fr/scrutin-public/2026/scr2026-145.html",
+      "citation": "Scrutin n°145 - séance du 20 novembre 2026 sur l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions",
+      "date_source": "2026-11-20",
+      "confiance": "declaration",
+      "relu": true
     },
     "sec_police_municipale": {
       "valeur": -1,
@@ -451,12 +451,12 @@
       "relu": true
     },
     "imm_travail": {
-      "valeur": 1,
-      "resume": "En 2023, comme sénateur, s'opposait à la création d'un titre de séjour pour les métiers en tension ; la source ne dit pas qu'il privilégie la formation des demandeurs d'emploi.",
-      "source": "https://www.europe1.fr/politique/le-texte-promu-par-darmanin-ne-veut-pas-reduire-limmigration-estime-bruno-retailleau-4161593",
-      "citation": "En cause, la possibilité de la création d'un titre de séjour pour les métiers en tension. \"Tous les métiers sont en tension\", s'agace-t-il.",
-      "date_source": "2023-01-17",
-      "confiance": "declaration",
+      "valeur": 2,
+      "resume": "Le projet limite l'immigration de travail aux talents et aux saisonniers et subordonne tout visa de travail à une proposition préalable du poste aux jeunes sans emploi déjà présents en France.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/ne-laisser-aucun-jeune-hors-radar",
+      "citation": "Aucun visa de travail, saisonnier ou durable, ne sera délivré sans que le poste ait d'abord été proposé aux jeunes de ces parcours.",
+      "date_source": "2026-09-24",
+      "confiance": "programme",
       "relu": true
     },
     "imm_asile_externalise": {
@@ -469,12 +469,12 @@
       "relu": true
     },
     "imm_naturalisation": {
-      "valeur": -1,
-      "resume": "Son projet de réforme constitutionnelle vise à « revenir à l'assimilation » pour mettre fin aux naturalisations automatiques ; la source ne précise ni durée de résidence ni niveau de langue (il avait durci ces critères par circulaire comme ministre en 2025).",
-      "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-propose-une-revolution-copernicienne-dans-laquelle-la-constitution-ne-serait-plus-le-bouclier-qui-prote",
-      "citation": "abolir le droit du sol et revenir à l’assimilation pour qu’il n’y ait plus de naturalisations automatiques",
-      "date_source": "2026-09-03",
-      "confiance": "declaration",
+      "valeur": -2,
+      "resume": "Le projet instaure une procédure unique de naturalisation par décret et en durcit les conditions : dix ans de vie en France contre cinq, casier vierge, autonomie financière, assimilation vérifiée.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+      "citation": "Une procédure unique d'acquisition par décret, dix ans de vie en France contre cinq aujourd'hui, casier judiciaire vierge, autonomie financière",
+      "date_source": "2026-11-30",
+      "confiance": "programme",
       "relu": true
     },
     "eur_service_militaire": {
@@ -488,10 +488,10 @@
     },
     "eur_dissuasion": {
       "valeur": 2,
-      "resume": "En 2024, comme président du groupe LR au Sénat, jugeait « inacceptable » la proposition d'Emmanuel Macron d'ouvrir la dissuasion nucléaire à la défense européenne.",
-      "source": "https://www.publicsenat.fr/actualites/politique/partage-de-la-dissuasion-nucleaire-une-nouvelle-fois-le-president-macron-improvise-au-detriment-de-notre-credibilite",
-      "citation": "Bruno Retailleau, chef de file des sénateurs LR, considère que la proposition du chef de l’Etat est « inacceptable ».",
-      "date_source": "2024-04-29",
+      "resume": "Dans une tribune du 1er mars 2026, estime que la dissuasion nucléaire française ne se partage pas et doit rester une prérogative nationale.",
+      "source": "https://www.avecretailleau.fr/presse/communiques/la-dissuasion-nucleaire-francaise-ne-se-partage-pas",
+      "citation": "la dissuasion nucléaire française ne se partage pas, ne se concerte pas, ne s’élargit pas",
+      "date_source": "2026-03-01",
       "confiance": "declaration",
       "relu": true
     },
@@ -514,13 +514,13 @@
       "relu": true
     },
     "soc_allocations_familiales": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 2,
+      "resume": "Propose un « Revenu familial » de 240 euros par mois et par enfant, sans condition de ressources, qui remplace les allocations familiales et le quotient familial, sous condition de résidence régulière et de cinq ans d'activité professionnelle.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur",
+      "citation": "C'est ce qui rend soutenable et légitime une aide versée à tous sans condition de ressources : une politique universelle ne tient que si chacun comprend à qui elle s'adresse.",
+      "date_source": "2026-09-11",
+      "confiance": "programme",
+      "relu": true
     },
     "soc_loyers": {
       "valeur": 2,
@@ -532,13 +532,13 @@
       "relu": true
     },
     "edu_selection_universite": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -2,
+      "resume": "Le projet autorise les universités à choisir leurs étudiants sur des critères transparents, par un Parcoursup refondé en outil d'information et de sélection.",
+      "source": "https://www.avecretailleau.fr/projet/mesure/evaluer-et-certifier-chaque-etablissement-decentraliser-et",
+      "citation": "Les universités, enfin, seront autorisées à choisir leurs étudiants sur des critères transparents, par un Parcoursup refondé en outil d'information et de sélection",
+      "date_source": "2026-09-24",
+      "confiance": "programme",
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 0,
@@ -559,13 +559,13 @@
       "relu": true
     },
     "ins_mandat_unique": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Dit avoir voté contre le quinquennat à l'époque, mais juge difficile de revenir en arrière aujourd'hui.",
+      "source": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+      "citation": "Certes, le quinquennat a beaucoup affecté cet équilibre. J’avais voté contre à l’époque. Il me paraît aujourd’hui difficile de revenir en arrière, à une époque où le temps s’accélère énormément",
+      "date_source": "2026-12-14",
+      "confiance": "declaration",
+      "relu": true
     }
   }
 }

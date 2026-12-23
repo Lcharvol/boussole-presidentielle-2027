@@ -3,27 +3,27 @@
   "format": 2,
   "nom": "Dominique de Villepin",
   "parti": "La France humaniste",
-  "statut": "pressenti",
-  "programme": "partiel",
-  "programme_url": "https://lafrancehumaniste.fr/france2027.html",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Fondateur de La France humaniste (juin 2025). A dit le 30 août 2026 sur BFMTV vouloir être candidat (« je le confirmerai quand la campagne électorale aura commencé ») et revendique plusieurs centaines de parrainages, insuffisants ; refuse une primaire. Au 21 octobre 2026, toujours pas de déclaration officielle : le 17 septembre 2026 sur LCI, il disait attendre « le moment opportun ». Pas de programme présidentiel complet : un « Projet France 2027 » (20 propositions économiques) et des chroniques thématiques signées sur lafrancehumaniste.fr.",
+  "statut": "déclaré",
+  "programme": "disponible",
+  "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Fondateur de La France humaniste (juin 2025). Candidature déclarée le 20 novembre 2026 lors d'une conférence de presse à Paris (LCP, Public Sénat). Programme « Réussir à nouveau » publié le même jour : 258 propositions en 25 chapitres, lus en entier. Son équipe revendiquait alors environ 300 promesses de parrainage sur les 500 nécessaires (Public Sénat). Le programme ne traite pas du cannabis, de l'aide à mourir (seulement des soins palliatifs), de la proportionnelle, de l'AME ni des peines minimales.",
   "positions": {
     "eco_retraite": {
       "valeur": 0,
-      "resume": "Propose de supprimer l'âge légal au profit d'une règle de durée de cotisation, avec une prise en compte sérieuse de la pénibilité ; ne propose pas explicitement un retour à 62 ans.",
-      "source": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
-      "citation": "Ma préférence va à un système plus souple, plus juste, plus simple. Il supprimerait l’âge légal et reposerait sur une règle de durée de cotisations, avec une prise en compte sérieuse de la pénibilité des métiers.",
-      "date_source": "2026-03-27",
-      "confiance": "declaration",
+      "resume": "Propose un système par points sans âge légal, où chacun part à l'âge qu'il souhaite selon une formule de calcul, soumis à négociation sociale puis à référendum en 2028 ; ne propose pas de retour à 62 ans.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "citation": "Chacun part à l’âge qu’il souhaite en fonction d’une formule de calcul universelle intégrant le nombre de points acquis, la valeur du point au moment du départ et l’espérance de vie à l’âge donné en fonction du métier exercé.",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
       "relu": true
     },
     "eco_smic": {
       "valeur": -1,
-      "resume": "Ne propose pas de hausse du SMIC : son projet augmente le salaire net en basculant « plus de 200 Md€ de cotisations » vers une CSG universelle, soit « +100 € au Smic ».",
-      "source": "https://lafrancehumaniste.fr/programme/economie.html",
-      "citation": "Plus de 200 Md€ de cotisations basculés vers une CSG universelle : +200 € nets par mois en moyenne, +100 € au Smic.",
-      "date_source": "2026",
+      "resume": "Met en garde contre les effets des hausses du SMIC, veut confier sa revalorisation annuelle aux partenaires sociaux dans une bande de fluctuation et augmenter le net en basculant des cotisations vers la CSG.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+      "citation": "Les augmentations mécaniques ou volontaires du SMIC, aussi souhaitables qu’elles puissent être, font courir des risques d’effets indésirables.",
+      "date_source": "2026-11-20",
       "confiance": "programme",
       "relu": true
     },
@@ -109,13 +109,13 @@
       "relu": false
     },
     "sec_prisons": {
-      "valeur": null,
-      "resume": "Aucune position trouvée sur la construction de places de prison.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 0,
+      "resume": "Propose à la fois de systématiser les incarcérations courtes dans des centres à sécurité réduite et de développer la semi-liberté, le bracelet électronique et les travaux d'intérêt général.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "citation": "en systématisant les incarcérations courtes, dans le cadre de centres d’accueil pénitentiaires sous condition de sécurité réduite, en ouvrant des places en centres de semi-liberté et en développant le bracelet électronique comme complément à l’incarcération de courte durée",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": null,
@@ -208,12 +208,12 @@
       "relu": true
     },
     "eur_ukraine": {
-      "valeur": 0,
-      "resume": "Évoque le prêt européen à l'Ukraine, une adhésion accélérée ou une association renforcée et le renforcement militaire du flanc est, tout en privilégiant la diplomatie, un cessez-le-feu et une « coexistence pacifique » avec la Russie.",
-      "source": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
-      "citation": "Soyons réalistes : l’issue sera sans doute un cessez-le-feu amélioré, peut-être une paix armée ou un no man’s land du “ni paix, ni guerre”. Le renforcement militaire à l’est de l’Europe va s’accentuer et porter davantage sur les armements de pointe.",
-      "date_source": "2026-03-06",
-      "confiance": "declaration",
+      "valeur": -2,
+      "resume": "Propose de pérenniser le soutien financier et de défense à l'Ukraine dans le cadre d'un Conseil de sécurité européen, avec une adhésion graduelle à l'UE ; défend par ailleurs une initiative diplomatique européenne pour la paix.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+      "citation": "Prendre l’initiative, dans le cadre du Conseil de sécurité européen, d’une pérennisation de l’effort de soutien financier et de défense à l’Ukraine",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
       "relu": true
     },
     "eur_otan": {
@@ -226,13 +226,13 @@
       "relu": true
     },
     "eur_defense3": {
-      "valeur": null,
-      "resume": "Estime qu'« avant de chiffrer les crédits, une revue stratégique devra définir nos besoins » ; pas d'objectif en pourcentage du PIB.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -2,
+      "resume": "Vise 3,5 % du PIB pour la défense dans la loi de programmation militaire 2031-2036, à un rythme conditionné à la croissance et au rétablissement des comptes publics.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "citation": "Pérenniser l’effort de la Loi de Programmation Militaire en dépit du contexte budgétaire difficile et préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
+      "relu": true
     },
     "soc_medecins": {
       "valeur": -1,
@@ -334,21 +334,21 @@
       "relu": false
     },
     "ins_ric": {
-      "valeur": -1,
-      "resume": "Propose un « référendum d'initiative citoyenne, inscrit dans un processus législatif rigoureux », préparé par une convention citoyenne permanente.",
-      "source": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
-      "citation": "Nous avons besoin pour débloquer le pays d'un référendum d'initiative citoyenne, inscrit dans un processus législatif rigoureux, préparé par une convention citoyenne permanente.",
-      "date_source": "2026-03-27",
-      "confiance": "declaration",
+      "valeur": -2,
+      "resume": "Propose un « référendum citoyen » déclenché par une pétition d'électeurs, dans le champ de l'article 11 et hors révision de la Constitution, après un processus de débat d'au moins un an.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "citation": "Créer le dispositif du référendum citoyen en permettant sur pétition d’une proportion significative d’électeurs validés par le Conseil Constitutionnel la tenue d’un référendum sur le périmètre de l’article 11 de la Constitution, hors révision de la Constitution.",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
       "relu": true
     },
     "ins_6e": {
-      "valeur": -1,
-      "resume": "Défend la Ve République et les pouvoirs du président en temps de crise, tout en proposant de renforcer le Parlement (vote de confiance systématique, motion de défiance constructive).",
-      "source": "https://lafrancehumaniste.fr/articles/chemin-gaulliste.html",
-      "citation": "L’une de ces réformes devrait être le caractère systématique du vote de confiance de l’Assemblée, mais également l’encadrement de la censure du gouvernement par une motion de défiance constructive",
-      "date_source": "2026-05-24",
-      "confiance": "declaration",
+      "valeur": -2,
+      "resume": "Écarte le passage à une VIe République et veut conforter la Ve République, avec un président arbitre et des référendums réguliers.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+      "citation": "Je propose de faire avec ce que nous avons, pas d’inventer des ordonnances imaginaires, des VIe République qui ne peuvent pas advenir dans le cadre actuel de nos institutions, sans un coup de force",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
       "relu": true
     },
     "ins_parlementaires": {
@@ -361,13 +361,13 @@
       "relu": false
     },
     "ins_voteblanc": {
-      "valeur": null,
-      "resume": "Aucune position trouvée sur la reconnaissance du vote blanc.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -2,
+      "resume": "Propose la reconnaissance et la comptabilisation du vote blanc, qui obligerait à organiser une nouvelle élection à partir de 50 %, avec une obligation de vote sans sanction.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "citation": "Formuler le principe de l’obligation de vote, sans sanctions, assorti d’une reconnaissance et d’une comptabilisation du vote blanc qui à hauteur de 50 % oblige à organiser une nouvelle élection.",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
+      "relu": true
     },
     "eco_libre_echange": {
       "valeur": 1,
@@ -388,11 +388,11 @@
       "relu": true
     },
     "eco_nationalisation": {
-      "valeur": -1,
-      "resume": "Son projet économique prévoit le retour des autoroutes en régie publique à l'échéance des concessions ; il ne propose pas d'autres reprises d'entreprises sous contrôle public.",
-      "source": "https://lafrancehumaniste.fr/programme/economie.html",
-      "citation": "Retour des autoroutes en régie publique à l’échéance des concessions.",
-      "date_source": "2026",
+      "valeur": -2,
+      "resume": "Propose de nationaliser les autoroutes en les reprenant en régie directe à la fin des concessions, entre 2031 et 2036, et se dit prêt à socialiser les monopoles qui donnent lieu à une rente.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+      "citation": "Nationaliser les autoroutes. Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036",
+      "date_source": "2026-11-20",
       "confiance": "programme",
       "relu": true
     },
@@ -442,13 +442,13 @@
       "relu": false
     },
     "sec_police_municipale": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -1,
+      "resume": "Veut renforcer les polices municipales par des contrats avec l'État et leur donner de nouvelles compétences, notamment de police judiciaire, à la demande des maires ; il ne dit pas qu'il faut privilégier cela à la police nationale.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+      "citation": "de nouvelles compétences pour les polices municipales, notamment en matière de police judiciaire, lorsque les maires en expriment le besoin",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
+      "relu": true
     },
     "imm_travail": {
       "valeur": -1,
@@ -478,13 +478,13 @@
       "relu": false
     },
     "eur_service_militaire": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Propose de porter le service militaire volontaire de 1 600 à 5 000 places et de créer une réserve citoyenne de volontaires, sans se prononcer sur un service obligatoire.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "citation": "Le nombre de places en service militaire volontaire (SMV) sera augmenté de 1 600 à 5 000 places.",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
+      "relu": true
     },
     "eur_dissuasion": {
       "valeur": -1,
@@ -533,7 +533,7 @@
     },
     "edu_selection_universite": {
       "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "resume": "Aucune position tranchée : son programme range l'équilibre entre sélection des étudiants et accueil de tous les bacheliers parmi les questions à ouvrir dans une concertation.",
       "source": null,
       "citation": null,
       "date_source": null,
@@ -541,13 +541,13 @@
       "relu": false
     },
     "edu_remuneration": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Propose de revaloriser les métiers pédagogiques d'au moins 10 % et d'ouvrir une conférence sociale sur ces métiers, sans évoquer de part liée au mérite.",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+      "citation": "Revaloriser les métiers pédagogiques d’au moins 10 % et organiser une conférence sociale des métiers pédagogiques pour engager la transformation des cadres du métier",
+      "date_source": "2026-11-20",
+      "confiance": "programme",
+      "relu": true
     },
     "ins_cumul": {
       "valeur": null,

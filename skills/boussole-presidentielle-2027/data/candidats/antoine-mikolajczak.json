@@ -1,0 +1,571 @@
+{
+  "slug": "antoine-mikolajczak",
+  "format": 2,
+  "nom": "Antoine Mikolajczak",
+  "parti": "Équinoxe",
+  "statut": "désigné par son parti",
+  "programme": "partiel",
+  "programme_url": "https://parti-equinoxe.fr/programme-2027/",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Désigné par les adhérents d'Équinoxe au jugement majoritaire (https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/ ; la date du 27 juin 2026 vient de Wikipédia, L'Alsace écrit « en juin dernier »). Les premières mesures ont été présentées à l'université d'automne de Mulhouse des 3 et 4 octobre 2026. Toujours en campagne au 18 décembre 2026 (publication de sa réforme des retraites). Le parti disait avoir le soutien de 70 élus au 13 décembre. Programme partiel : douze mesures phares, un contre-budget pour 2027 (18 novembre) et une réforme des retraites (18 décembre) ; programme complet, cahiers thématiques et chiffrage sur cinq ans annoncés mais pas encore parus. Les positions « deduite » viennent des positions du parti ou de ses programmes de 2024-2025 et sont à remplacer dès la parution du programme complet.",
+  "positions": {
+    "eco_retraite": {
+      "valeur": 1,
+      "resume": "Propose un âge minimum de départ de 63 ans et un âge de référence de 64 ans, porté à 65 ans en 2050 puis 66 ans vers 2070, dans un système de comptes individuels par répartition.",
+      "source": "https://parti-equinoxe.fr/reforme-retraites/",
+      "citation": "Âge de référence : 64 ans, puis 65 ans en 2050 et 66 ans vers 2070.",
+      "date_source": "2026-12-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "eco_smic": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eco_depenses": {
+      "valeur": 0,
+      "resume": "Son contre-budget pour 2027 combine 46 milliards d'euros de baisses de dépenses, dont 25 sur les pensions élevées, et 59 milliards de recettes supplémentaires.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "Nous proposons de ramener ces recettes à 53%, ce qui représente 59 milliards de recettes supplémentaires.",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "eco_patrimoine": {
+      "valeur": -2,
+      "resume": "Rétablit un impôt sur la fortune sur le patrimoine non professionnel selon le barème d'avant 2018, avec une contribution de 0,3 % sur le patrimoine professionnel des très grandes fortunes.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018.",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "eco_35h": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_nucleaire": {
+      "valeur": -2,
+      "resume": "Finance le nucléaire, dont un prêt de deux milliards d'euros à EDF pour les réacteurs EPR2 et 0,3 milliard pour les petits réacteurs modulaires.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "En parallèle, nous prêtons deux milliards d’euros à EDF pour les EPR2 et apportons 0,3 milliard aux petits réacteurs modulaires et 0,5 milliard à l’éolien et au solaire.",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "ecol_renouvelables": {
+      "valeur": 1,
+      "resume": "Prévoit pour 2027 0,8 milliard d'euros de soutien et 0,5 milliard de prêts et d'apports à l'éolien et au solaire, aux côtés du nucléaire et sans objectif d'accélération chiffré.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "Nous investissons dans le nucléaire (0,6 milliard d’euros), nous finançons le réseau électrique (0,6) et nous soutenons le solaire et l’éolien (0,8).",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "ecol_normes": {
+      "valeur": -1,
+      "resume": "Position déduite de la ligne du parti : Équinoxe s'est opposé en juillet 2025 à la loi Duplomb et à la réautorisation d'un insecticide ; le programme de 2027 prévoit en parallèle une simplification des normes et un veto citoyen sur les lois contraires à la trajectoire écologique.",
+      "source": "https://parti-equinoxe.fr/loi-duplomb-une-nouvelle-loi-qui-ecrase-les-agriculteurs/",
+      "citation": "La France ne doit pas s’aligner sur le moins-disant, en ré-autorisant des insecticides, mais sur le mieux-disant, quitte à introduire des clauses miroirs pour protéger son agriculture durable.",
+      "date_source": "2025-07-11",
+      "confiance": "deduite",
+      "relu": true
+    },
+    "ecol_thermique2035": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_aerien": {
+      "valeur": -2,
+      "resume": "Applique une taxe sur les billets d'avion selon la classe et la distance, avec une exception pour l'outre-mer, et le taux normal de TVA aux billets.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "Nous appliquons le barème recommandé par la Convention citoyenne pour le climat : une taxe sur les billets d’avion selon la classe et la distance, avec une exception pour l’outre-mer.",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "sec_peines": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "sec_prisons": {
+      "valeur": 0,
+      "resume": "Position déduite du programme du parti pour une législative partielle de janvier 2025, qui prévoit d'investir dans des prisons actuelles et nouvelles ; en octobre 2026, le parti propose des peines d'intérêt général pour les casseurs.",
+      "source": "https://parti-equinoxe.fr/legislative-partielle-2025-isere/programme-cohesion/",
+      "citation": "Investir dans les prisons (actuelles et nouvelles) afin d’avoir une politique pénale plus efficace (des courtes peines fermes doivent pouvoir être prononcées si nécessaire)",
+      "date_source": "2024-12-15",
+      "confiance": "deduite",
+      "relu": true
+    },
+    "sec_cannabis": {
+      "valeur": 0,
+      "resume": "Position déduite du programme du parti pour une législative partielle de janvier 2025 : cibler les réseaux plutôt que les consommateurs de cannabis, sans proposer de légalisation.",
+      "source": "https://parti-equinoxe.fr/legislative-partielle-2025-isere/programme-cohesion/",
+      "citation": "Réorienter les effectifs de police qui traquent les consommateurs de cannabis vers des missions plus utiles pour la collectivité",
+      "date_source": "2024-12-15",
+      "confiance": "deduite",
+      "relu": true
+    },
+    "sec_mineurs": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "sec_videosurveillance": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_baisse": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_ame": {
+      "valeur": -1,
+      "resume": "Ne reprend pas dans son contre-budget les 0,2 milliard d'euros d'économies prévues par le Gouvernement sur l'aide médicale de l'État.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "0,4 milliard d’euros d’économies du PLF n’ont pas été repris dans notre contre-budget : 0,2 portant sur l’écologie et 0,2 sur l’aide médicale de l’État.",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "imm_regularisation": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_droitdusol": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_preference": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_integration": {
+      "valeur": -1,
+      "resume": "Position déduite de la ligne du parti (mars 2026) : davantage de coordination européenne en matière de défense et de sécurité, et un « conseil de sécurité européen » pour éviter les blocages par veto.",
+      "source": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+      "citation": "Équinoxe est en faveur d’une coordination européenne renforcée via la création d’un « conseil de sécurité européen » pour éviter les blocages",
+      "date_source": "2026-03-31",
+      "confiance": "deduite",
+      "relu": true
+    },
+    "eur_primaute": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_ukraine": {
+      "valeur": -2,
+      "resume": "Position déduite du programme du parti pour les législatives de 2024, qui prévoit une aide en matériel militaire ; le parti a réaffirmé en mars 2026 que la France doit « poursuivre [son] soutien à l'Ukraine ».",
+      "source": "https://parti-equinoxe.fr/programme-legislatives-2024-international/",
+      "citation": "Prolonger notre soutien à l’Ukraine via des aides humanitaires, économiques et de matériel militaire en assurant un contrôle démocratique régulier",
+      "date_source": "2024-06-24",
+      "confiance": "deduite",
+      "relu": true
+    },
+    "eur_otan": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_defense3": {
+      "valeur": null,
+      "resume": "Reprend dans son contre-budget la hausse des dépenses de défense prévue par la loi de programmation militaire (6,4 milliards d'euros), sans objectif en pourcentage du PIB.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_medecins": {
+      "valeur": -2,
+      "resume": "Conditionne l'installation des médecins libéraux aux besoins prioritaires de chaque territoire.",
+      "source": "https://parti-equinoxe.fr/programme-2027/un-soignant-pres-de-chez-vous/",
+      "citation": "Dans chaque territoire, les installations de médecins libéraux sont conditionnées aux besoins prioritaires, établis à partir de la consultation des parties prenantes (citoyens, professionnels, élus, etc.).",
+      "date_source": "2026-11-05",
+      "confiance": "programme",
+      "relu": true
+    },
+    "soc_findevie": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_rsa": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_100secu": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_chomage": {
+      "valeur": 1,
+      "resume": "Abaisse le plafond de l'allocation chômage de 8 000 à 5 600 euros par mois ; aucune baisse proposée pour les autres allocataires.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "Nous plafonnons le salaire de référence à environ 2,5 plafonds de la Sécurité sociale : l’allocation maximale passe de 8 000€ à 5 600€ par mois.",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "edu_prive": {
+      "valeur": 1,
+      "resume": "Réduit de 0,6 milliard d'euros les dotations aux établissements privés sous contrat qui ne respectent pas une obligation de mixité.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "Nous proposons des efforts supplémentaires en réduisant les dotations aux établissements privés sous contrat ne respectant pas la mixité obligatoire (0,6 Md).",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "edu_autorite": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "edu_signes": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "edu_etudiants": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "edu_apprentissage": {
+      "valeur": null,
+      "resume": "Soutient l'apprentissage dès les premiers niveaux de qualification (CAP, bac professionnel), sans se prononcer sur l'âge d'entrée.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_proportionnelle": {
+      "valeur": -1,
+      "resume": "Propose un scrutin mixte pour l'Assemblée nationale : une partie des sièges à la proportionnelle nationale, l'autre par circonscription.",
+      "source": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+      "citation": "Une partie des sièges est ainsi attribuée à la proportionnelle à l’échelle nationale, l’autre partie selon les résultats en circonscription (redécoupée en pays).",
+      "date_source": "2026-11-05",
+      "confiance": "programme",
+      "relu": true
+    },
+    "ins_ric": {
+      "valeur": -1,
+      "resume": "Cite le référendum d'initiative citoyenne parmi les dispositifs possibles de démocratie directe, avec les conventions citoyennes et un référendum d'initiative partagée renforcé.",
+      "source": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+      "citation": "Ils peuvent prendre différentes formes : référendums d’initiative citoyenne, conventions citoyennes délibératives ou renforcement du référendum d’initiative partagée, entre autres.",
+      "date_source": "2026-11-05",
+      "confiance": "programme",
+      "relu": true
+    },
+    "ins_6e": {
+      "valeur": null,
+      "resume": "Propose une refonte des institutions (scrutin mixte, Sénat tiré au sort, gouvernement issu de la confiance de l'Assemblée) sans dire s'il s'agit d'une VIe République.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_parlementaires": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_voteblanc": {
+      "valeur": -2,
+      "resume": "Attribue une part des sièges de l'Assemblée nationale, égale à la part des votes blancs, à des citoyens tirés au sort.",
+      "source": "https://parti-equinoxe.fr/programme-2027/operation-montesquieu-partage-du-pouvoir/",
+      "citation": "Le vote blanc est reconnu et pris en compte dans la composition de l’Assemblée nationale : une part des sièges, correspondant à la proportion de votes blancs, est attribuée à des citoyennes et citoyens tirés au sort.",
+      "date_source": "2026-11-05",
+      "confiance": "programme",
+      "relu": true
+    },
+    "eco_libre_echange": {
+      "valeur": 2,
+      "resume": "Suspend ou renégocie au cas par cas les traités de libre-échange pour y imposer des clauses sanitaires, sociales et environnementales, et instaure des prix minimum d'importation.",
+      "source": "https://parti-equinoxe.fr/programme-2027/reprendre-la-main-sur-notre-production/",
+      "citation": "Au cas par cas, les traités de libre-échange sont donc suspendus, ou renégociés pour assurer le respect de ces clauses.",
+      "date_source": "2026-11-05",
+      "confiance": "programme",
+      "relu": true
+    },
+    "eco_succession": {
+      "valeur": 2,
+      "resume": "Augmente de 9,5 milliards d'euros l'imposition des transmissions les plus élevées (pacte Dutreil, assurance-vie, plus-values latentes, démembrement).",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "Quatre réformes concernent les transmissions les plus élevées.",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "eco_nationalisation": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_zan": {
+      "valeur": null,
+      "resume": "Veut implanter les industries en priorité sur des friches pour limiter l'artificialisation, sans se prononcer sur l'objectif « zéro artificialisation nette ».",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_eau_agricole": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ecol_zfe": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "sec_controle_identite": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "sec_legitime_defense": {
+      "valeur": -1,
+      "resume": "Position déduite de la ligne du parti (novembre 2026) : opposition à la loi instaurant une présomption de légitime défense, au nom notamment de l'égalité devant la loi, et propositions alternatives de protection des agents.",
+      "source": "https://parti-equinoxe.fr/legitime-defense-une-loi-qui-manque-sa-cible/",
+      "citation": "Nous aurions voté contre la loi présentée au Sénat aujourd’hui.",
+      "date_source": "2026-11-20",
+      "confiance": "deduite",
+      "relu": true
+    },
+    "sec_police_municipale": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_travail": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "imm_asile_externalise": {
+      "valeur": 1,
+      "resume": "Position déduite du programme du parti pour les législatives de 2024 : prendre en charge les demandes d'asile en amont, dans les ambassades, les consulats ou aux frontières extérieures de l'UE.",
+      "source": "https://parti-equinoxe.fr/programme-legislatives-2024-immigration/",
+      "citation": "Défendre la prise en charge des demandeurs d’asile en amont, dans les ambassades, les réseaux consulaires ou aux frontières extérieures de l’UE",
+      "date_source": "2024-06-24",
+      "confiance": "deduite",
+      "relu": true
+    },
+    "imm_naturalisation": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_service_militaire": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_dissuasion": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "eur_elargissement": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_capitalisation": {
+      "valeur": 0,
+      "resume": "Reste dans un système par répartition mais crée un fonds de réserve collectif capitalisé, alimenté de 27 milliards d'euros par an, sans part individuelle de capitalisation.",
+      "source": "https://parti-equinoxe.fr/reforme-retraites/",
+      "citation": "Pour respecter ce plafond tout en versant les pensions dues, un fonds de réserve capitalisé, détenu collectivement, verse la différence.",
+      "date_source": "2026-12-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "soc_allocations_familiales": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "soc_loyers": {
+      "valeur": null,
+      "resume": "Aucune position publique trouvée lors de cette recherche.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "edu_selection_universite": {
+      "valeur": 1,
+      "resume": "Position déduite de la ligne du parti (octobre 2026) : garantir une place dans l'enseignement supérieur à tous les bacheliers, avec un baccalauréat plus exigeant et davantage d'orientation vers les voies professionnelles.",
+      "source": "https://parti-equinoxe.fr/nos-reponses-aux-revendications-lyceennes/",
+      "citation": "Garantir une place dans l’enseignement supérieur à tous les bacheliers.",
+      "date_source": "2026-10-20",
+      "confiance": "deduite",
+      "relu": true
+    },
+    "edu_remuneration": {
+      "valeur": 1,
+      "resume": "Augmente du même montant, 200 euros net par mois, tous les enseignants du premier degré, sans part liée au mérite ; le second degré n'est pas concerné en 2027.",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "citation": "Nous augmentons de 200€ net par mois (environ 250€ brut) les 366 000 enseignants du premier degré, public et privé sous contrat.",
+      "date_source": "2026-11-18",
+      "confiance": "programme",
+      "relu": true
+    },
+    "ins_cumul": {
+      "valeur": null,
+      "resume": "Limite à deux mandats l'exercice d'une même fonction, sans se prononcer sur le cumul député-maire.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
+      "relu": false
+    },
+    "ins_mandat_unique": {
+      "valeur": -2,
+      "resume": "Propose un mandat présidentiel unique de sept ans.",
+      "source": "https://parti-equinoxe.fr/programme-2027/des-elus-qui-rendent-des-comptes/",
+      "citation": "La présidence de la République fera l’objet d’un mandat unique de sept ans.",
+      "date_source": "2026-11-05",
+      "confiance": "programme",
+      "relu": true
+    }
+  }
+}

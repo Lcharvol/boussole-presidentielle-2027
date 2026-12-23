@@ -4,27 +4,27 @@
   "nom": "Raphaël Glucksmann",
   "parti": "Place publique / Parti socialiste",
   "statut": "désigné par son parti",
-  "programme": "non publié",
-  "programme_url": null,
-  "mis_a_jour": "2026-10-21",
-  "notes": "Candidature annoncée le 23 août 2026 ; vainqueur dès le 1er tour (66,17 %) de la primaire PS–Place publique des 10-11 octobre 2026 (LCP, 11/10/2026), candidat commun PS, Place publique et Gauche républicaine et socialiste. Aucun programme de candidat publié au 21 octobre 2026 (le plan « 100 jours de la révolution écologique » annoncé fin août n'est pas paru). Lors du dernier débat de la primaire (BFMTV, 4 octobre 2026), il a promis d'abroger la réforme des retraites de 2023 (« ce sera 62 ans »), de « renforcer » l'aide à l'Ukraine et de régulariser les travailleurs sans papiers. Les positions tirées d'« Acte I – notre vision pour la France », projet de Place publique de juin 2025 (https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i), antérieur à la candidature, sont marquées « deduite » ; celles réaffirmées en 2025-2026 citent la déclaration correspondante. Au 21 octobre 2026, aucun programme présidentiel ni plan des « 100 jours » n'est paru (seules sources : livre « Nous avons encore envie », mai 2026, et déclarations de campagne).",
+  "programme": "partiel",
+  "programme_url": "https://glucks2027.fr/revolution-ecologique/",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature annoncée le 23 août 2026 ; vainqueur dès le 1er tour (66,17 %) de la primaire PS–Place publique des 10-11 octobre 2026 (LCP, 11/10/2026), candidat commun PS, Place publique et Gauche républicaine et socialiste. Soutiens de Karim Bouamrane (3 décembre 2026) et de Bernard Cazeneuve (18 décembre 2026, https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de). Programme publié par livrets : seule la première partie de « Révolution écologique » (100 premiers jours, avec Yannick Jadot) est parue, le 9 novembre 2026 ; un second volet (biodiversité, eau, agriculture) est annoncé et le programme complet n'est pas publié au 22 décembre 2026. Les positions tirées d'« Acte I – notre vision pour la France », projet de Place publique de juin 2025 antérieur à la candidature, restent marquées « deduite ».",
   "positions": {
     "eco_retraite": {
-      "valeur": 0,
-      "resume": "Promet une « réforme juste et ambitieuse » fondée sur la pénibilité et l'espérance de vie en bonne santé (« ceux qui ont une espérance de vie en bonne santé plus longue doivent en revanche partir plus tard »), écarte un retour général à 60 ans et ne propose pas de ramener l'âge légal à 62 ans.",
-      "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
-      "citation": "“L’équité exige que ceux qui ont les carrières les plus hachées et les métiers les plus difficiles puissent partir à la retraite plus tôt. (…) Ceux qui ont une espérance de vie en bonne santé plus longue doivent en revanche partir plus tard”, écrit-il, sans entrer dans les détails.",
-      "date_source": "2026-08-24",
+      "valeur": -2,
+      "resume": "Au dernier débat de la primaire (4 octobre 2026), a promis d'abroger la réforme de 2023 et de revenir à 62 ans, en écartant un retour à 60 ans ; il défend aussi des départs différenciés selon la pénibilité.",
+      "source": "https://lcp.fr/actualites/glucksmann-face-a-royal-divisions-sur-lfi-lycees-ce-qu-il-faut-retenir-du-dernier-debat",
+      "citation": "\"Nous abrogerons la réforme injuste de 2023. (...) On ne pourra pas faire 60 ans, ce sera 62 ans\", a également déclaré Raphaël Glucksmann.",
+      "date_source": "2026-10-04",
       "confiance": "declaration",
       "relu": true
     },
     "eco_smic": {
-      "valeur": 1,
-      "resume": "Position déduite d'« Acte I », projet de Place publique (juin 2025), qui propose un SMIC à 1 600 euros net en deux ans ; candidat, il met en avant la hausse du salaire net par la baisse des cotisations, financée par la taxation des gros héritages, sans reprendre ce chiffre.",
-      "source": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-      "citation": "Augmenter le SMIC à 1600 euros net dans les deux ans qui suivent notre accession au pouvoir.",
-      "date_source": "2025-06",
-      "confiance": "deduite",
+      "valeur": 2,
+      "resume": "Promet de porter le SMIC à 1 700 euros net par mois, en complément d'une baisse de la CSG sur les salaires.",
+      "source": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+      "citation": "Raphaël Glucksmann promet lui aussi une revalorisation du SMIC à 1 700 euros net par mois",
+      "date_source": "2026-10-30",
+      "confiance": "declaration",
       "relu": true
     },
     "eco_depenses": {
@@ -38,11 +38,11 @@
     },
     "eco_patrimoine": {
       "valeur": -2,
-      "resume": "A qualifié la taxe Zucman (impôt de 2 % sur les patrimoines de plus de 100 millions d'euros) de « base de tout accord » de non-censure entre la gauche et le gouvernement Lecornu.",
-      "source": "https://www.brut.media/fr/articles/taxe-zucman-cest-non-pour-larcher-la-base-de-tout-accord-pour-glucksmann",
-      "citation": "Pour l'eurodéputé Raphaël Glucksmann (Place publique), c'est même \"la base de tout accord\" de non censure entre la gauche et le nouveau gouvernement de Sébastien Lecornu.",
-      "date_source": "2025-11-17",
-      "confiance": "declaration",
+      "resume": "Le livret « Révolution écologique » de la campagne (novembre 2026) prévoit une contribution exceptionnelle, levée une seule année, sur les plus hauts patrimoines (50 milliards d'euros attendus), fixée à 5 % au-delà de 100 millions d'euros selon Public Sénat ; la taxe Zucman, qu'il soutenait en 2025, n'y figure pas.",
+      "source": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+      "citation": "C’est le sens de notre contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines, dont le produit sera affecté à un fonds dédié exclusivement au financement de mesures d’investissement dans la transition climatique.",
+      "date_source": "2026-11-09",
+      "confiance": "programme",
       "relu": true
     },
     "eco_35h": {
@@ -56,20 +56,20 @@
     },
     "ecol_nucleaire": {
       "valeur": -1,
-      "resume": "Lors de son premier déplacement de candidat, estime selon LCP « qu'il faut développer de nouveaux EPR », tout en indiquant que la question des nouveaux réacteurs « reste à discuter » avec Yannick Jadot.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-s-il-gagne-raphael-glucksmann-engagera-les-100-jours-de-la",
-      "citation": "Il y a un point \"qui reste à discuter\" : \"la question des nouveaux réacteurs nucléaires\". Raphaël Glucksmann estime qu'il faut développer de nouveaux EPR, contrairement à Yannick Jadot.",
-      "date_source": "2026-08-25",
+      "resume": "En présentant son plan écologique, s'est prononcé pour un programme de nouveaux réacteurs ; le livret publié le même jour ne mentionne que la prolongation des réacteurs existants et la « pérennisation » du nucléaire.",
+      "source": "https://www.dakaractu.com/Presidentielle-en-France-Raphael-Glucksmann-presente-son-projet-de-revolution-ecologique_a278006.amp.html",
+      "citation": "« On doit pérenniser le nucléaire. Il faut un programme de nouveaux réacteurs », affirme-t-il.",
+      "date_source": "2026-11-09",
       "confiance": "declaration",
       "relu": true
     },
     "ecol_renouvelables": {
       "valeur": 2,
-      "resume": "Juge que « la France est en retard sur le développement des renouvelables », promet « les 100 jours de la révolution écologique » et veut relocaliser la production de panneaux solaires.",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-s-il-gagne-raphael-glucksmann-engagera-les-100-jours-de-la",
-      "citation": "\"On est d'accord sur le fait que la France est en retard sur le développement des renouvelables. Et on est d'accord que l'objectif, c'est la décarbonation de l'économie\", a-t-il ajouté.",
-      "date_source": "2026-08-25",
-      "confiance": "declaration",
+      "resume": "Le livret « Révolution écologique » de la campagne (novembre 2026) prévoit un « déploiement massif » des énergies renouvelables et au moins un doublement des capacités installées d'ici 2035.",
+      "source": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+      "citation": "au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable.",
+      "date_source": "2026-11-09",
+      "confiance": "programme",
       "relu": true
     },
     "ecol_normes": {
@@ -82,21 +82,21 @@
       "relu": true
     },
     "ecol_thermique2035": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -1,
+      "resume": "Eurodéputé, a voté pour (vote nominal du 15 décembre 2026, d'après howtheyvote.eu/votes/201984) la position du Parlement européen assouplissant l'objectif de 2035 pour les voitures neuves (95 % de réduction de CO2 au lieu de 100 %) ; vote sur un texte entier, d'où -1.",
+      "source": "https://paperjam.lu/article/le-parlement-europeen-ouvre-la-voie-au-thermique-apres-2035",
+      "citation": "par 363 voix contre 189, avec 102 abstentions, une position qui ramènerait de 100% à 95% l’objectif de réduction des émissions de CO2 des voitures neuves à partir de 2035",
+      "date_source": "2026-12-15",
+      "confiance": "declaration",
+      "relu": true
     },
     "ecol_aerien": {
       "valeur": -2,
-      "resume": "Position déduite des « 42 chantiers » d'« Acte I », projet de Place publique (juin 2025) : suppression des exonérations de TVA et de taxe sur le kérosène et taxation des « plus gros pollueurs individuels (jets privés, yachts, SUV…) ».",
-      "source": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-      "citation": "Mettre fin aux privilèges actuels des transports polluants : suppression des exonérations de TVA et de taxe sur le kérosène, étendre l’interdiction des vols intérieurs avec alternative ferroviaire viable, taxation des plus gros pollueurs individuels (jets privés, yachts, SUV…)",
-      "date_source": "2025-06",
-      "confiance": "deduite",
+      "resume": "Le livret « Révolution écologique » de la campagne (novembre 2026) prévoit la fin des exonérations fiscales sur le carburant des vols intérieurs, une hausse de la taxe sur les billets d'avion et un ciblage des jets privés.",
+      "source": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+      "citation": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion.",
+      "date_source": "2026-11-09",
+      "confiance": "programme",
       "relu": true
     },
     "sec_peines": {
@@ -136,13 +136,13 @@
       "relu": false
     },
     "sec_videosurveillance": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Eurodéputé, a signé en décembre 2023 une lettre de 45 élus demandant l'interdiction de la surveillance biométrique dans l'espace public ; il ne s'est pas prononcé sur l'ensemble des analyses automatiques d'images.",
+      "source": "https://next.ink/118951/45-eurodeputes-france-interdire-reconnaissance-faciale-espace-public/",
+      "citation": "dans sa demande d’interdiction stricte et complète de l’utilisation des technologies de surveillance biométrique dans les espaces publics accessibles",
+      "date_source": "2023-12-05",
+      "confiance": "declaration",
+      "relu": true
     },
     "imm_baisse": {
       "valeur": 0,
@@ -181,13 +181,13 @@
       "relu": false
     },
     "imm_preference": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -1,
+      "resume": "Au débat de LCI du 16 novembre 2026, s'est opposé à la priorité aux Français dans l'accès au logement social proposée par Marine Le Pen.",
+      "source": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci",
+      "citation": "\"Vous proposez le tri dans le logement social !\", a répliqué Raphaël Glucksmann",
+      "date_source": "2026-11-16",
+      "confiance": "declaration",
+      "relu": true
     },
     "eur_integration": {
       "valeur": -2,
@@ -244,13 +244,13 @@
       "relu": false
     },
     "soc_findevie": {
-      "valeur": null,
-      "resume": "Aucune déclaration trouvée sur l'aide à mourir ; eurodéputé, il n'a pas voté la loi française, et « Acte I » n'aborde pas le sujet.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 2,
+      "resume": "En mars 2024, a soutenu le projet de loi sur l'aide à mourir, « un progrès supplémentaire de la liberté » ; pas de déclaration trouvée depuis l'adoption de la loi en 2026.",
+      "source": "https://toutelatele.ouest-france.fr/quotidien-raphael-glucksmann-emeut-yann-barthes-en-evoquant-la-triste-fin-de-vie-de-ses-parents-163554",
+      "citation": "je crois que c’est un moment important, un progrès supplémentaire de la liberté quand on peut laisser le choix aux gens de finir",
+      "date_source": "2024-03-11",
+      "confiance": "declaration",
+      "relu": true
     },
     "soc_rsa": {
       "valeur": null,
@@ -280,13 +280,13 @@
       "relu": true
     },
     "edu_prive": {
-      "valeur": null,
-      "resume": "Aucune position publique vérifiable trouvée (vérification du 20/10/2026 : vidéo du débat sans transcription consultable, aucune source écrite sur le financement du privé).",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Propose de conditionner les aides publiques aux écoles privées au respect de la mixité sociale.",
+      "source": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "citation": "Il milite également pour imposer une condition de mixité sociale dans les écoles privées afin d'éviter \"un système à deux vitesses\". Il propose ainsi de conditionner les aides publiques aux écoles privées à ce critère.",
+      "date_source": "2026-11-12",
+      "confiance": "declaration",
+      "relu": true
     },
     "edu_autorite": {
       "valeur": null,
@@ -334,12 +334,12 @@
       "relu": true
     },
     "ins_ric": {
-      "valeur": -1,
-      "resume": "Position déduite d'« Acte I », projet de Place publique (juin 2025) : propose un « droit d'initiative citoyenne » permettant de déclencher des référendums locaux et nationaux, sans employer le terme RIC.",
-      "source": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-      "citation": "Instaurer un droit d’initiative citoyenne, permettant de déclencher des séquences démocratiques avec des référendums à l’échelle locale et nationale, généraliser des conventions citoyennes.",
-      "date_source": "2025-06",
-      "confiance": "deduite",
+      "valeur": -2,
+      "resume": "Lors de son meeting du 6 décembre 2026, a dit vouloir généraliser le « référendum d'initiative citoyenne et délibératif ».",
+      "source": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+      "citation": "Des citoyens à qui il veut \"redonner le pouvoir\", en généralisant le \"référendum d'initiative citoyenne et délibératif\".",
+      "date_source": "2026-12-06",
+      "confiance": "declaration",
       "relu": true
     },
     "ins_6e": {
@@ -370,12 +370,12 @@
       "relu": false
     },
     "eco_libre_echange": {
-      "valeur": 1,
-      "resume": "Le projet de Place publique de juin 2025 (antérieur à la candidature) prévoit un « protectionnisme ciblé », des clauses de protection et l'opposition aux traités comme le Mercosur.",
-      "source": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-      "citation": "s’opposer aux traités comme le Mercosur qui placent nos éleveurs dans une situation injuste et intenable.",
-      "date_source": "2025-06",
-      "confiance": "deduite",
+      "valeur": 2,
+      "resume": "Le livret « Révolution écologique » de la campagne (novembre 2026) prévoit de renforcer l'ajustement carbone aux frontières, d'imposer des mesures miroirs dans les accords commerciaux et de sortir des « logiques de libre-échange ».",
+      "source": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+      "citation": "en renforçant notamment le mécanisme d’ajustement carbone aux frontières (MACF) et le devoir de vigilance, en imposant des mesures miroirs dans les accords commerciaux et en sortant des logiques de libre-échange.",
+      "date_source": "2026-11-09",
+      "confiance": "programme",
       "relu": true
     },
     "eco_succession": {
@@ -433,13 +433,13 @@
       "relu": true
     },
     "sec_legitime_defense": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -2,
+      "resume": "Position déduite d'un communiqué de Place publique, le parti qu'il copréside (juillet 2026), appelant les députés à rejeter la présomption de légitime défense pour les forces de l'ordre.",
+      "source": "https://place-publique.eu/posts/4zKz1ZPU9oSzKXxjYsCo9q/loi-sur-la-presomption-de-legitime-defense-un-texte-qui-fragilise-la-confiance-entre-citoyens-police-et-justice",
+      "citation": "Place Publique appelle les députés à rejeter ce texte dangereux, qui fragilise la confiance entre citoyens, police et justice.",
+      "date_source": "2026-07-07",
+      "confiance": "deduite",
+      "relu": true
     },
     "sec_police_municipale": {
       "valeur": 1,
@@ -488,11 +488,11 @@
     },
     "eur_dissuasion": {
       "valeur": -2,
-      "resume": "Le projet de Place publique de juin 2025 (antérieur à la candidature) propose d'étendre la dissuasion nucléaire française aux autres pays de l'UE, la France gardant la décision d'emploi.",
-      "source": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-      "citation": "Proposer à nos partenaires de l’UE d’étendre la dissuasion nucléaire française aux autres pays de l’Union européenne, en conservant la souveraineté française sur la décision d’emploi",
-      "date_source": "2025-06",
-      "confiance": "deduite",
+      "resume": "Prévoit d'étendre le parapluie nucléaire français aux partenaires européens, la décision d'emploi restant exclusivement française.",
+      "source": "https://www.sauvonsleurope.eu/raphael-glucksmann-je-ne-ferai-pas-campagne-en-mexcusant-detre-europeen/",
+      "citation": "Nous opérationnaliserons la dissuasion avancée : l’extension du parapluie nucléaire français.",
+      "date_source": "2026-12-08",
+      "confiance": "declaration",
       "relu": true
     },
     "eur_elargissement": {
@@ -505,13 +505,13 @@
       "relu": true
     },
     "soc_capitalisation": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 2,
+      "resume": "A exclu toute capitalisation lors d'un débat de la primaire et dit sa « fierté du système de retraite par répartition » (LCI, 16 novembre 2026).",
+      "source": "https://www.ladepeche.fr/2026/11/13/presidentielle-2027-retraites-quels-candidats-veulent-une-dose-de-capitalisation-pour-vos-pensions-et-qui-sy-oppose-13649368.php",
+      "citation": "Raphaël Glucksmann (Place publique) a fermé la porte à l’idée d’un fonds public de capitalisation. \"Il n’y aura pas de capitalisation\", a-t-il tranché.",
+      "date_source": "2026-11-13",
+      "confiance": "declaration",
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,
@@ -533,20 +533,20 @@
     },
     "edu_selection_universite": {
       "valeur": 1,
-      "resume": "Le projet de Place publique de juin 2025 (antérieur à la candidature) veut une université « accessible » dont l'entrée ne soit pas une « course d'obstacles » et prévoit de repenser Parcoursup, sans proposer de supprimer la sélection.",
-      "source": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-      "citation": "Nous comptons faire de l’université un lieu d’émancipation sans que cela ressemble à une course d’obstacles pour y entrer.",
-      "date_source": "2025-06",
-      "confiance": "deduite",
+      "resume": "Propose d'abroger Parcoursup et de le remplacer par un système « plus égalitaire », défini par des états généraux de l'orientation, sans se prononcer sur la fin de toute sélection.",
+      "source": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "citation": "il propose d'abroger la plateforme Parcoursup et de la remplacer \"par quelque chose de beaucoup plus égalitaire et moins angoissant\".",
+      "date_source": "2026-11-12",
+      "confiance": "declaration",
       "relu": true
     },
     "edu_remuneration": {
       "valeur": 1,
-      "resume": "Le projet de Place publique de juin 2025 (antérieur à la candidature) prévoit une revalorisation du salaire de tous les enseignants sur cinq ans, sans évoquer de part liée au mérite.",
-      "source": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-      "citation": "Revaloriser le salaire de tous les enseignants de manière continue et planifiée sur 5 ans.",
-      "date_source": "2025-06",
-      "confiance": "deduite",
+      "resume": "Propose d'augmenter tous les enseignants d'au moins 10 %, et jusqu'à 25 % en milieu de carrière, sans évoquer de part liée au mérite.",
+      "source": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-2027-je-ne-veux-pas-d-une-societe-ou-les-grands-medias-sont-controles-par-quelques-oligarques-assure-raphael-glucksmann_8279636.html",
+      "citation": "Il propose une augmentation des salaires des enseignants allant jusqu'à 25% en milieu de carrière et de 10% minimum pour l'ensemble des enseignants",
+      "date_source": "2026-11-12",
+      "confiance": "declaration",
       "relu": true
     },
     "ins_cumul": {

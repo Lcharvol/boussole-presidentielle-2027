@@ -3,11 +3,11 @@
   "format": 2,
   "nom": "François Ruffin",
   "parti": "Debout !",
-  "statut": "déclaré",
+  "statut": "retiré",
   "programme": "partiel",
   "programme_url": "https://nouspresident.fr/notre-programme/",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Député de la Somme (groupe Écologiste et Social), président de Debout !. Candidat déclaré ; il devait concourir à la primaire de la « gauche unitaire » du 11 octobre 2026, de facto abandonnée depuis juillet 2026 après le retrait du PS ; il avait annoncé le 12 mai 2026 qu'il irait seul en l'absence de primaire (https://lcp.fr/actualites/presidentielle-2027-s-il-n-y-a-pas-de-primaire-moi-j-y-vais-annonce-francois-ruffin). Sa campagne « Nous Président ! » se poursuit au 21 octobre 2026 (plan de redressement publié ce jour). Programme publié sous forme de 7 « cahiers de campagne » thématiques et de 3 « plans d'action » (data centers, urgence climat, redressement des finances publiques) sur nouspresident.fr ; plusieurs thèmes (sécurité, école, institutions, défense) ne sont pas encore couverts. Plusieurs positions s'appuient sur ses votes de député ou sur le manifeste de Debout !.",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature retirée le 21 novembre 2026, faute de primaire de toute la gauche ; ne soutient aucun des candidats de gauche encore en lice à cette date (https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de). Député de la Somme, président de Debout !. Positions conservées pour l'historique, tirées des « cahiers de campagne » publiés sur nouspresident.fr, de ses votes de député et du manifeste de Debout !.",
   "positions": {
     "eco_retraite": {
       "valeur": -2,

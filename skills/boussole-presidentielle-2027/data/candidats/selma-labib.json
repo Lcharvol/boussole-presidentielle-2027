@@ -6,8 +6,8 @@
   "statut": "désigné par son parti",
   "programme": "non publié",
   "programme_url": "https://npa-revolutionnaires.org/campagnes-presidentielles",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Conductrice de bus, tête de liste NPA-R aux européennes de 2024 ; désignée par le comité politique national du NPA-Révolutionnaires (6-7 juin 2026), candidature annoncée le 17 juin 2026 avec Gaël Quirante comme porte-parole. Candidature conditionnée à l'obtention des 500 parrainages, toujours en cours de collecte (AFP/France 24, 9 octobre 2026) ; campagne active au 21 octobre 2026 (BFM TV le 17 octobre, meetings prévus en novembre). Pas de programme détaillé publié : positions tirées de ses discours (Fête de l'Humanité 2026, meetings de 2024) et, à défaut, de textes du NPA-R (résolutions, professions de foi, articles du site), signalés comme déduits.",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Conductrice de bus, tête de liste NPA-R aux européennes de 2024 ; désignée par le comité politique national du NPA-Révolutionnaires (6-7 juin 2026), candidature annoncée le 17 juin 2026 avec Gaël Quirante comme porte-parole ; campagne lancée au meeting du 28 novembre 2026 à Paris (https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r). Candidature conditionnée à l'obtention des 500 parrainages, dont la collecte est toujours en cours. Pas de programme détaillé publié au 22 décembre 2026 : positions tirées de ses discours (Fête de l'Humanité 2026, meetings de 2024 et du 28 novembre 2026), de sa réponse au rapporteur général de la commission des Finances (octobre 2026) et, à défaut, de textes du NPA-R (résolutions, professions de foi, articles du site), signalés comme déduits.",
   "positions": {
     "eco_retraite": {
       "valeur": -2,
@@ -28,11 +28,11 @@
       "relu": true
     },
     "eco_depenses": {
-      "valeur": 1,
-      "resume": "S'oppose aux budgets d'austérité et aux coupes budgétaires, et veut réorienter l'argent des aides aux entreprises et des dépenses militaires.",
-      "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-      "citation": "De la gauche de Hollande à l’extrême droite, les candidats n’ont comme promesses que du sang et des larmes, l’austérité à tous les étages, la retraite à 67 ans et j’en passe.",
-      "date_source": "2026-09-12",
+      "valeur": 2,
+      "resume": "Dans sa réponse au rapporteur général de la commission des Finances (octobre 2026), refuse les coupes budgétaires et propose l'annulation de la dette, la suppression des niches fiscales et sociales des entreprises et des grandes fortunes, et un impôt fortement progressif sur les revenus et les bénéfices des grandes entreprises, en remplacement de la TVA.",
+      "source": "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances",
+      "citation": "suppression des allègements de cotisations sociales et autres niches fiscales et sociales pour les entreprises et les grandes fortunes […] remplacées par un impôt fortement progressif sur les revenus et les bénéfices des grandes entreprises",
+      "date_source": "2026-10-26",
       "confiance": "declaration",
       "relu": true
     },
@@ -73,13 +73,13 @@
       "relu": true
     },
     "ecol_normes": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -1,
+      "resume": "Position déduite d'un article du NPA-Révolutionnaires (juillet 2025, pas une déclaration de la candidate), qui s'oppose à la loi Duplomb levant des contraintes environnementales pesant sur l'agriculture.",
+      "source": "https://npa-revolutionnaires.org/articles/loi-duplomb-succes-fulgurant-de-la-petition-qui-fustige-lagrobusiness",
+      "citation": "cette loi est en réalité un concentré de mesures écocidaires au service des géants de l’agro-industrie",
+      "date_source": "2025-07-23",
+      "confiance": "deduite",
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": null,
@@ -109,13 +109,13 @@
       "relu": false
     },
     "sec_prisons": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Position déduite d'un dossier du journal du NPA-Révolutionnaires (juin 2026, pas une déclaration de la candidate), qui critique la construction de prisons comme réponse à la surpopulation carcérale ; aucune proposition de peines alternatives relevée.",
+      "source": "https://npa-revolutionnaires.org/articles/letat-enferme-les-capitalistes-encaissent",
+      "citation": "Face à la surpopulation des prisons, les gouvernements avancent toujours la même solution : construire davantage d’établissements pénitentiaires, un véritable marché dont bénéficient de grandes entreprises privées.",
+      "date_source": "2026-06-09",
+      "confiance": "deduite",
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": 0,
@@ -370,13 +370,13 @@
       "relu": false
     },
     "eco_libre_echange": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 0,
+      "resume": "Position déduite d'un article du NPA-Révolutionnaires (janvier 2026, pas une déclaration de la candidate), qui critique l'accord UE-Mercosur et rejette à la fois le libre-échange et le protectionnisme.",
+      "source": "https://npa-revolutionnaires.org/les-agriculteurs-victimes-du-capitalisme",
+      "citation": "Nous ne sommes pas plus protectionnistes que nous ne sommes libre-échangistes.",
+      "date_source": "2026-01-05",
+      "confiance": "deduite",
+      "relu": true
     },
     "eco_succession": {
       "valeur": null,
@@ -388,13 +388,13 @@
       "relu": false
     },
     "eco_nationalisation": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": -2,
+      "resume": "Dans sa réponse au rapporteur général de la commission des Finances (octobre 2026), propose la socialisation des banques et des grandes entreprises « sans indemnité ni rachat » ; reprise au meeting du 28 novembre 2026 (« expropriation des grands groupes »).",
+      "source": "https://npa-revolutionnaires.org/articles/reponse-de-selma-labib-a-philippe-juvin-rapporteur-general-de-la-commission-des-finances",
+      "citation": "socialisation des grandes entreprises, sans indemnité ni rachat, pour reprendre en main la production",
+      "date_source": "2026-10-26",
+      "confiance": "declaration",
+      "relu": true
     },
     "ecol_zan": {
       "valeur": null,
@@ -406,13 +406,13 @@
       "relu": false
     },
     "ecol_eau_agricole": {
-      "valeur": null,
-      "resume": "Aucune position publique trouvée lors de cette recherche.",
-      "source": null,
-      "citation": null,
-      "date_source": null,
-      "confiance": null,
-      "relu": false
+      "valeur": 1,
+      "resume": "Position déduite d'un article du NPA-Révolutionnaires (juillet 2025, pas une déclaration de la candidate), qui range le soutien aux mégabassines parmi les « mesures écocidaires » de la loi Duplomb ; pas de proposition explicite sur les prélèvements agricoles.",
+      "source": "https://npa-revolutionnaires.org/articles/loi-duplomb-succes-fulgurant-de-la-petition-qui-fustige-lagrobusiness",
+      "citation": "cette loi est en réalité un concentré de mesures écocidaires au service des géants de l’agro-industrie : soutien aux mégabassines",
+      "date_source": "2025-07-23",
+      "confiance": "deduite",
+      "relu": true
     },
     "ecol_zfe": {
       "valeur": null,

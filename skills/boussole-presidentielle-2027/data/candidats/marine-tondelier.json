@@ -3,11 +3,11 @@
   "format": 2,
   "nom": "Marine Tondelier",
   "parti": "Les Écologistes",
-  "statut": "désigné par son parti",
+  "statut": "retiré",
   "programme": "disponible",
   "programme_url": "https://lesecologistes.fr/share/page/6ImK65GKUnvibm33WGkjkj/projet",
-  "mis_a_jour": "2026-10-21",
-  "notes": "Déclarée le 22 octobre 2025, désignée par les adhérents des Écologistes le 8 décembre 2025 (86 %) pour la primaire unitaire de la gauche, finalement abandonnée. Le conseil fédéral du 21 septembre 2026 la maintient candidate (motion adoptée à 69,44 %), mais les adhérents voteront du 10 au 13 décembre 2026 entre sa candidature et un ralliement à un autre candidat de gauche (Public Sénat, LCP). Toujours candidate au 21 octobre 2026. Positions tirées du programme des Écologistes « Pour une prospérité écologique » (juillet 2026, 557 mesures), qu'elle porte. Le programme ne chiffre pas l'effort de défense en part du PIB et ne se prononce pas sur le nombre de parlementaires : ces deux enjeux restent inconnus.",
+  "mis_a_jour": "2026-12-22",
+  "notes": "Candidature retirée le 13 décembre 2026 : les adhérents des Écologistes ont approuvé à 67 % (75 % de participation) l'accord de coalition avec La France insoumise ; elle soutient Jean-Luc Mélenchon (https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france). Elle avait été désignée par son parti le 8 décembre 2025. Positions conservées pour l'historique, tirées du programme des Écologistes « Pour une prospérité écologique » (juillet 2026).",
   "positions": {
     "eco_retraite": {
       "valeur": -2,
