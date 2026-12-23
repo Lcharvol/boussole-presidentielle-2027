@@ -16,7 +16,7 @@
       "citation": "Chacun choisit l’âge de son départ après un certain nombre de trimestres cotisés.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_smic": {
       "valeur": null,
@@ -34,7 +34,7 @@
       "citation": "Ne pas augmenter les impôts oblige donc à baisser les dépenses. La seule solution plausible à court terme est le rabot, celui que j’ai employé dans ma ville dès le lendemain des élections : un abattement égalitaire sur toutes les dépenses.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": 2,
@@ -43,7 +43,7 @@
       "citation": "Nous aurons donc le courage de dire ce que personne n’a osé : le taux des impôts n’augmentera pas, mais ne baissera pas non plus. Ni hausse ni baisse.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_35h": {
       "valeur": null,
@@ -61,7 +61,7 @@
       "citation": "C’est un effort colossal, qui mobilisera la Nation pendant 20 ans, près de 150 milliards d’investissement et un développement massif de notre production électrique, nucléaire et renouvelable.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_renouvelables": {
       "valeur": 1,
@@ -70,7 +70,7 @@
       "citation": "C’est un effort colossal, qui mobilisera la Nation pendant 20 ans, près de 150 milliards d’investissement et un développement massif de notre production électrique, nucléaire et renouvelable.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": 1,
@@ -79,7 +79,7 @@
       "citation": "La moitié de ces normes et des procédures sera supprimée en 2 ans.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": null,
@@ -115,16 +115,16 @@
       "citation": "Nous développerons la justice résolutive, les travaux d’intérêt général pour les petits délits, afin que les auteurs réparent les dégâts, et davantage d’amendes forfaitaires délictuelles pour frapper aussitôt au portefeuille.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": -1,
-      "resume": "Annonce une « guerre contre la drogue », avec un accompagnement des consommateurs pour faire baisser la demande ; le cannabis n'est pas cité.",
+      "resume": "Position déduite : annonce une « guerre contre la drogue », avec un accompagnement des consommateurs pour faire baisser la demande ; le cannabis n'est pas cité.",
       "source": "https://becht2027.fr/chapitre/partie-7/",
       "citation": "Nous mènerons une guerre contre la drogue, et nous la gagnerons.",
       "date_source": "2026-11",
-      "confiance": "programme",
-      "relu": false
+      "confiance": "deduite",
+      "relu": true
     },
     "sec_mineurs": {
       "valeur": 1,
@@ -133,7 +133,7 @@
       "citation": "Scrutin public n°1624 sur l'ensemble de la proposition de loi visant à renforcer l'autorité de la justice à l'égard des mineurs délinquants et de leurs parents (texte de la commission mixte paritaire).",
       "date_source": "2025-05-13",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_videosurveillance": {
       "valeur": null,
@@ -151,7 +151,7 @@
       "citation": "Pour attirer les talents dont la France a besoin et mettre fin à l’immigration subie, nous lancerons le plus grand plan de contrôle de l’immigration jamais entrepris, guidé par trois principes : humanité, fermeté, efficacité.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_ame": {
       "valeur": null,
@@ -164,12 +164,12 @@
     },
     "imm_regularisation": {
       "valeur": -2,
-      "resume": "Pose que toute personne en situation irrégulière doit être reconduite, sans peine pénale pour le séjour illégal, et supprime les titres de séjour hors des cinq catégories prévues.",
+      "resume": "Limite les titres de séjour à cinq catégories et supprime tous les autres, sauf situation humanitaire exceptionnelle décidée par le ministre ; toute personne en situation irrégulière doit être reconduite, sans peine pénale pour le séjour illégal.",
       "source": "https://becht2027.fr/chapitre/partie-7/",
-      "citation": "Il n’y aura pas de peine pénale pour le séjour illégal : une personne en situation irrégulière doit être reconduite, non remplir des prisons réservées à ceux qui menacent la société.",
+      "citation": "Tous les autres titres seront supprimés, y compris le titre étranger malade et les accords qui permettent un tourisme sanitaire que notre système de santé ne peut plus assumer, sauf situation humanitaire exceptionnelle décidée par le ministre.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_droitdusol": {
       "valeur": null,
@@ -187,7 +187,7 @@
       "citation": "Le principe est simple : toute personne résidant régulièrement en France a droit à une protection qui la couvre, de la naissance à la mort, contre tous les risques de la vie",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_integration": {
       "valeur": -2,
@@ -196,7 +196,7 @@
       "citation": "Elle exercerait les cinq compétences qui fondent la puissance moderne : la défense, l’innovation et un marché unifié de l’intelligence artificielle, l’énergie et ses réserves stratégiques, le financement de l’économie, la diplomatie des valeurs et des matières premières.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_primaute": {
       "valeur": null,
@@ -250,7 +250,7 @@
       "citation": "Scrutin public n°8280 sur l'ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive).",
       "date_source": "2026-07-15",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_rsa": {
       "valeur": -2,
@@ -259,7 +259,7 @@
       "citation": "Sans poste, le salaire de base est maintenu, mais la personne doit alors se former, ou, si l’emploi tarde malgré tout, consacrer vingt-cinq heures par semaine au service d’une collectivité ou d’une association.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_100secu": {
       "valeur": null,
@@ -277,7 +277,7 @@
       "citation": "Rompre ce contrat, ou le perdre pour faute grave, n’ouvre droit à aucune autre prestation, car le CDI universel remplace justement l’assurance chômage, le revenu de solidarité et les aides au logement.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_prive": {
       "valeur": null,
@@ -295,16 +295,16 @@
       "citation": "On y réapprendra aussi les savoir-être, le respect et la canalisation de la violence, car aucun savoir ne se transmet dans le chahut",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_signes": {
       "valeur": 1,
-      "resume": "Veut imposer que les tenues religieuses dans l'espace public soient « compatibles avec les valeurs et coutumes de la République » ; les parents accompagnateurs ne sont pas cités.",
+      "resume": "Position déduite : veut imposer que les tenues religieuses dans l'espace public soient « compatibles avec les valeurs et coutumes de la République » ; les parents accompagnateurs ne sont pas cités.",
       "source": "https://becht2027.fr/chapitre/partie-7/",
       "citation": "Nous imposerons que les tenues portées au nom de la religion dans l’espace public soient compatibles avec les valeurs et coutumes de la République.",
       "date_source": "2026-11",
-      "confiance": "programme",
-      "relu": false
+      "confiance": "deduite",
+      "relu": true
     },
     "edu_etudiants": {
       "valeur": null,
@@ -340,7 +340,7 @@
       "citation": "Mais la plus grande réforme sera l’instauration d’un référendum d’initiative citoyenne.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_6e": {
       "valeur": null,
@@ -367,7 +367,7 @@
       "citation": "Pour les autres scrutins, le vote blanc sera enfin reconnu : lorsqu’il atteint la moitié des votants, l’élection sera annulée et rejouée dans les trois mois",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_libre_echange": {
       "valeur": 1,
@@ -376,7 +376,7 @@
       "citation": "La première chose à faire est de protéger nos marchés de la concurrence déloyale. Chaque loi devra comporter des mesures miroirs : tout produit qui entre sur notre territoire doit respecter les normes que nous imposons à nos propres producteurs.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": -1,
@@ -385,7 +385,7 @@
       "citation": "Permettre à chacun de se constituer un petit patrimoine et de le transmettre à ses enfants sans être écrasé par les droits de succession.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_nationalisation": {
       "valeur": null,
@@ -397,13 +397,13 @@
       "relu": false
     },
     "ecol_zan": {
-      "valeur": 2,
+      "valeur": 1,
       "resume": "Prévoit des dérogations au « zéro artificialisation nette » pour installer de nouvelles activités, tout en disant protéger la terre agricole.",
       "source": "https://becht2027.fr/chapitre/partie-4/",
       "citation": "Et là où il faudra installer de nouvelles activités, nous saurons déroger à la règle du zéro artificialisation nette, qui ne doit pas devenir le prétexte à tout interdire",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_eau_agricole": {
       "valeur": null,
@@ -439,16 +439,16 @@
       "citation": "la loi protégera les policiers en légitime défense et les enseignants face aux élèves violents, pour qu’ils ne soient pas condamnés plus durement que leurs agresseurs",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_police_municipale": {
-      "valeur": -2,
-      "resume": "Veut des polices municipales « aux pouvoirs renforcés » et une dotation pour recruter 10 000 policiers municipaux ou intercommunaux.",
+      "valeur": -1,
+      "resume": "Veut des polices municipales « aux pouvoirs renforcés » et une dotation pour recruter 10 000 policiers municipaux ou intercommunaux ; il renforce aussi la police nationale, sans dire qu'il faut privilégier l'une ou l'autre.",
       "source": "https://becht2027.fr/chapitre/partie-7/",
       "citation": "la coordination avec des polices municipales aux pouvoirs renforcés fera renaître, au niveau local, le retour de l’autorité",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_travail": {
       "valeur": -1,
@@ -457,7 +457,7 @@
       "citation": "Enfin, une agence recherchera les talents dont la France a besoin, accueillis après vérification de la langue et des valeurs, avec accès à la nationalité au bout de 5 ans sans condamnation.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_asile_externalise": {
       "valeur": 1,
@@ -466,7 +466,7 @@
       "citation": "Toute demande devra d’abord être déposée dans un centre à l’étranger, recours compris",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_naturalisation": {
       "valeur": -1,
@@ -475,7 +475,7 @@
       "citation": "Les travailleurs, selon les besoins du marché, relèveront de cinq variantes, du stagiaire à l’investisseur, l’intégration durable pouvant ouvrir la nationalité au bout de 10 ans.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_service_militaire": {
       "valeur": 0,
@@ -484,7 +484,7 @@
       "citation": "chaque Français consacrera, au cours de sa vie active, 10 mois à la protection de la Nation, d’un bloc au sein des armées ou par séquences aux côtés de la gendarmerie, de la police, des pompiers ou de la sécurité civile",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_dissuasion": {
       "valeur": -2,
@@ -493,7 +493,7 @@
       "citation": "si ses intérêts vitaux sont menacés, la France assure la sécurité par l’arme nucléaire selon le principe des deux clés, la décision exigeant l’accord conjoint du Président français et du Président de la Confédération",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_elargissement": {
       "valeur": null,
@@ -511,7 +511,7 @@
       "citation": "Chacun pourra compléter sa pension par une épargne de capitalisation, que parents et grands-parents pourront abonder en franchise d’impôt.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,
@@ -538,7 +538,7 @@
       "citation": "Parcoursup sera supprimé et remplacé par une épreuve complémentaire au baccalauréat, propre à chaque spécialité, conditionnant l’entrée à l’université, en grande école, en IUT ou en BTS",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 1,
@@ -547,7 +547,7 @@
       "citation": "Pour revaloriser la profession, leurs salaires retrouveront l’écart au salaire minimum d’il y a 30 ans, 1,8 SMIC pour un professeur des écoles et 2,3 pour un agrégé en début de carrière",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_cumul": {
       "valeur": null,

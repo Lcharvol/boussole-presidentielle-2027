@@ -191,7 +191,7 @@
     },
     "eur_integration": {
       "valeur": 1,
-      "resume": "Le programme propose un référendum sur la sortie de l'Union européenne et de l'euro, et la création d'une « Union des peuples européens » ; valeur −1 : le programme soumet ces sorties à référendum (« et/ou ») et propose une autre union européenne, sans rejeter toute intégration.",
+      "resume": "Le programme propose un référendum sur la sortie de l'Union européenne et de l'euro, et la création d'une « Union des peuples européens » ; valeur +1 : le programme soumet ces sorties à référendum (« et/ou ») et propose une autre union européenne, sans rejeter toute intégration.",
       "source": "https://ruches.org/le-projet",
       "citation": "Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen. ◆ Sortie de l’OTAN (commandement intégré ou du Traité). ◆ Création d’une Union des peuples européens.",
       "date_source": "2026-07",
