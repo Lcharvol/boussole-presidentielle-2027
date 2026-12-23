@@ -70,7 +70,7 @@
       "citation": "Elle affaiblit le développement des énergies renouvelables. […] On peut débattre des mécanismes de soutien aux énergies renouvelables et de leurs évolutions, mais pas les remettre en cause de façon unilatérale.",
       "date_source": "2026-12-21",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": -2,
@@ -79,7 +79,7 @@
       "citation": "Les autorisations des pesticides cancérigènes, mutagènes, reprotoxiques et perturbateurs endocriniens seront retirées immédiatement.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": 2,

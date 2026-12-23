@@ -34,7 +34,7 @@
       "citation": "Le champion olympique estime que l'on doit \"savoir dépenser moins et réinjecter mieux\".",
       "date_source": "2026-11-10",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": null,
@@ -52,7 +52,7 @@
       "citation": "Le médaillé olympique propose de \"sortir du carcan figé des 35 heures, mais sans le remettre en question\".",
       "date_source": "2026-11-10",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_nucleaire": {
       "valeur": null,
@@ -115,7 +115,7 @@
       "citation": "le judoka a appelé « l’État à prendre ses responsabilités » en construisant « plus de prisons pour que les peines soient réellement faites »",
       "date_source": "2026-11-27",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": null,
@@ -511,7 +511,7 @@
       "citation": "Le judoka promet de garder le \"système solidaire par répartition\", même s'il n'écarte pas la possibilité de recourir à \"une part de capitalisation\"",
       "date_source": "2026-11-10",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,

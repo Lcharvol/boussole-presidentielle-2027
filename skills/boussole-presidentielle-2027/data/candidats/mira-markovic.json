@@ -70,7 +70,7 @@
       "citation": "Interdire l’implantation d’antennes relais ou d’éoliennes à une distance de 5 km des zones de libre évolution.",
       "date_source": "2022-03",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": -1,
@@ -79,7 +79,7 @@
       "citation": "le rétablissement de l’interdiction de l’acétamipride et du flupyradifurone",
       "date_source": "2026-07-22",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": null,
@@ -376,7 +376,7 @@
       "citation": "l’interdiction d’importer des produits agricoles obtenus grâce à l’utilisation de substances interdites en France",
       "date_source": "2026-07-22",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": null,
@@ -403,7 +403,7 @@
       "citation": "Lutter contre l’étalement urbain et l’artificialisation des sols.",
       "date_source": "2022-03",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ecol_eau_agricole": {
       "valeur": 1,
@@ -412,7 +412,7 @@
       "citation": "Réintroduire des pesticides ou développer les mégabassines ne répond pas aux causes structurelles des difficultés agricoles.",
       "date_source": "2026-07-22",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ecol_zfe": {
       "valeur": null,

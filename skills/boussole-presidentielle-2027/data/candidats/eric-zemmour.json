@@ -25,7 +25,7 @@
       "citation": "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_depenses": {
       "valeur": -2,
@@ -43,7 +43,7 @@
       "citation": "40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_35h": {
       "valeur": 0,
@@ -115,7 +115,7 @@
       "citation": "Fin des aménagements de peine et de l’excuse de minorité. Prélèvements des amendes sur les salaires et les aides sociales, construction de 100 000 places de prison en 24 mois.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": 0,
@@ -133,7 +133,7 @@
       "citation": "Fin des aménagements de peine et de l’excuse de minorité.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_videosurveillance": {
       "valeur": null,
@@ -160,7 +160,7 @@
       "citation": "Supprimer l’AME qui soigne les clandestins avec votre argent.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_regularisation": {
       "valeur": -2,
@@ -385,7 +385,7 @@
       "citation": "40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_nationalisation": {
       "valeur": null,

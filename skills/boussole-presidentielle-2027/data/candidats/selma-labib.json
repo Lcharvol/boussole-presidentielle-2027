@@ -34,7 +34,7 @@
       "citation": "suppression des allègements de cotisations sociales et autres niches fiscales et sociales pour les entreprises et les grandes fortunes […] remplacées par un impôt fortement progressif sur les revenus et les bénéfices des grandes entreprises",
       "date_source": "2026-10-26",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": -1,
@@ -79,7 +79,7 @@
       "citation": "cette loi est en réalité un concentré de mesures écocidaires au service des géants de l’agro-industrie",
       "date_source": "2025-07-23",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": null,
@@ -115,7 +115,7 @@
       "citation": "Face à la surpopulation des prisons, les gouvernements avancent toujours la même solution : construire davantage d’établissements pénitentiaires, un véritable marché dont bénéficient de grandes entreprises privées.",
       "date_source": "2026-06-09",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": 0,
@@ -376,7 +376,7 @@
       "citation": "Nous ne sommes pas plus protectionnistes que nous ne sommes libre-échangistes.",
       "date_source": "2026-01-05",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": null,
@@ -394,7 +394,7 @@
       "citation": "socialisation des grandes entreprises, sans indemnité ni rachat, pour reprendre en main la production",
       "date_source": "2026-10-26",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_zan": {
       "valeur": null,
@@ -412,7 +412,7 @@
       "citation": "cette loi est en réalité un concentré de mesures écocidaires au service des géants de l’agro-industrie : soutien aux mégabassines",
       "date_source": "2025-07-23",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "ecol_zfe": {
       "valeur": null,

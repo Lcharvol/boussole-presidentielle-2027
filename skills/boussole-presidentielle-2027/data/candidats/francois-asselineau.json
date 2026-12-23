@@ -34,7 +34,7 @@
       "citation": "Assainissement budgétaire ciblé : réduction des dépenses jugées improductives, à commencer par la contribution nette de la France au budget de l’Union européenne, le coût des agences et structures administratives redondantes",
       "date_source": "2026-12-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": -1,
@@ -349,7 +349,7 @@
       "citation": "Restauration de la légitimité démocratique : retour à l’esprit originel de la Ve République gaullienne, où le chef de l’État engage sa responsabilité devant le peuple par référendum et démissionne en cas de désaveu populaire.",
       "date_source": "2026-12-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ins_parlementaires": {
       "valeur": -2,
@@ -376,7 +376,7 @@
       "citation": "la France ne fixe plus elle-même ses droits de douane ni ses barrières non tarifaires, ces compétences relevant de Bruxelles et d’un tarif extérieur commun jugé trop faible pour protéger la production nationale.",
       "date_source": "2026-12-17",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": -1,
@@ -511,7 +511,7 @@
       "citation": "il défend l’inscription constitutionnelle de la retraite par répartition",
       "date_source": "2026-12-18",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,

@@ -11,12 +11,12 @@
   "positions": {
     "eco_retraite": {
       "valeur": 1,
-      "resume": "Présente le retour aux 39 heures comme un moyen de « limiter le recul » de l'âge légal de départ, sans fixer d'âge.",
+      "resume": "Position déduite : présente le retour aux 39 heures comme un moyen de « limiter le recul » de l'âge légal de départ, sans fixer d'âge.",
       "source": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
       "citation": "pour réhabiliter la valeur Travail et sauver les retraites, abolition de la loi des 35 heures et retour aux 39 heures hebdomadaires de travail, ce qui permettra de limiter le recul de l'âge légal de départ en retraite",
       "date_source": "2026-10-09",
-      "confiance": "declaration",
-      "relu": false
+      "confiance": "deduite",
+      "relu": true
     },
     "eco_smic": {
       "valeur": null,
@@ -52,7 +52,7 @@
       "citation": "abolition de la loi des 35 heures et retour aux 39 heures hebdomadaires de travail",
       "date_source": "2026-10-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_nucleaire": {
       "valeur": null,
@@ -115,7 +115,7 @@
       "citation": "où sont donc ces places de prison supplémentaires qu’on nous promet depuis tant d'années ?",
       "date_source": "2026-10-08",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": null,
@@ -151,7 +151,7 @@
       "citation": "rétablissement des frontières pour juguler l'immigration irrégulière et politique de réduction drastique de la délivrance des titres de séjour",
       "date_source": "2026-10-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "imm_ame": {
       "valeur": null,
@@ -295,7 +295,7 @@
       "citation": "fin du pédagogique à l'école, retour de la discipline en classe",
       "date_source": "2026-10-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "edu_signes": {
       "valeur": 2,
@@ -304,7 +304,7 @@
       "citation": "Une grande loi d'assimilation portant notamment interdiction du voile dans l'espace public",
       "date_source": "2026-10-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "edu_etudiants": {
       "valeur": null,
@@ -331,7 +331,7 @@
       "citation": "instauration du mode de scrutin uninominal à un tour aux législatives (modèle anglo-saxon)",
       "date_source": "2026-10-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ins_ric": {
       "valeur": null,

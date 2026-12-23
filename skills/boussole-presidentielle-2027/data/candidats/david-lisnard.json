@@ -223,7 +223,7 @@
       "citation": "\"La sécurité européenne demeure, à court terme, indissociable du cadre atlantique\", estime ainsi le candidat dans son entretien au Diplomate. Favorable au maintien de l'Otan, il souhaite néanmoins réduire les dépendances stratégiques des Européens à l'égard des États-Unis.",
       "date_source": "2026-06-29",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_defense3": {
       "valeur": -2,
@@ -250,7 +250,7 @@
       "citation": "He would also revisit end-of-life legislation that was passed in July by holding a referendum.",
       "date_source": "2026-12-10",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_rsa": {
       "valeur": null,

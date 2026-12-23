@@ -142,7 +142,7 @@
       "citation": "Refusons totalement la reconnaissance faciale et le crédit social en France : cette affaire n’a rien à voir avec la sécurité.",
       "date_source": "2025-05-06",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "imm_baisse": {
       "valeur": -2,
@@ -511,7 +511,7 @@
       "citation": "mettra fin au mal-logement et permettra de pérenniser la retraite par répartition.",
       "date_source": "2023-09",
       "confiance": "deduite",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,

@@ -16,7 +16,7 @@
       "citation": "L’âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_smic": {
       "valeur": 1,
@@ -25,7 +25,7 @@
       "citation": "Augmenter le SMIC à 1600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_depenses": {
       "valeur": -1,
@@ -34,16 +34,16 @@
       "citation": "Ces 100 milliards d’euros d’économies et ces 40 milliards d’euros de recettes nouvelles, soit 140 milliards de ressources supplémentaires, nous permettent de financer 90 milliards d’euros de baisse d’impôt et de dépenses nouvelles",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
-      "valeur": 1,
-      "resume": "Propose d'exclure la résidence principale de l'IFI ; l'impôt sur les très grandes fortunes qui figurait dans le projet en octobre 2026 n'apparaît plus dans le projet économique et son financement (novembre-décembre 2026).",
+      "valeur": 0,
+      "resume": "Position déduite de sources contradictoires : l'impôt sur les très grandes fortunes ne figure plus dans le projet économique (décembre 2026), mais la page « Sport et associations » du projet, qui date de 2024, dit encore vouloir le rétablir ; il propose aussi d'exclure la résidence principale de l'IFI.",
       "source": "https://www.debout-la-france.fr/projet/logement/",
       "citation": "Exclure la résidence principale de l’Impôt sur la Fortune Immobilière (IFI).",
       "date_source": "2026-12",
-      "confiance": "programme",
-      "relu": false
+      "confiance": "deduite",
+      "relu": true
     },
     "eco_35h": {
       "valeur": 0,
@@ -52,7 +52,7 @@
       "citation": "Défiscaliser les heures supplémentaires : au-delà de 1 607 h/an pour un temps plein, chaque heure effectuée sera défiscalisée dans la limite de 300 heures/an.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_nucleaire": {
       "valeur": -2,
@@ -241,7 +241,7 @@
       "citation": "Créer des bourses d’études pour les étudiants en médecine, en contrepartie d’un engagement d’installation de cinq ans dans une zone sous-dotée.",
       "date_source": "2026-12",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_findevie": {
       "valeur": -1,
