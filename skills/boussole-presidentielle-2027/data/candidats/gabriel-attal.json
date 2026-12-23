@@ -16,7 +16,7 @@
       "citation": "Gabriel Attal propose de supprimer l'âge légal de départ et de ne conserver que la durée de cotisation.",
       "date_source": "2026-08-27",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_smic": {
       "valeur": -1,
@@ -34,7 +34,7 @@
       "citation": "Aucune hausse d'impôts pendant les cinq ans du mandat : le redressement passe par les économies, pas par les impôts.",
       "date_source": "2026-07-03",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_patrimoine": {
       "valeur": 1,
@@ -43,7 +43,7 @@
       "citation": "Mais il s'oppose à une taxe qui traite la valeur d'une entreprise comme un patrimoine personnel.",
       "date_source": "2026-12-02",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_35h": {
       "valeur": 1,
@@ -52,7 +52,7 @@
       "citation": "Gabriel Attal propose de supprimer le plafond d'heures supplémentaires fixé par le Code du travail.",
       "date_source": "2026-09-29",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_nucleaire": {
       "valeur": -2,
@@ -61,7 +61,7 @@
       "citation": "Gabriel Attal veut confirmer la commande des 14 EPR 2, accélérer leur production et sécuriser le programme",
       "date_source": "2026-09-23",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_renouvelables": {
       "valeur": 2,
@@ -70,7 +70,7 @@
       "citation": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi.",
       "date_source": "2026-09-23",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": 1,
@@ -79,7 +79,7 @@
       "citation": "Pas d'interdiction sans solution. Fini la surtransposition et les normes qui dictent la taille des haies.",
       "date_source": "2026-12-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": null,
@@ -97,7 +97,7 @@
       "citation": "Il veut baisser en priorité les impôts de production, à commencer par la CVAE, et revenir sur les hausses de fiscalité votées depuis la dissolution, dont celle de la taxe sur les billets d'avion.",
       "date_source": "2026-12-01",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_peines": {
       "valeur": -2,
@@ -106,7 +106,7 @@
       "citation": "Réduire à quatre les types de peines avec des seuils minimaux.",
       "date_source": "2026-12-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_prisons": {
       "valeur": -1,
@@ -133,7 +133,7 @@
       "citation": "Gabriel Attal veut que l'excuse de minorité ne soit plus automatique.",
       "date_source": "2026-06-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_videosurveillance": {
       "valeur": -1,
@@ -142,7 +142,7 @@
       "citation": "Gabriel Attal veut pérenniser cette vidéoprotection algorithmique, avec des règles claires pour protéger les libertés.",
       "date_source": "2026-12-02",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_baisse": {
       "valeur": -2,
@@ -151,7 +151,7 @@
       "citation": "Inscrire une « préférence travail » dans la Constitution et réduire l'immigration familiale au profit de l'immigration professionnelle. […] « Accueillir moins pour accueillir mieux. »",
       "date_source": "2026-08-25",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_ame": {
       "valeur": 0,
@@ -187,7 +187,7 @@
       "citation": "Sur le logement social, Gabriel Attal a défendu une attribution davantage fondée sur le travail que sur la nationalité, s'opposant ainsi aux propositions de Marine Le Pen.",
       "date_source": "2026-11-16",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_integration": {
       "valeur": -2,
@@ -214,7 +214,7 @@
       "citation": "Poursuivre le soutien à l’Ukraine, notamment en mobilisant les plus de 200 Mds€ d’avoirs russes gelés en Europe.",
       "date_source": "2026-12-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_otan": {
       "valeur": null,
@@ -232,7 +232,7 @@
       "citation": "Porter le budget de la défense à 3 % du PIB d'ici 2032 puis à 3,5 % en 2035.",
       "date_source": "2026-12-02",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_medecins": {
       "valeur": 2,
@@ -259,7 +259,7 @@
       "citation": "Il a par ailleurs rappelé sa volonté de poursuivre les réformes favorisant le retour à l'emploi, notamment avec les 15 heures d'activité pour les bénéficiaires du RSA.",
       "date_source": "2026-11-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_100secu": {
       "valeur": null,
@@ -277,7 +277,7 @@
       "citation": "La réforme porte la durée maximale d'indemnisation à 15 mois et la durée de cotisation minimale ouvrant des droits à 8 mois.",
       "date_source": "2026-12-02",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_prive": {
       "valeur": null,
@@ -295,7 +295,7 @@
       "citation": "Moins de 20 élèves par classe en primaire. […] Un conseil de discipline dès l’école primaire, avec une échelle nationale des sanctions.",
       "date_source": "2026-12-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_signes": {
       "valeur": null,
@@ -358,7 +358,7 @@
       "citation": "Réduire le nombre de députés de 577 à 350 et celui des sénateurs de 348 à 200",
       "date_source": "2026-08-02",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_voteblanc": {
       "valeur": null,
@@ -376,7 +376,7 @@
       "citation": "Gabriel Attal s'oppose fermement au traité Mercosur. Il exige en contrepartie l'intégration systématique de clauses miroir dans les accords commerciaux que la France signe",
       "date_source": "2026-06-04",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": -1,
@@ -412,7 +412,7 @@
       "citation": "Gabriel Attal veut planifier et accélérer les petites retenues d'eau multi-usages, créer des stockages d'eau partagés et sécuriser l'accès à l'eau.",
       "date_source": "2026-08-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_zfe": {
       "valeur": null,
@@ -439,7 +439,7 @@
       "citation": "Scrutin public n°7987 sur l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre, dans l'exercice de leurs fonctions (première lecture).",
       "date_source": "2026-07-07",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "sec_police_municipale": {
       "valeur": -1,
@@ -448,7 +448,7 @@
       "citation": "Gabriel Attal veut qu'il y ait une police municipale armée et formée dans chaque ville de plus de 10 000 habitants.",
       "date_source": "2026-12-02",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_travail": {
       "valeur": -1,
@@ -457,7 +457,7 @@
       "citation": "L'immigration familiale doit être réduite au profit de l'immigration professionnelle, une priorité qui s'imposera durablement, quelle que soit la majorité du moment.",
       "date_source": "2026-08-25",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_asile_externalise": {
       "valeur": null,
@@ -493,7 +493,7 @@
       "citation": "Gabriel Attal veut que la France étende son parapluie atomique pour devenir l'assurance-vie du continent",
       "date_source": "2026-06-16",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_elargissement": {
       "valeur": -1,
@@ -502,7 +502,7 @@
       "citation": "Gabriel Attal propose une adhésion progressive de l'Ukraine, pour protéger nos intérêts, notamment agricoles.",
       "date_source": "2026-12-19",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_capitalisation": {
       "valeur": -2,
@@ -529,7 +529,7 @@
       "citation": "Sans défendre une suppression brutale des protections existantes, il estime que ce dispositif ne permet pas de créer de nouveaux logements et peut contribuer à bloquer le marché.",
       "date_source": "2026-11-11",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "edu_selection_universite": {
       "valeur": -1,
@@ -538,7 +538,7 @@
       "citation": "Sur l’éducation, il a réaffirmé son attachement à l’exigence scolaire et au principe de sélection dans l’enseignement supérieur",
       "date_source": "2026-11-08",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 1,
@@ -547,7 +547,7 @@
       "citation": "La plus forte revalorisation jamais réalisée : 200 € nets de plus par mois pour tous les professeurs et jusqu’à 500 € en milieu de carrière.",
       "date_source": "2026-12-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_cumul": {
       "valeur": null,
