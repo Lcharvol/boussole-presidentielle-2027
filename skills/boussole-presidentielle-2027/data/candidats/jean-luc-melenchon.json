@@ -52,7 +52,7 @@
       "citation": "Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures (en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières et 50 % au-delà), passer aux 32 heures dans les métiers pénibles ou de nuit",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_nucleaire": {
       "valeur": 2,
@@ -61,7 +61,7 @@
       "citation": "Planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas au-delà de 60 ans leur durée de vie et arrêter le programme de nouveau nucléaire (EPR2)",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_renouvelables": {
       "valeur": 2,
@@ -70,7 +70,7 @@
       "citation": "Atteindre le 100 % d’énergies renouvelables au plus tard en 2060, en commençant par organiser la sortie des énergies fossiles avant 2050 par la montée en puissance des énergies renouvelables, la sobriété et l’efficacité énergétiques",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": -2,
@@ -79,7 +79,7 @@
       "citation": "Planifier la réduction progressive des doses d’engrais et de pesticides, interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes) et l’importation de productions qui en contiennent",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_thermique2035": {
       "valeur": 2,
@@ -88,7 +88,7 @@
       "citation": "Cette politique volontariste permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035 par l’Union européenne et de prendre un avantage décisif en amont de cette échéance.",
       "date_source": "2026-10-10",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_aerien": {
       "valeur": -1,
@@ -97,7 +97,7 @@
       "citation": "Mettre fin aux niches fiscales sur le kérosène pour limiter le dumping exercé par l’e-commerce depuis l’étranger",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_peines": {
       "valeur": 2,
@@ -115,7 +115,7 @@
       "citation": "Sortir de la logique du tout carcéral, respecter la dignité et les droits des personnes privées de liberté : en finir avec la surpopulation carcérale par la mise en place d’un mécanisme contraignant de régulation carcérale",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_cannabis": {
       "valeur": 2,
@@ -124,7 +124,7 @@
       "citation": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente de cannabis à des fins médicales et récréatives dans des conditions permettant de lutter publiquement contre l’addiction",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_mineurs": {
       "valeur": -2,
@@ -133,7 +133,7 @@
       "citation": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes, rétablir les principes de l’ordonnance de février 1945 de primauté de l’action éducative sur l’action répressive",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_videosurveillance": {
       "valeur": 2,
@@ -142,7 +142,7 @@
       "citation": "Interdire certains usages de l’IA et du « big data » qui vont à l’encontre des droits individuels et sociaux : identification biométrique, surveillance pour l’évaluation des droits sociaux […] police prédictive, etc.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_baisse": {
       "valeur": 2,
@@ -151,7 +151,7 @@
       "citation": "Faciliter l’accès aux visas et instituer la carte de séjour de dix ans comme titre de séjour de référence",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_ame": {
       "valeur": -2,
@@ -160,7 +160,7 @@
       "citation": "Intégrer l’aide médicale d’État (AME) au régime général de la Sécurité sociale, abroger les restrictions d’accès instaurées en 2026 et renforcer sa couverture",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_regularisation": {
       "valeur": 2,
@@ -169,7 +169,7 @@
       "citation": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_droitdusol": {
       "valeur": -2,
@@ -178,7 +178,7 @@
       "citation": "Garantir le droit du sol intégral à tous les enfants nés en France, le rétablir sur l’ensemble du territoire national et faciliter l’accès à la nationalité française",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_preference": {
       "valeur": -2,
@@ -196,7 +196,7 @@
       "citation": "Le Parlement français votera sur la suspension de certaines règles de fonctionnement de l’UE, le temps que ces règles soient révisées, dès lors que cette suspension est indispensable à l’application du programme choisi majoritairement par le peuple français.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_primaute": {
       "valeur": 1,
@@ -205,7 +205,7 @@
       "citation": "Avec nous, la France ne sortira ni de l’Union, ni de la zone euro ; elle appliquera, en revanche, sans aucune concession, le programme choisi démocratiquement par son peuple, même si cela n’est pas permis par les traités.",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_ukraine": {
       "valeur": -1,
@@ -214,7 +214,7 @@
       "citation": "Tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine. Ce soutien se matérialisera par une aide financière, et la livraison des armes et du matériel civil nécessaires à sa défense, sans que cela ne remette en cause la capacité d’action de nos armées.",
       "date_source": "2026-12-01",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_otan": {
       "valeur": 2,
@@ -223,7 +223,7 @@
       "citation": "Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_defense3": {
       "valeur": 1,
@@ -241,7 +241,7 @@
       "citation": "Réguler l’installation des médecins, généraliser les guichets uniques pour les démarches d’installation des soignants",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_findevie": {
       "valeur": 2,
@@ -250,7 +250,7 @@
       "citation": "Ajouter dans la Constitution le droit de mourir dans la dignité (y compris avec assistance) et l’accès garanti à des soins palliatifs",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_rsa": {
       "valeur": 2,
@@ -259,7 +259,7 @@
       "citation": "Abroger la loi dite « France Travail » et l’obligation de réaliser 15 heures d’activité hebdomadaire contre un revenu de remplacement : allocation chômage, allocation de solidarité spécifique (ASS), revenu de solidarité active (RSA)",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_100secu": {
       "valeur": -2,
@@ -268,7 +268,7 @@
       "citation": "Instaurer le « 100 % Sécu » en remboursant à 100 % les soins de santé prescrits et en intégrant les assurances maladie complémentaires dans la Sécurité sociale",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_chomage": {
       "valeur": -2,
@@ -286,7 +286,7 @@
       "citation": "Abolir les privilèges de l’enseignement privé en interdisant les subventions d’investissement facultatives des collectivités et en abrogeant la loi dite « Carle »",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_autorite": {
       "valeur": 2,
@@ -295,7 +295,7 @@
       "citation": "Réduire partout les effectifs par classe […] Abroger le « choc des savoirs » […] Mettre fin à l’expérimentation de l’uniforme […] Renforcer partout les effectifs de la vie scolaire",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_signes": {
       "valeur": -2,
@@ -313,7 +313,7 @@
       "citation": "Financer l’autonomie des jeunes détachés du foyer fiscal parental grâce à la garantie d’autonomie qui les portera au-dessus du seuil de pauvreté (1 337 euros pour une personne seule)",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_apprentissage": {
       "valeur": -1,
@@ -322,7 +322,7 @@
       "citation": "Étendre la scolarité obligatoire à 18 ans",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_proportionnelle": {
       "valeur": -2,
@@ -331,7 +331,7 @@
       "citation": "Élire l’Assemblée nationale au scrutin proportionnel",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_ric": {
       "valeur": -2,
@@ -340,7 +340,7 @@
       "citation": "Instaurer le référendum d’initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_6e": {
       "valeur": 2,
@@ -349,7 +349,7 @@
       "citation": "Convoquer une Constituante pour passer à la 6e République",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_parlementaires": {
       "valeur": null,
@@ -367,7 +367,7 @@
       "citation": "Reconnaître le vote blanc, mettre en place le vote obligatoire et instaurer un seuil de votes exprimés pour valider une élection",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_libre_echange": {
       "valeur": 2,
@@ -376,7 +376,7 @@
       "citation": "Faire l’inventaire et l’évaluation des accords de libre-échange déjà appliqués et imposer le respect des normes sociales et écologiques pour la commercialisation des produits importés en France […] Instaurer des droits de douane sur des critères écologiques",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": 2,
@@ -385,7 +385,7 @@
       "citation": "Augmenter les droits de succession sur les plus hauts patrimoines en comptabilisant l’ensemble des dons et héritages reçus tout au long de la vie ; créer un héritage maximal de 12 millions d’euros",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_nationalisation": {
       "valeur": -2,
@@ -394,7 +394,7 @@
       "citation": "Renationaliser les autoroutes en revenant sur les hausses de prix passées, ainsi que les aéroports stratégiques",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_zan": {
       "valeur": -2,
@@ -403,7 +403,7 @@
       "citation": "Mettre en place un plan de protection généralisée du foncier agricole, forestier et naturel en vue de mettre en œuvre le « zéro artificialisation nette » (ZAN) des sols dans l’Hexagone",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_eau_agricole": {
       "valeur": 1,
@@ -412,7 +412,7 @@
       "citation": "Sanctuariser la ressource en eau en instaurant un moratoire immédiat sur les méga-bassines et en en finissant avec l’accaparement de l’eau",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_zfe": {
       "valeur": 1,
@@ -421,7 +421,7 @@
       "citation": "Décréter un moratoire sur les zones à faibles émissions (ZFE) dans leur conception actuelle, dont les critères induisent des inégalités sociales",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_controle_identite": {
       "valeur": -2,
@@ -430,7 +430,7 @@
       "citation": "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès, accompagné de dispositifs de formation, de contrôle et de sanctions",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_legitime_defense": {
       "valeur": -2,
@@ -439,7 +439,7 @@
       "citation": "Abroger la loi dite « Cazeneuve » sur le refus d’obtempérer et refuser la loi dite « permis de tuer XXL » instaurant une présomption de légitime défense pour les policiers",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_police_municipale": {
       "valeur": 2,
@@ -448,7 +448,7 @@
       "citation": "Intégrer progressivement les polices municipales dans une police de proximité républicaine, formée aux exigences du service public, sous l’autorité fonctionnelle des maires et l’autorité hiérarchique de l’État, sans armes létales",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "imm_travail": {
       "valeur": null,
@@ -475,7 +475,7 @@
       "citation": "Garantir le droit du sol intégral à tous les enfants nés en France, le rétablir sur l’ensemble du territoire national et faciliter l’accès à la nationalité française",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_service_militaire": {
       "valeur": 0,
@@ -484,7 +484,7 @@
       "citation": "Mettre en place une conscription citoyenne de neuf mois […] elle comprend également une formation militaire initiale (avec droit d’objection de conscience)",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eur_dissuasion": {
       "valeur": 2,
@@ -496,12 +496,12 @@
       "relu": true
     },
     "eur_elargissement": {
-      "valeur": 1,
-      "resume": "L'Avenir en commun (édition 2027) prévoit d'utiliser le droit de veto de la France, notamment sur les projets d'élargissement, comme levier au Conseil européen, sans refuser tout élargissement par principe.",
-      "source": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
-      "citation": "Nous utiliserons pour cela tous les leviers pour faire valoir notre position au Conseil européen (droit de veto sur les accords de libre-échange ou projet d’élargissement, conditionnement de la contribution française au budget européen etc.).",
-      "date_source": "2026-11",
-      "confiance": "programme",
+      "valeur": null,
+      "resume": "L'Avenir en commun (édition 2027) cite le veto sur les projets d'élargissement comme levier de négociation au Conseil européen, sans se prononcer pour ou contre l'élargissement ; l'édition 2025 le refusait sans harmonisation sociale, fiscale et environnementale préalable.",
+      "source": null,
+      "citation": null,
+      "date_source": null,
+      "confiance": null,
       "relu": false
     },
     "soc_capitalisation": {
@@ -511,7 +511,7 @@
       "citation": "Supprimer les avantages fiscaux de la retraite par capitalisation pour financer le système par répartition",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,
@@ -529,7 +529,7 @@
       "citation": "Geler les loyers le temps de déployer un encadrement des loyers partout sur le territoire et à la baisse dans les grandes villes",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_selection_universite": {
       "valeur": 2,
@@ -538,7 +538,7 @@
       "citation": "Garantir à tous les bacheliers l’accès sans sélection à la formation de leur choix en démantelant le système Parcoursup et restaurer le droit à la poursuite d’études en master",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 1,
@@ -547,7 +547,7 @@
       "citation": "Rattraper le gel du point d’indice depuis 2010 et revaloriser les grilles salariales en engageant une négociation avec les organisations syndicales",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_cumul": {
       "valeur": 2,
@@ -556,7 +556,7 @@
       "citation": "Rendre effectif le principe du non-cumul des mandats et des indemnités, y compris dans le temps",
       "date_source": "2026-11",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ins_mandat_unique": {
       "valeur": null,
