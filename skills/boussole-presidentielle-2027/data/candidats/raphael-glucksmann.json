@@ -16,7 +16,7 @@
       "citation": "\"Nous abrogerons la réforme injuste de 2023. (...) On ne pourra pas faire 60 ans, ce sera 62 ans\", a également déclaré Raphaël Glucksmann.",
       "date_source": "2026-10-04",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_smic": {
       "valeur": 2,
@@ -25,7 +25,7 @@
       "citation": "Raphaël Glucksmann promet lui aussi une revalorisation du SMIC à 1 700 euros net par mois",
       "date_source": "2026-10-30",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eco_depenses": {
       "valeur": 1,
@@ -43,7 +43,7 @@
       "citation": "C’est le sens de notre contribution exceptionnelle pour l’investissement climatique sur les plus hauts patrimoines, dont le produit sera affecté à un fonds dédié exclusivement au financement de mesures d’investissement dans la transition climatique.",
       "date_source": "2026-11-09",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_35h": {
       "valeur": null,
@@ -61,7 +61,7 @@
       "citation": "« On doit pérenniser le nucléaire. Il faut un programme de nouveaux réacteurs », affirme-t-il.",
       "date_source": "2026-11-09",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_renouvelables": {
       "valeur": 2,
@@ -70,7 +70,7 @@
       "citation": "au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable.",
       "date_source": "2026-11-09",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "ecol_normes": {
       "valeur": -1,
@@ -88,7 +88,7 @@
       "citation": "par 363 voix contre 189, avec 102 abstentions, une position qui ramènerait de 100% à 95% l’objectif de réduction des émissions de CO2 des voitures neuves à partir de 2035",
       "date_source": "2026-12-15",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ecol_aerien": {
       "valeur": -2,
@@ -97,7 +97,7 @@
       "citation": "Dès les 100 premiers jours, nous mettrons fin aux exonérations fiscales sur le carburant pour les vols intérieurs et nous augmenterons la taxe sur les billets d’avion.",
       "date_source": "2026-11-09",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "sec_peines": {
       "valeur": null,
@@ -142,7 +142,7 @@
       "citation": "dans sa demande d’interdiction stricte et complète de l’utilisation des technologies de surveillance biométrique dans les espaces publics accessibles",
       "date_source": "2023-12-05",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "imm_baisse": {
       "valeur": 0,
@@ -181,13 +181,13 @@
       "relu": false
     },
     "imm_preference": {
-      "valeur": -2,
+      "valeur": -1,
       "resume": "Au débat de LCI du 16 novembre 2026, s'est opposé à la priorité aux Français dans l'accès au logement social proposée par Marine Le Pen.",
       "source": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci",
       "citation": "\"Vous proposez le tri dans le logement social !\", a répliqué Raphaël Glucksmann",
       "date_source": "2026-11-16",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_integration": {
       "valeur": -2,
@@ -250,7 +250,7 @@
       "citation": "je crois que c’est un moment important, un progrès supplémentaire de la liberté quand on peut laisser le choix aux gens de finir",
       "date_source": "2024-03-11",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_rsa": {
       "valeur": null,
@@ -286,7 +286,7 @@
       "citation": "Il milite également pour imposer une condition de mixité sociale dans les écoles privées afin d'éviter \"un système à deux vitesses\". Il propose ainsi de conditionner les aides publiques aux écoles privées à ce critère.",
       "date_source": "2026-11-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "edu_autorite": {
       "valeur": null,
@@ -340,7 +340,7 @@
       "citation": "Des citoyens à qui il veut \"redonner le pouvoir\", en généralisant le \"référendum d'initiative citoyenne et délibératif\".",
       "date_source": "2026-12-06",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ins_6e": {
       "valeur": 1,
@@ -376,7 +376,7 @@
       "citation": "en renforçant notamment le mécanisme d’ajustement carbone aux frontières (MACF) et le devoir de vigilance, en imposant des mesures miroirs dans les accords commerciaux et en sortant des logiques de libre-échange.",
       "date_source": "2026-11-09",
       "confiance": "programme",
-      "relu": false
+      "relu": true
     },
     "eco_succession": {
       "valeur": 2,
@@ -493,7 +493,7 @@
       "citation": "Nous opérationnaliserons la dissuasion avancée : l’extension du parapluie nucléaire français.",
       "date_source": "2026-12-08",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "eur_elargissement": {
       "valeur": -1,
@@ -511,7 +511,7 @@
       "citation": "Raphaël Glucksmann (Place publique) a fermé la porte à l’idée d’un fonds public de capitalisation. \"Il n’y aura pas de capitalisation\", a-t-il tranché.",
       "date_source": "2026-11-13",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "soc_allocations_familiales": {
       "valeur": null,
@@ -538,7 +538,7 @@
       "citation": "il propose d'abroger la plateforme Parcoursup et de la remplacer \"par quelque chose de beaucoup plus égalitaire et moins angoissant\".",
       "date_source": "2026-11-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "edu_remuneration": {
       "valeur": 1,
@@ -547,7 +547,7 @@
       "citation": "Il propose une augmentation des salaires des enseignants allant jusqu'à 25% en milieu de carrière et de 10% minimum pour l'ensemble des enseignants",
       "date_source": "2026-11-12",
       "confiance": "declaration",
-      "relu": false
+      "relu": true
     },
     "ins_cumul": {
       "valeur": null,
